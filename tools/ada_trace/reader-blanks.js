@@ -12,9 +12,12 @@ function blankSheet(startPair=null){
     for(const b of examples.children)press(b,b.dataset.rows===input.value);
     try{
       const {data,result:r,comparison,values,joint}=Blanks.examine(input.value,fresh,pair);
-      const name=i=>data.rows[i].name;
-      const term=v=>Object.hasOwn(v,'gap')?v.gap:JSON.stringify(v.value);
-      const assignment=x=>Object.entries(x).map(([k,v])=>k+' = '+JSON.stringify(v)).join('   ·   ');
+      // Keep distinct strings legible even inside native select controls.
+      const quote=x=>JSON.stringify(x).replace(/\s{2,}|[^\S ]|[\u200b-\u200f\ufeff]/gu,
+        part=>[...part].map(ch=>'\\u'+ch.charCodeAt(0).toString(16).padStart(4,'0')).join(''));
+      const name=i=>/\s{2,}|[^\S ]/u.test(data.rows[i].name)?quote(data.rows[i].name):data.rows[i].name;
+      const term=v=>Object.hasOwn(v,'gap')?v.gap:quote(v.value);
+      const assignment=x=>Object.entries(x).map(([k,v])=>k+' = '+quote(v)).join('   ·   ');
       const titles={
         none:'No filling works',mixed:'Only some fillings work',fixed:'One rule covers every filling',
         varies:'Each filling works. No rule covers them all.',unknown:'The range is unknown',
@@ -44,7 +47,7 @@ function blankSheet(startPair=null){
         singles.append(h('h4','','Which values remain possible?'));
         for(const [key,items] of Object.entries(values)){
           const row=p('','tight');
-          row.append(h('b','',key),txt((items.length===1?' must be ':' can be ')+items.map(x=>JSON.stringify(x)).join(', ')));
+          row.append(h('b','',key),txt((items.length===1?' must be ':' can be ')+items.map(quote).join(', ')));
           singles.append(row);
         }
         if(data.names.length>1)singles.append(p('These lists show what works separately. Some combinations can still fail.','mini tight'));
@@ -93,12 +96,12 @@ function blankSheet(startPair=null){
           p(howMany+' of '+entries.length+' ordered pairs work. Choose one to see why.','tight'));
         list.setAttribute('aria-label','Ordered pairs');
         for(const [i,e] of entries.entries()){
-          const opt=h('option','',e.values.map(x=>JSON.stringify(x)).join(' · ')+'   '+(e.working?'✓':'×'));
+          const opt=h('option','',e.values.map(quote).join(' · ')+'   '+(e.working?'✓':'×'));
           opt.value=i;list.append(opt);
         }
         list.onchange=()=>{
           const e=entries[Number(list.value)];
-          answer.replaceChildren(p(e.values.map((x,i)=>names[i]+' = '+JSON.stringify(x)).join('   ·   '),'tight'),
+          answer.replaceChildren(p(e.values.map((x,i)=>names[i]+' = '+quote(x)).join('   ·   '),'tight'),
             p(e.working+' of '+e.tried+' fillings work.','tight'));
           if(e.example)answer.append(p('One example · '+assignment(e.example),'mini tight'));
           if(e.working<e.tried){

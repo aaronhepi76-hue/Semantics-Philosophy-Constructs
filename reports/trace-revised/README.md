@@ -47,7 +47,9 @@ Now separate the first three binary deliveries from the fourth. Let the earlier 
 
 The fewest possible messages are three for the latest delivery, four for one earlier position fixed in advance, and eight for any of the three earlier positions if the selection is made later. These numbers count possible messages. Three binary digits are enough to distinguish eight of them. The last use requires the order, even though the later operation returns only one value.
 
-The operation in section 1 avoids supplying a position to the later process. The most recent successful entry determines which earlier delivery matters. With two symbols there are three possible final messages, including no entry. With interruptions a mechanism that still has to keep updating can need six states, even when it knows when it will stop. It needs the latest delivery **and** what was last entered. Those can vary separately.
+The operation in section 1 avoids supplying a position to the later process. The most recent successful entry determines which earlier delivery matters. With two symbols there are three possible final messages, including no entry. With interruptions, the part that compares deliveries and updates the entry can need six states while it is still working. It receives each new value and permission to enter a change. It needs the latest delivery **and** what was last entered. Those can vary separately.
+
+Move the comparison outside the part we are counting. Let that part receive the new value and a signal that says whether a write **actually occurred**. Three states now suffice throughout. When a write succeeds, save the opposite of the new value. Otherwise leave the entry alone. The incoming signal already carries the result of work done elsewhere.
 
 ## 4. How this changes the account of Ada
 
@@ -76,6 +78,8 @@ The [earlier challenges](../breaking-trace/README.md) remain reproducible. The t
 - **An instruction whose meaning changed.** The reader recognises a short explicit list of complete instructions in the two-switch table. It can distinguish a requirement to agree from a requirement to differ. A new qualification it cannot interpret leaves the requirement unavailable.
 
 The [worksheet](../ada-as-a-whole/Trace.html#blanks) separates an impossible task from a real requirement that two values differ. [The returning pairs](../ada-as-a-whole/Trace.html#pairs) show how giving a later activity a different input can remove its need for a distinction. A task that permits a common message need never have been implemented that way.
+
+A review exposed a further error. When one blank had a known range and the other had none, I had let the known range stand for both. That range can rule out candidates. It cannot establish that a surviving candidate is available to both. The corrected worksheet keeps that case open.
 
 The browser works offline. It can download review notices. The repository rechecks those notices before keeping a warning in project memory. The review follows named premises and recorded dependencies. A newly written interpretation still requires a separate assessment.
 

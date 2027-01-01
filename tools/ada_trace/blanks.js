@@ -92,8 +92,9 @@ const Blanks=(()=>{
     delete domains[right];
     const rows=data.rows.map(r=>({...r,cells:Object.fromEntries(Object.entries(r.cells)
       .map(([key,x])=>[key,x.gap===right?{gap:left}:x]))}));
+    const missing=allowFresh||intersection===null?[]:pair.filter(k=>!Object.hasOwn(data.domains,k));
     const joined=intersection?.length===0?{state:'none',why:'Their two ranges have no value in common.'}:
-      evaluate({...data,rows,domains},allowFresh);
+      gaps.bounded(evaluate({...data,rows,domains},allowFresh),missing);
     const works=r=>!!(r.firstSuccess||r.proof?.witness);
     const status=result.state==='none'?'impossible':works(joined)?'compatible':
       joined.state!=='none'?'open':works(result)?'different':'conditional';

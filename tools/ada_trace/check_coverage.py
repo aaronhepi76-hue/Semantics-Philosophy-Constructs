@@ -184,7 +184,33 @@ def gate_comparison(t):
         assert [next(future(((0,1,0), g))) for g in ((0,0),(1,0),(1,1))] == [ABSENT,0,1]
 
 
+def receiving_success():
+    # Count only the recorder. Here the order offers y with the outcome
+    # of an external comparison. The receiver never compares two signals.
+    for r in range(1, 8):
+        attainable = set()
+        for x, permissions in product(words(2, r), words(2, r-1)):
+            state = ABSENT
+            for j in range(1, r):
+                y = x[j]
+                written = permissions[j-1] and x[j-1] != y
+                if written:
+                    state = 1 - y
+            accepted = indices(x, permissions)
+            assert state == (x[accepted[-1]] if accepted else ABSENT)
+            # Appending 0 with the permission off gives the very same
+            # received signal (0, no success) for every earlier history.
+            kept = indices(x + (0,), permissions + (0,))
+            assert kept == accepted
+            attainable.add(state)
+            totals['external_comparisons'] += 1
+        assert len(attainable) == (1 if r == 1 else 3)
+    assert not indices((0, 0, 0, 0), (0, 0, 1))
+    assert indices((1, 1, 1, 0), (0, 0, 1)) == [2]
+
+
 if __name__ == '__main__':
+    receiving_success()
     for n in range(2, 7):
         periods = {2, 3, 6, 12, 60}
         for k in sorted(periods):

@@ -59,7 +59,7 @@ const Gaps=(()=>{
       opts.find(o=>o.mode==='free').premise='Allow the usable flag to vary independently of the shifts that define it. This relaxes the original definition.';
     }
     return opts.map(opt=>{
-      const domains={},reuse={},copies=[];
+      const domains={},reuse={},copies=[],uncertain=[];
       if(opt.mode==='membership'||opt.mode==='shift'){
         for(const {i,key}of gaps){
           const row=c.rows[i].cells;
@@ -91,6 +91,8 @@ const Gaps=(()=>{
               set.map(g=>g.key).join(', ')+' have no value in common. Check their visible readings and declared ranges.'};
             if(!group.length)continue;
             const id=group[0].key;
+            if(!visible.length&&allowed!==null)
+              uncertain.push(...group.filter(g=>c.domains[g.k]==null).map(g=>g.key));
             if(allowed!==null)domains[id]=allowed;
             copies.push({id,keys:set.map(g=>g.key),visible:visible.map(g=>g.key),source:JSON.parse(source)});
             for(const g of group.slice(1)){
@@ -103,8 +105,20 @@ const Gaps=(()=>{
       }
       const rows=active.map(i=>({i,cells:Object.fromEntries([...q.view,q.target].map(k=>
         [k,q.hide.includes(i+'.'+k)?{gap:reuse[i+'.'+k]||i+'.'+k}:{value:c.rows[i].cells[k].v}]))}));
-      return {...opt,domains,reuse,copies,...reason(rows,q.view,q.target,domains)};
+      return {...opt,domains,reuse,copies,...bounded(reason(rows,q.view,q.target,domains),uncertain)};
     });
+  }
+  // A known range can bound a shared value. It cannot give a different,
+  // previously unspecified entry permission to use that value. Keep a
+  // negative result under the relaxation, never its surviving examples.
+  function bounded(result,missing){
+    if(!missing.length)return result;
+    const why='The range for '+missing.join(', ')+' is unknown. The other restrictions can only limit the candidates.';
+    if(result.state!=='none')return {state:'unknown',missing,why};
+    const {proof,branches}=result;
+    const bound=result.count==null?{}:{tested:result.count,failures:result.failures};
+    return {state:'none',possible:0,count:null,method:'upper bound',proof,branches,missing,bound,
+      why:why+' Even allowing every remaining candidate, no assignment works.'};
   }
   // Check forced equalities even when a range is missing or the search is
   // too large. Keep finite counts separate from conditional deductions.
@@ -205,6 +219,6 @@ const Gaps=(()=>{
       prescribedOutputs:sureTargets.size,differentOutputs:targets.size,
       unavoidables:[...commonPairs].map(s=>s.split(',').map(Number)),failures:Object.fromEntries(failure)};
   }
-  return {solve,reason,options};
+  return {solve,reason,options,bounded};
 })();
 if(typeof module!=='undefined')module.exports=Gaps;

@@ -130,6 +130,25 @@ def exercise(br, width, dest, changed):
         page.get_by_label('Second blank').select_option('?x')
         press('Compare')
         assert '2 of 4 ordered pairs' in j.inner_text()
+        field=get('#blankTable')
+        field.fill('R|I|O\nA|?a|0\nB|?b|0\n\n?a|0')
+        press('Check these rows')
+        press('Compare')
+        assert 'cannot settle' in get('.blankResult').inner_text()
+        assert 'They can be equal.' not in get('.blankResult').inner_text()
+        doc=json.loads(download('Download this derivation'))
+        assert doc['comparison']['status']=='open'
+        assert 'firstSuccess' not in doc['comparison']['joined']
+        field.fill('R|I|O\nA|?a|0\nB|?b|1\n\n?a|x y|x  y\n?b|x y')
+        press('Check these rows')
+        press('Compare')
+        double=r'"x\u0020\u0020y"'
+        assert double in get('.blankValues').inner_text()
+        assert double in get('.jointValues select').inner_text()
+        get('.jointValues select').select_option('1')
+        assert double in get('.jointAnswer').inner_text()
+        doc=json.loads(download('Download this derivation'))
+        assert doc['values']=={'?a':['x  y'],'?b':['x y']}
         page.keyboard.press('Escape')
         if width<=800:page.click('#browse')
         page.click('#pairs')
@@ -196,6 +215,45 @@ def exercise(br, width, dest, changed):
     page.close()
 
 
+def illustrated(br, width, dest):
+    errors=[]
+    page=br.new_page(viewport={'width':width,'height':884},offline=True)
+    page.set_default_timeout(5000)
+    page.on('request',lambda r:errors.append(r.url))
+    page.on('pageerror',lambda e:errors.append(str(e)))
+    page.on('console',lambda m:errors.append(m.text[:220]) if m.type=='error' else None)
+    page.route('**/*',lambda r:r.abort())
+    page.set_content((ROOT/'reports/trace-revised/Read.html').read_text())
+    get=page.locator
+    def shot(name):
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(name,width)
+        if dest:page.screenshot(path=dest/f'article-{name}-{width}.png')
+    shot('start')
+    assert not errors,errors
+    get('#entryFigure').evaluate("e=>e.scrollIntoView({block:'center'})")
+    shot('entry')
+    get('.oeSwitches button').last.click()
+    assert get('.oeReplies strong').all_inner_texts()==['1','1']
+    get('#messageFigure').evaluate("e=>e.scrollIntoView({block:'center'})")
+    shot('messages')
+    get('.oeChoose button').last.click()
+    assert get('.oeTable tr').count()==9
+    for route,selector in [('occasion','.oeReplies'),('messages','.oeChoose'),('starts','.orderGrid'),
+                           ('pairs','.pairChoices'),('blanks','.blankSheet'),('copies','.hypothesis')]:
+        get('[data-example="'+route+'"]').first.click()
+        frame=page.frame_locator('#interactive iframe')
+        frame.locator(selector).first.wait_for(state='visible')
+        if route=='starts':
+            shot('embedded')
+            with page.expect_download() as doc:
+                frame.get_by_role('button',name='Save this comparison').click()
+            record=json.loads(Path(doc.value.path()).read_bytes())
+            assert record['rules']==DB['logic'] and record['comparison']['minimumCycle']==4
+        get('#leave').click()
+    assert not errors,errors
+    page.close()
+
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--screens',type=Path)
@@ -205,6 +263,7 @@ if __name__=='__main__':
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=which('chromium'),headless=True)
         for w in args.widths:
+            illustrated(browser,w,args.screens)
             for flag in (False,True):
                 exercise(browser,w,args.screens,flag)
             print(w,'px original and changed evidence passed',flush=True)

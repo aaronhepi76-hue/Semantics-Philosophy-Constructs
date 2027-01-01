@@ -13,7 +13,7 @@ const Recalculate=(()=>{
     const {q,note}=T.open(c,packet,from);
     const intro=old?'The reader can now use a common source when a range is missing. It also checks reported changes at round five and the wording of switch requirements. ':'';
     return {q,note,recalculation:{from,to:logic,revision:old?'75d2e59':'0bab416',
-      change:intro+'The worksheet can now retain pairs of possible values after a complete search.'+
+      change:intro+'The worksheet now retains possible pairs after a complete search. An undeclared range stays unknown when compared with a declared one.'+
         (c.custom?' The supplied table has no independent source copy.':'')}};
   }
   return {previous,published,supported,question};

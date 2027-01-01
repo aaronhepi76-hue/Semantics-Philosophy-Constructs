@@ -71,7 +71,7 @@ If instead an unannounced stop may be declared immediately after any delivery, t
 
 ### If an entry can be missed
 
-Continue to use two values and k = 2. The early mechanism has access to the effect of each registration. The later operation has only its message and the later deliveries. Assume the early mechanism may have to respond to any sequence of deliveries and enabled or suppressed entries.
+Continue to use two values and k = 2. **Count the whole early mechanism, including the comparison.** At each step after the first, the external inputs are the delivered value and a permission bit. Permission lets an entry occur if there is a change. It does not say whether there was a change. Every such input sequence is admitted. The mechanism has to determine whether an entry occurs and retain its effect. The later operation has only the message sent at the boundary and the later deliveries.
 
 At the boundary the last actual entry or no entry still suffices. The three alternatives are achievable once t ≥ 2. The situation before the boundary is different. With three or more early deliveries already received and at least one still to come, **six states are necessary and sufficient**, even with the boundary known in advance.
 
@@ -83,6 +83,14 @@ Keep the last delivered value (two alternatives) and the last actual entry (thre
 After just one delivery the two last values are possible with no entry. After two, four combinations occur since a successful entry must still be the opposite of the last delivery. The same argument separates the attainable combinations.
 
 The increase from three to six distinguishes two requirements on a mechanism still at work. It does not imply that the final message has become larger. If the early mechanism has access only to deliveries and no effect of the interruptions, no amount of storage for those deliveries suffices.
+### If another part already did the comparison
+
+Count only a recorder that receives the new value and a signal of whether a write **actually succeeded**. Now three states suffice throughout. On a successful write save the opposite of the new value, otherwise keep the previous entry. Start with no entry. From two deliveries on, all three states are necessary. All three are attainable, and a continuation with no writes leaves all three different.
+
+Why doesn't the earlier proof force six states here? Start with 000 or 111 and no entry. Supply 0 and **permission**. These inputs are identical for the two whole mechanisms. Only the second makes an entry. The two downstream recorders therefore receive **different** signals of success. Their subsequent inputs already tell them apart. We have moved the comparison outside the part whose memory we are counting.
+
+This also illustrates a limit on the interpretation. A signal announcing a successful write can let a later part reproduce the content without reading the written value. The success signal itself already transmits a consequence of what happened. What remains unsettled is whether the stored entry was ever consulted.
+
 ## 5. More than two values
 
 Return to uninterrupted entries. Assume at first that every length through n divides k. Let S be the set of early deliveries so far and s its size. A message is minimal if it groups together exactly the histories requiring equal replies on all permitted common continuations.

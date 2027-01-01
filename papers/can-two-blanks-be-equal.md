@@ -71,7 +71,9 @@ Any two rows can be served by some rule if x can be 0 or 1. The first two need x
 
 Here no further equality is forced by the procedure. If x can be only 0 or 1, the table is impossible. If 2 is admitted it works. If we know nothing about the range we should report this uncertainty. The examiner's supply of new labels in the proof above was an additional premise.
 
-Add a fourth row, y gives 0. Let x be limited to 0 and 1 and leave y unspecified. There are still only two cases we need to refute. Both fail before y matters. More generally, try every joint choice of the finite ranges, leaving the other blanks free. Rejection in every branch is decisive. A surviving branch is decisive for existence only if its required values are admitted. Trace deliberately bounds the number of branches it will inspect.
+Add a fourth row, y gives 0. Let x be limited to 0 and 1 and leave y unspecified. There are still only two cases we need to refute. Both fail before y matters. More generally, try every joint choice of the finite ranges, leaving the other blanks free. Rejection in every branch is decisive. A surviving branch is decisive for existence only if its required values are admitted. The reader deliberately bounds the number of branches it will inspect.
+
+**Why the range is still needed after a merger.** Let a and b each give 0. Only a has a stated range, containing just 0. If they agree, their common value must be 0. It does not follow that b can take 0. Giving b the range {0} allows equality. Giving b the range {1} excludes it. The original rows work under both completions. The earlier version of the worksheet gave a false positive by forgetting which of the two ranges was still missing. The revised comparison keeps the original restriction as a bound on candidates and withholds a witness until all required permissions are present.
 
 ## What an earlier part must preserve
 

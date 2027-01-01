@@ -196,3 +196,48 @@ for(const [mode,n,p] of [['same',2,0],['changed',4,2],['all',2,0]]){
   }
 }
 console.log('Checked all three applications of the four-member pair deduction.');
+// Compare a declared blank to a different blank with a missing range.
+// The known range supplies a necessary condition, never a licence to fill.
+let partial=0;
+for(let mask=0;mask<4096;mask++){
+  const at=i=>['0','1','?x','?y'][(mask>>(2*i))&3];
+  const table=['Row|In|Out',...[0,1,2].map(i=>[i,at(2*i),at(2*i+1)].join('|'))].join('\n');
+  if(!table.includes('?x')||!table.includes('?y'))continue;
+  for(const given of [['0'],['0','1']]){
+    const example=table+'\n\n?x|'+given.join('|');
+    for(const pair of [['?x','?y'],['?y','?x']]){
+      const {result,comparison}=B.examine(example,false,pair);
+      const {joined,status}=comparison;
+      const possible=given.some(v=>{
+        const val=i=>at(i).startsWith('?')?v:at(i);
+        const f=new Map([0,2,4].map(i=>[val(i),val(i+1)]));
+        return [0,2,4].every(i=>f.get(val(i))===val(i+1));
+      });
+      assert.equal(joined.state,possible?'unknown':'none');
+      assert.equal(status,result.state==='none'?'impossible':possible?'open':'conditional');
+      assert.ok(joined.count==null&&joined.firstSuccess==null&&joined.proof?.witness==null);
+      assert.deepEqual(joined.missing,['?y']);
+      partial++;
+    }
+  }
+}
+const incomplete='R|I|O\nA|?a|0\nB|?b|0\n\n?a|0';
+for(const names of [['?a','?b'],['?b','?a']]){
+  for(const [extra,status] of [['','open'],['\n?b|1','different'],['\n?b|0','compatible']])
+    assert.equal(B.examine(incomplete+extra,false,names).comparison.status,status);
+}
+{
+  // Multiple projected fields with one common source, no visible copy.
+  const c=clone(arrival);
+  for(const r of c.rows){
+    r.cells.last=clone(r.cells.tick);
+    r.cells[one.target]=clone(c.rows[0].cells[one.target]);
+  }
+  c.domains.last=[12,13];delete c.domains.tick;
+  const multi={...both,view:['tick','last'],hide:[...both.hide,'0.last','1.last']};
+  const s=G.options(c,multi)[0];
+  assert.equal(s.mode,'shared');
+  assert.equal(s.state,'unknown');
+  assert.equal(s.firstSuccess,undefined);
+}
+console.log('Checked',partial,'comparisons with only one supplied range.');

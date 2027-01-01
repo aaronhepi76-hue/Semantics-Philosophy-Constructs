@@ -1,0 +1,1174 @@
+Computational Semantics and Fable Inquiry
+1 January 2027 · Memory and observation
+
+01    What the two answers concern
+02    What has to survive an interruption?
+03    Which delivery settles an earlier one?
+04    A correction about two unknowns
+05    The argument for any number of steps
+06    What could have refuted the claims?
+07    How to repeat the checks
+
+
+01    DID SHE REGISTER THE CHANGE?
+
+Suppose Ada receives 0, then 1, then 0.
+
+At the first change she could enter the value she just left, 0. At the second she could
+replace that entry with 1. So at the end the entry would say 1.
+
+There is a second way of arriving at 1. Keep track of whether both values have appeared. If
+they have, give the opposite of the last value received.
+
+These two operations give the same answer on every binary sequence when each change is
+entered. The second can give the answer without ever making the first entry.
+
+1. Where their answers separate
+
+Leave the readings alone. Let the second change reach the comparison but prevent it from
+replacing the first entry. Now the surviving entry says 0. Recalculating from the three
+readings still gives 1.
+
+Change which entries are made
+
+The first result concerns an earlier act. The second concerns the changes in the signal. The
+act can fail to keep up with the signal. That difference gives us a way to ask whether a
+later activity depends on what was actually registered.
+
+There is a limit. Suppose a third device has a record of every interruption. It could
+recalculate the surviving value too. So we can rule out an explanation using only the
+readings. We still need to establish which information reached the later activity and how it
+used it. The complete argument
+
+2. A mistake about two unknown values
+
+I was trying to improve the reader’s treatment of missing information. It had stopped when a
+number was missing even though the argument needed only that two copies of the number had to
+agree.
+
+This led to a different problem. Two starting values each pass through the same unknown
+operation twice. One ends at 0, the other at 1. The starting values must differ. I wrote in
+the draft that either order was possible on two values. That was wrong.
+
+There are only four rules on 0 and 1. Two are constant, so they cannot give different final
+answers. The rule that returns its input preserves the order. The rule that exchanges 0 and
+1 also preserves it when applied twice. The starts have to be 0 and 1 in that order. We
+still cannot tell which rule acted.
+
+With three values, either starting position can have any of them. Yet only five ordered
+pairs are possible. The unequal pair (1,0) still fails. A fourth value lets a single rule
+exchange the starts in two steps.
+
+See all the possible pairs · What was supplied in the four rows · The proof for any number
+of steps
+
+The correction matters. Listing every value that each position could have taken, even with a
+note that they must differ, can discard a real restriction on how they could occur together.
+The reader can now show these combinations for any selected two blanks after a completed
+finite search. Two at a time need not capture an entire arrangement. ## 3. Can another
+reading tell us what the first one was?
+
+Under those same binary conditions, a first delivery of 0 leaves the starting value
+uncertain. A later delivery of 1 rules out the constant rules. So we can now tell that the
+earlier delivery started at 0. We never went back to its source.
+
+For a finite set of values, allow every sequence of starts. Apply one unknown function a
+fixed positive number of times on each occasion. See only the deliveries. An individual
+start can be settled exactly when every possible value has appeared among the deliveries and
+every possible cycle length divides the number of applications. The possible cycle lengths
+run from one to the number of values. Three values require a multiple of six applications,
+four a multiple of twelve.
+
+This is a result about a very particular set of conditions. If the operation can change from
+occasion to occasion, even a complete set of deliveries need not settle the first value. The
+proof and its limits
+
+Now separate the first three binary deliveries from the fourth. Let the earlier part send
+just one message. The later part must return the starting value when determined and give a
+separate reply when it remains open.
+
+Compare the three uses
+
+The fewest possible messages are three for the latest delivery, four for one earlier
+position fixed in advance, and eight for any of the three earlier positions if the selection
+is made later. These numbers count possible messages. Three binary digits are enough to
+distinguish eight of them. The last use requires the order, even though the later operation
+returns only one value.
+
+The operation in section 1 avoids supplying a position to the later process. The most recent
+successful entry determines which earlier delivery matters. With two symbols there are three
+possible final messages, including no entry. With interruptions, the part that compares
+deliveries and updates the entry can need six states while it is still working. It receives
+each new value and permission to enter a change. It needs the latest delivery and what was
+last entered. Those can vary separately.
+
+Move the comparison outside the part we are counting. Let that part receive the new value
+and a signal that says whether a write actually occurred. Three states now suffice
+throughout. When a write succeeds, save the opposite of the new value. Otherwise leave the
+entry alone. The incoming signal already carries the result of work done elsewhere.
+
+4. How this changes the account of Ada
+
+We should distinguish four statements.
+
+1.  A change reached an operation.
+2.  The operation registered something on that occasion.
+3.  A later activity could work out what that registration would have been under ordinary
+    conditions.
+4.  A later activity received a consequence of the actual registration and used it.
+
+The first two can come apart at the point of entry. The third can hold with no preserved
+entry. The fourth could hold because the registration altered a later response, even if no
+later activity encountered the entry as an input.
+
+For memory to supply a fresh contact, we have been looking for a surviving source, a later
+access to it and a new difference taken up in that later activity. We now have a sharper
+reason for separating the act of registering from the value that would normally have been
+registered. If the question is what Ada observed, we need cases where those can diverge. The
+binary example supplies a comparison. It leaves open what makes that earlier act the subject
+of the later observation.
+
+What was supplied. The readings arrive in order. The common function, number of applications
+and allowed alternatives are given in the mathematical problem. We also give the update,
+suppression and stopping conditions. The requested uses are ours.
+
+What was constructed. The investigator’s reader derives exclusions, produces example
+assignments and groups early histories by what later replies require. The earlier Ada
+machines remain as they were. No new Ada experiment was conducted.
+
+What I infer. A complete account of memory for this layer needs to say which distinctions
+can be formed, which ones have to remain accessible while an activity is still changing, and
+which survive into a later use. Asking how much information remains at the end alone misses
+the middle question. None of this requires Ada to criticise an explanation or justify a
+belief. ## 5. What the reader can now check
+
+The earlier challenges remain reproducible. The three principal changes are these.
+
+-   A missing number. In the archived arrival case, two records demand different replies
+    from the same step. If both are copies of one value, hiding both numbers cannot rescue
+    that instruction. If they are independent and their ranges are unknown, the conclusion
+    stays open. With one visible copy the common source pins the other to 24. Inspect the
+    copies
+-   An effect attributed to the wrong order. The reader checks the fifth response before and
+    after an interruption within each order. It retains the reported effect separately. A
+    disagreement or an unavailable comparison flags the claims depending on it. A matching
+    entry elsewhere cannot repair the missing comparison.
+-   An instruction whose meaning changed. The reader recognises a short explicit list of
+    complete instructions in the two-switch table. It can distinguish a requirement to agree
+    from a requirement to differ. A new qualification it cannot interpret leaves the
+    requirement unavailable.
+
+The worksheet separates an impossible task from a real requirement that two values differ.
+The returning pairs show how giving a later activity a different input can remove its need
+for a distinction. A task that permits a common message need never have been implemented
+that way.
+
+A review exposed a further error. When one blank had a known range and the other had none, I
+had let the known range stand for both. That range can rule out candidates. It cannot
+establish that a surviving candidate is available to both. The corrected worksheet keeps
+that case open.
+
+The browser works offline. It can download review notices. The repository rechecks those
+notices before keeping a warning in project memory. The review follows named premises and
+recorded dependencies. A newly written interpretation still requires a separate assessment.
+
+How to check the revision · The original questions · What followed from the correction
+
+
+02    WHICH CHANGE DID ADA REGISTER?
+
+There is a way to remove the position we handed to the later operation. Let something that
+happened earlier determine which occasion will matter.
+
+Suppose a signal can be 0 or 1. Whenever it changes, an operation enters the value just
+left. Another change replaces that entry. If nothing has changed there is no entry. We stop
+making entries at a boundary. We want the last entry made before that boundary.
+
+After 0, 1, 0 the entry is 1. After 0, 0, 1 it is 0. Which particular transition matters
+depends on the history. No later instruction names a position. We supplied the comparison,
+which side of the change to enter, the replacement rule and the boundary. We did not supply
+the answer for any history.
+
+This is a proposal on paper. The calculation below is about an automatic use of an earlier
+value. It does not establish that the existing Ada has observed her own observation.
+
+1. The first difficulty
+
+A second device could watch only for the appearance of both values. When the last signal
+arrives, if both have appeared, give the opposite of this last signal. Otherwise give no
+entry.
+
+They will agree on every nonempty binary sequence. Once a change has occurred, consider the
+final uninterrupted run of the last value. The value immediately before that run has to be
+the other one. The second device need never have made the individual entries along the way.
+
+If we want to show that the earlier entry mattered, asking whether a later answer was right
+will never settle this comparison with those provisions intact. Even checking arbitrarily
+many more of these sequences would leave the two explanations together.
+
+2. Hold every delivery fixed
+
+Suppose the comparison can still receive every signal even when the operation that makes an
+entry is interrupted. Suppressing an entry leaves the previous entry alone. The point of
+comparison still advances. Start with no entry.
+
+Deliveries   Enter at 0 → 1   Enter at 1 → 0   Last actual entry   Recalculate from deliveries
+                                                                   alone
+----------   --------------   --------------   -----------------   ---------------------------
+010          No               No               None                1
+010          Yes              No               0                   1
+010          No               Yes              1                   1
+010          Yes              Yes              1                   1
+
+
+Any later inputs may be held identical. The second line is important. It separates an
+earlier registration that survived from a fresh calculation even if the later activity
+already knows that some registration took place. It cannot tell which by consulting the
+deliveries alone.
+
+A record of the interruptions and deliveries would let another device reconstruct these
+answers without ever consulting the entries. The last two rows also leave the same last
+entry while differing about the first registration. So the comparison can exclude an
+explanation using the deliveries alone. It cannot establish a particular causal route. If
+every permitted input and every surviving effect on an activity are identical, that activity
+cannot respond differently to the two histories.
+
+The usual distinction between assignment and observation matters here. The gate can be a
+supplied intervention on the earlier operation. It cannot double as an unacknowledged signal
+to the later activity. To claim a specific route one would need to follow what survives,
+compare what reaches the later operation when that route is interrupted, and consider other
+ways it could reconstruct the same answer. A separate result on two times of intervention
+shows why looking at only one end can fail.
+
+3. How this connects to the starting values
+
+Retain the conditions of the earlier calculation. Each delivery is the result of applying
+one common unknown function k times to an original value. Only the delivery is compared.
+There are t early deliveries up to the boundary and h ≥ 1 later deliveries after it. No
+later delivery can replace the entry. They can still restrict what its underlying original
+could have been.
+
+For the last successful entry, return the original value underlying the delivery just left
+if all compatible histories agree. Return open if they disagree. Return no entry if nothing
+was entered. These responses and the distinction between open and no entry are supplied
+requirements. Neither uncertainty nor failure need be a judgment made by the machine.
+
+With two symbols and k = 2, any change certifies that both deliveries occurred. Its original
+is then determined. So the tables in sections 1 and 2 also apply to this extended use. With
+more values, an entry can exist and the original still be unsettled. For example, on three
+values, k = 6, early 01 leaves an entry of 0. A later 1 leaves its origin open. A later 2
+settles its origin as 0. The same entry can serve either continuation.
+
+A change of delivered values requires different originals under the shared function. Equal
+deliveries do not in general exclude a change of originals. This comparison handles a change
+in what arrived. It cannot establish that every change outside arrived. ## 4. The same
+amount of memory can preserve different distinctions
+
+Take two symbols, k = 2, t ≥ 2, h ≥ 1, and let every change make an entry. Consider the
+minimum message at the boundary.
+
+Early history   Memory sufficient for the latest        Memory sufficient for the latest
+                reading after the boundary              earlier change
+-------------   -------------------------------------   --------------------------------------
+00              Only 0                                  No entry
+11              Only 1                                  No entry
+01              Both                                    Left 0
+10              Both                                    Left 1
+
+
+The table uses t = 2. For longer t repeat the final symbol. Both uses need three messages.
+For the first use the continuation containing only 1 separates 00 and 11, and a constant
+continuation matching a constant history separates it from either mixed history. For the
+second use the three different answers are already determined. Each use groups together two
+histories the other needs apart.
+
+If either use may be required after the message has been sent, four messages are necessary
+and sufficient. Every nonempty binary history is constant 0, constant 1, mixed ending in 0
+or mixed ending in 1. These are exactly the four combinations. An equally small memory
+prepared for one use can be inadequate for another.
+
+What if the operation has to keep going?
+
+A message sufficient at the boundary need not be sufficient before it.
+
+If the next early delivery is guaranteed and every change makes an entry, the three messages
+“only 0”, “only 1”, “both” work before the boundary. Update this set with each delivery. On
+the final early delivery, the supplied indication that it is final lets the mechanism change
+what it retains. It now keeps no entry or the opposite of the last value, according to
+whether both values have appeared. It has three possibilities before and three afterwards,
+with different meanings. This assumes the change of stage is supplied. A counter to signal
+the last step is not included.
+
+Three possibilities are also necessary at any cut with at least two early deliveries already
+received and at least one still to come. Appending only 0 or only 1 distinguishes the
+constant histories from each other and from the mixed ones.
+
+If instead an unannounced stop may be declared immediately after any delivery, the machine
+must be ready to give the entry now and to keep updating. 01 and 10 differ if we stop now.
+00 and 11 differ if we first append 0. Every constant history differs from every mixed
+history on stopping now. Four states are needed once two deliveries have been received.
+Keeping the last symbol and whether a change has occurred suffices. A signal available with
+the last delivery and a stop available only afterwards grant different access.
+
+If an entry can be missed
+
+Continue to use two values and k = 2. Count the whole early mechanism, including the
+comparison. At each step after the first, the external inputs are the delivered value and a
+permission bit. Permission lets an entry occur if there is a change. It does not say whether
+there was a change. Every such input sequence is admitted. The mechanism has to determine
+whether an entry occurs and retain its effect. The later operation has only the message sent
+at the boundary and the later deliveries.
+
+At the boundary the last actual entry or no entry still suffices. The three alternatives are
+achievable once t ≥ 2. The situation before the boundary is different. With three or more
+early deliveries already received and at least one still to come, six states are necessary
+and sufficient, even with the boundary known in advance.
+
+Keep the last delivered value (two alternatives) and the last actual entry (three). All six
+occur. For a final delivery 0 use 000, 010 with the second change suppressed, and 010 with
+the second change entered. These give none, 0 and 1. Exchange 0 and 1 for the other three.
+Repeating the last delivery extends the examples.
+
+-   Two different entries remain different if all further entries are suppressed.
+-   For the same entry but different last deliveries, send the common entry as the next
+    delivery and enable that comparison. If the common entry is absent, send 0 instead. Only
+    one preparation changes. It enters the opposite symbol. From there suppress any further
+    entries. The two final replies differ.
+
+After just one delivery the two last values are possible with no entry. After two, four
+combinations occur since a successful entry must still be the opposite of the last delivery.
+The same argument separates the attainable combinations.
+
+The increase from three to six distinguishes two requirements on a mechanism still at work.
+It does not imply that the final message has become larger. If the early mechanism has
+access only to deliveries and no effect of the interruptions, no amount of storage for those
+deliveries suffices. ### If another part already did the comparison
+
+Count only a recorder that receives the new value and a signal of whether a write actually
+succeeded. Now three states suffice throughout. On a successful write save the opposite of
+the new value, otherwise keep the previous entry. Start with no entry. From two deliveries
+on, all three states are necessary. All three are attainable, and a continuation with no
+writes leaves all three different.
+
+Why doesn’t the earlier proof force six states here? Start with 000 or 111 and no entry.
+Supply 0 and permission. These inputs are identical for the two whole mechanisms. Only the
+second makes an entry. The two downstream recorders therefore receive different signals of
+success. Their subsequent inputs already tell them apart. We have moved the comparison
+outside the part whose memory we are counting.
+
+This also illustrates a limit on the interpretation. A signal announcing a successful write
+can let a later part reproduce the content without reading the written value. The success
+signal itself already transmits a consequence of what happened. What remains unsettled is
+whether the stored entry was ever consulted.
+
+5. More than two values
+
+Return to uninterrupted entries. Assume at first that every length through n divides k. Let
+S be the set of early deliveries so far and s its size. A message is minimal if it groups
+together exactly the histories requiring equal replies on all permitted common
+continuations.
+
+At the boundary all constant histories can share one no-entry message. Among histories
+having an entry, s ≥ 2. Those for which n−s > h all have the open reply. They share one
+further message if any such histories exist. Each remaining history needs its set S and the
+symbol just left. For every such S any of its s values can be the last one left. List all
+members once ending with the desired departure and another symbol, then repeat the final
+symbol to the required length.
+
+Two different completable sets are separated by completing one while omitting a symbol
+missing from the other, as in the earlier calculation. Two different departures on the same
+set are separated by completing that set. Thus the minimum is
+
+1 + [t ≥ 2 and 2+h < n] + Σ s C(n,s),
+
+with s from max(2,n−h) through min(n,t). Brackets count one if true and zero otherwise.
+
+Before the boundary, let u ≥ 1 more early deliveries be certain to arrive. Let b be the
+latest delivery so far and p the last symbol left so far, if any. For each history use the
+first applicable row.
+
+History so far                     Exactly what must remain distinguishable
+--------------------------------   -----------------------------------------------
+Constant                           The one symbol b, with the fact it was constant
+Mixed, n−s > u+h                   One common open response
+Other mixed histories, n = 2       One common mixed history
+Other mixed histories, n−s > h+1   S alone
+Other mixed histories, n−s = h+1   S and b
+Remaining mixed histories          S, b and p
+
+
+Here is the proof. A constant history followed by u copies of its own symbol still has no
+entry, distinguishing it from any other constant and every mixed history. An incompletable
+mixed history must stay open. For other mixed histories, a continuation of u+h deliveries
+can still complete the set. Different sets are separated by completing one and leaving the
+other incomplete. The location of the boundary cannot remove the fact that some change
+occurred.
+
+On a common set, if those u deliveries themselves change at least once, the final departure
+is determined by them. If all u deliveries equal y, the final departure is b when y differs
+from b, and p when y equals b. To make this difference matter the full record must still be
+completable.
+
+-   When n−s > h+1, no constant early continuation can make it completable.
+-   When n−s = h+1, the constant must be outside S. It differs from b and therefore exposes
+    b alone. Use that value and supply the other missing symbols later.
+-   When n−s ≤ h, every constant can be followed by a completion. For n ≥ 3, two different
+    b’s are separated using a y different from both. For fixed b use y=b to expose p. For n
+    = 2 the answer on mixed histories is always the opposite of y, so neither older value is
+    needed.
+
+If some length through n fails to divide k, no origin can be forced. At the boundary
+distinguish only whether a change occurred. Before it, constant histories still have to
+retain their value and mixed histories all agree. Empty groups in these descriptions count
+for nothing. These are exact requirements at a cut. They do not prescribe a particular
+representation or include the cost of determining when the cut is reached.
+
+Check the finite cases. The proof covers the other sizes. The gate count in section 4
+concerns the binary case only.
+
+
+03    WHEN DOES ANOTHER READING SETTLE AN EARLIER ONE?
+
+Suppose we first receive 0. With two symbols and the same rule applied twice, the starting
+value could have been 0 or 1. The identity rule would allow the first. A rule that always
+gives 0 would allow the second.
+
+Then we receive 1. This rules out both constant rules if the operation has stayed the same.
+Either remaining rule leaves a value where it began after two applications. So that earlier
+0 must have started as 0. We did not return to the first thing. The second contact
+restricted what could have happened on the first.
+
+What allowed the later reading to do that? And if this works, why have a memory at all?
+
+1. The conditions
+
+-   There are n distinct values with n ≥ 2. Each occasion starts with one of them. Every
+    sequence of starts is permitted.
+-   On each occasion the same unknown function on these values is applied k times, with k a
+    known positive integer. No further state or input enters. Every such function is
+    admitted. The ending value is delivered faithfully.
+-   An outside specification calls for the initial value for one occasion if every
+    compatible history agrees about it, and the reply open otherwise. There is always at
+    least one compatible history, because the identity function is allowed.
+-   The deliveries and which one is of interest are unambiguous for now. Nothing in this
+    problem addresses how the occasions were separated or how the rule was obtained.
+
+This specification can be met by automatic operations. The request for an explanation and
+the criticism of its assumptions belong to us.
+
+2. The criterion
+
+A start is determined exactly when every value has been delivered somewhere in the record
+and every integer from 1 through n divides k. If so, every start is its own delivery. If
+either condition fails, each position considered on its own is unsettled. There can still be
+restrictions on combinations of positions.
+
+Missing value. Suppose z never appears. For any position with delivery y, choose the rule
+that takes z to y and fixes every other value. Give this position the start z. Give all the
+others their own deliveries as starts. It fits the record, as does the identity. They
+disagree on that position. These alternatives may use different candidate rules for
+different positions.
+
+No missing value. All n outputs have been reached. The image of the iterated function lies
+inside the image of the original function. This original function must be onto and, on this
+finite set, a permutation. Its cycles have lengths from 1 through n. If every such length
+divides k, following any cycle for k steps brings every value back.
+
+A length that does not divide k. Take any delivered value y. Place it on a cycle of such a
+length and fix all remaining values. The k-step operation is invertible and moves y.
+Choosing the inverse image for each delivery gives the entire record again, this time with a
+different start at that position. This works for any record and for any proposed position,
+whether or not all values appeared.
+
+With three symbols, using the rule twice no longer suffices even if we have seen all three.
+A cycle of three is the obstruction. Six applications suffice once all three have been seen.
+With four symbols the first such number of applications is twelve.
+
+There is no general deadline by which a missing value must arrive. If only one value is
+missing, the next contact could be the one that settles everything. And if a cycle obstructs
+the deduction, arbitrarily many further deliveries of this same type cannot dispose of that
+rival. New access to intermediate states, constraints on starts or another way of using the
+rule can change the argument.
+
+3. What has to cross a break?
+
+There are t ≥ 1 early deliveries. At the break, one message from this part of the history
+passes to a later operation. Then h ≥ 1 further deliveries arrive. The later operation can
+use all h of them. It has no other information about the earlier part. The two lengths are
+given. We count different possible messages. We do not count bits, cells, work done, storage
+throughout the operation or how a device is wired.
+
+Two early histories can have one message precisely when every permitted continuation,
+including any permitted later selection, requires the same reply. If they disagree on one
+continuation a shared message would force an error there. In the other direction one can
+always send the name of the group with identical future replies and use those replies. This
+is the reasoning behind earlier work on retaining a use.
+
+For two symbols and two applications let three deliveries precede the break, then one
+follow. The last two columns use the very same histories.
+
+Before   After   Start of the latest   Start of the first
+------   -----   -------------------   ------------------
+000      1       1                     0
+111      1       Open                  Open
+010      1       1                     0
+100      1       1                     1
+
+
+The last two histories agree on the very last early reading as well. Both have already
+delivered both symbols. Whatever comes next, they agree about its start. They disagree about
+the first one.
+
+Required automatic use          Least possible number of        Sufficient information in this
+                                messages                        example
+-----------------------------   -----------------------------   ------------------------------
+The latest delivery             3                               Only 0 seen, only 1 seen, both
+                                                                seen
+
+One early position known in     4                               Which values appeared and
+advance                                                         which was at that position
+
+Any one of the early            8                               Which ordered three deliveries
+positions selected only at                                      occurred
+the end
+
+
+The third use requires eight distinguishable messages even though only one value will be
+returned. It does not require eight storage locations. Three binary digits suffice. ## 4.
+Exact answer for any n, t and h
+
+If some cycle length fails to divide k, the only required response is open. One constant
+message suffices for all three uses. For the rest of this section assume every length
+divides k.
+
+Let S contain the distinct early deliveries and let s be its size. It is possible for the
+later deliveries to complete the set if and only if n−s ≤ h. Call such a set completable.
+All other histories may share one message, since the reply must stay open however the later
+deliveries go. Count this message by U = 1 if 1+h < n, and U = 0 otherwise. Nonempty
+constant early histories are permitted.
+
+Write C(n,s) for the number of subsets of size s. Write P(t,s) for the number of ordered
+strings of length t on a given set of s symbols using every one at least once. For instance
+P(3,2) = 6. For each chosen set, excluding strings that miss at least one symbol by
+inclusion and exclusion gives P(t,s) = Σ over j from 0 to s of (−1)^(s−j) C(s,j) j^t.
+
+In the following sums s ranges from max(1,n−h) through min(t,n). A sum over no sizes is
+zero.
+
+Use                                 Exact number of messages
+---------------------------------   ------------------------
+Latest                              U + Σ C(n,s)
+One fixed early position            U + Σ s C(n,s)
+Any early position selected later   U + Σ P(t,s) C(n,s)
+
+
+To see why different sets have to remain separate, take distinct completable sets S and T.
+If necessary interchange their names so there is a symbol a in S missing from T. Deliver
+every symbol outside S, then fill any remaining places with a symbol other than a. There is
+such a symbol even for n=2. This completes S and leaves T incomplete. A completable and an
+incompletable history differ on any continuation completing the former.
+
+For the same completable set, choose any continuation completing it. A known earlier
+position can carry any of the s values in S. Each is achievable by placing it there and
+filling the other positions with all other members at least once. Different values require
+different replies. If the position may instead be specified later, any two different early
+sequences differ somewhere. Asking for that position after the very same completion
+distinguishes them.
+
+Conversely the messages in the table suffice. Use the later deliveries with S to determine
+completeness. If complete, return the latest delivery, the saved value, or the selected
+entry of the saved sequence as appropriate. For the last use, the sequence itself gives S.
+
+For t ≥ n and h ≥ n−1 this gives 2^n−1, n·2^(n−1) and n^t. Count the middle number by
+picking the marked value first and letting every other value be present or absent. Beyond
+this range, if h stays at least n−1 and t increases, the first two counts stay fixed while
+the third keeps growing. If t+h < n then all three counts are one.
+
+The finite check independently lists candidate functions, finds every possible starting
+value for each delivery in a given set, and compares the required replies across common
+continuations. It checks the actual grouping of histories in both directions. Two different
+groupings can have the same size.
+
+5. What has been assumed about memory?
+
+An early message that allows recovery of one value could be produced without recording an
+observation of it. We allowed the later operation to be told which earlier position
+mattered. And a delivery can be different from the act of registering it. The table cannot
+by itself show that an earlier registration occurred.
+
+Let the rule vary independently across occasions and constant rules can fit every record
+with arbitrary starts. Let a different rule apply at each step but keep these step rules
+shared between occasions. One step can then be an arbitrary permutation and the others can
+be the identity. Again the deduction can fail. A common operation and its precise form are
+doing real work.
+
+The remaining task is to remove the position supplied by the examiner. A change can select
+an earlier occasion automatically. There we can also separate what could be reconstructed
+from what was actually entered.
+
+
+04    WHAT CAN WE KNOW ABOUT TWO MISSING READINGS?
+
+Suppose we have lost all four readings a, b, x and y. We still have a record of how they
+were used. Each row says that one unchanged rule took the input on the left and gave the
+reply on the right. If a name recurs, it stands for one and the same value.
+
+Row   Input   Reply
+---   -----   -----
+A     a       x
+B     b       y
+C     x       0
+D     y       1
+
+
+If a were equal to b, then x would equal y. Then 0 would equal 1. Consequently no working
+assignment can give a and b the same value.
+
+There is a further question. Does any assignment work? Yes, if 0 and 1 are both permitted
+for every blank. Take a and x equal to 0, b and y equal to 1. The rule returns its input.
+
+Correction to the first draft. I thought that reversing the rule would also let me reverse a
+and b. The same rule is used twice. Exchanging 0 and 1 twice leaves each where it started.
+With only two available values a constant rule cannot give two different final replies. That
+leaves just these two possibilities.
+
+Rule               a   b   x   y
+----------------   -   -   -   -
+Return the input   0   1   0   1
+Exchange 0 and 1   0   1   1   0
+
+
+So we know both starting values even though we do not know either intermediate value. The
+hidden intermediate pair must still differ. Knowing the first and last values does not tell
+us which operation was used.
+
+Add a third value, 2. Now take a equal to 1 and b equal to 2. The rule 0 → 1 → 2 → 0 gives 1
+→ 2 → 0 and 2 → 0 → 1. Each of a and b can now be any one of the three values. The possible
+ordered pairs are (0,1), (0,2), (1,2), (2,0) and (2,1). They omit (1,0). The two lists and
+the requirement that the values differ would wrongly admit it. Why a fourth value changes
+this
+
+If we have lost the ranges as well, the contradiction under equality still follows. The two
+examples depend on permission to use those values. If all blanks must be 0, even the
+original four rows fail. A contradiction in the original task cannot by itself identify a
+distinction the recipient had to make.
+
+What did we have to give the argument?
+
+One rule for the whole table suffices. More than we need is supplied here. A and B need only
+use the same rule as each other. C and D can share a second rule. We can give the
+calculation a stage as an extra field. If instead the last two rows can use different rules
+from each other, let all the blanks equal 0. The last two rules can each give their
+specified constant. The conclusion about a and b disappears.
+
+Equally important is the link between A’s reply and C’s input. Keep a single rule
+everywhere. Remove that one link by giving C a new input z. Give a, b, x and y the value 1,
+and z the value 0. Return the input. Now a and b agree even with only two values.
+
+So when we wrote x twice, we already supplied something substantial. We have derived a
+necessary distinction given the correspondence. We have yet to explain how an observer would
+come by that correspondence.
+
+A test for any finite table of this kind
+
+Allow any fixed number of input fields and one reply per row. The first column of labels is
+always outside the rule. Literals are known values. Every other entry names a blank.
+Different names permit equality. The same name requires equality. A named blank may have a
+specified nonempty finite range. An omitted range means we do not know what values are
+available.
+
+1.  Give each blank a class. Repeated appearances of a name start in the same class. Keep
+    each literal at its given value. A class with just one allowed value has that value for
+    comparisons.
+2.  Look for two rows whose inputs have to agree in every position. In any successful
+    filling their replies must agree. Join the classes of those replies. Keep only the
+    values their restrictions allow in common. With one range unknown, retain what the other
+    restricts. With both unknown, keep the new class without a specified range.
+3.  If there is no value in common, the rows cannot be served by a single rule. Otherwise
+    repeat. A reply can itself occur as a later input, so a new agreement can force a
+    further agreement.
+4.  Stop when no further join is possible. To ask whether two blanks could agree, begin a
+    second time with those two names joined. Keep their original restrictions. If the ranges
+    already have no value in common, they exclude equality before we use the rule.
+
+Why a rejection holds. At the start the equalities are supplied. At any subsequent step, if
+all equalities so far hold in every successful filling, two input tuples identified by them
+must always receive equal replies. Joining their replies therefore removes no successful
+filling. This proves each step by induction. Each effective join reduces the number of
+separate classes, so the process terminates.
+
+When this also decides existence. Suppose every blank is expressly permitted to use any of
+the literals or as many new labels as needed. After the procedure stops, give each class
+that has no fixed value its own fresh label. Distinct unfixed classes get distinct labels
+and none collide with a literal. Two inputs now agree only if each position was already
+forced to agree. Their replies agree by the stopping condition. Assign each encountered
+input its stated reply. This is a working rule. Thus under this extra permission the test
+decides existence exactly, without listing tables of possible values. It also decides
+whether an identified pair of names can agree. The procedure is a special case of the
+established method of congruence closure for equality.
+
+It does not follow that we need that many different labels. They were used to show
+existence. No minimum is being claimed.
+
+Why checking each pair once will miss things
+
+Input   Reply
+-----   -----
+0       x
+0       0
+x       1
+
+
+Any two rows can be served by some rule if x can be 0 or 1. The first two need x equal to 0.
+For the remaining two choices of a pair, x equal to 1 works. All three together fail. The
+first two force the last input to be 0, at which point a reply of 1 is impossible. Three
+rows are the smallest example in which every pair can work separately and the whole table
+fails.
+
+Why a range can still matter
+
+Input   Reply
+-----   -----
+0       0
+1       0
+x       1
+
+
+Here no further equality is forced by the procedure. If x can be only 0 or 1, the table is
+impossible. If 2 is admitted it works. If we know nothing about the range we should report
+this uncertainty. The examiner’s supply of new labels in the proof above was an additional
+premise.
+
+Add a fourth row, y gives 0. Let x be limited to 0 and 1 and leave y unspecified. There are
+still only two cases we need to refute. Both fail before y matters. More generally, try
+every joint choice of the finite ranges, leaving the other blanks free. Rejection in every
+branch is decisive. A surviving branch is decisive for existence only if its required values
+are admitted. The reader deliberately bounds the number of branches it will inspect.
+
+Why the range is still needed after a merger. Let a and b each give 0. Only a has a stated
+range, containing just 0. If they agree, their common value must be 0. It does not follow
+that b can take 0. Giving b the range {0} allows equality. Giving b the range {1} excludes
+it. The original rows work under both completions. The earlier version of the worksheet gave
+a false positive by forgetting which of the two ranges was still missing. The revised
+comparison keeps the original restriction as a bound on candidates and withholds a witness
+until all required permissions are present.
+
+What an earlier part must preserve
+
+Write the required reply as a rule of what survives from the earlier activity and what is
+newly available. Suppose two earlier histories permit the same later input, with different
+required replies. Then every exact deterministic replacement must preserve some difference
+between those histories through to that use. That includes information retained outside the
+part we happen to be looking at if it can still reach the use.
+
+The converse for one pair is useful. Suppose a working assignment of distinct messages is
+possible, messages are unrestricted, and each history with a given later input has a
+consistent required reply. If the two histories never disagree on any later input available
+after both, give them one shared message and give every other history its own. For the
+shared message, combine the two lists of required replies. The agreement condition makes
+that combination well defined. This construction may need extra messages. It permits a new
+rule. It says nothing about retaining a fixed earlier arrangement.
+
+This is the same distinction used by the earlier message calculations. The new worksheet
+lets us inspect particular unknown entries and additional constraints on them. A finite
+range, a requirement to use the same rule for several steps, or a further obligation of the
+same message can change the answer. Two successful mergers considered separately need not
+work together.
+
+What if we obtain a second copy of an input value by doing the calculation again? The
+argument above survives. An assertion that the original result travelled to the later site
+may fail. The two routes give precisely this limitation.
+
+
+05    WHICH ORDER SURVIVES?
+
+Two values pass through the same operation twice. The first ends at 0. The second ends at 1.
+
+With just two values available we can tell which was which at the start. With three we can
+no longer tell either starting value. Even so, we can still exclude the possibility that
+they started at 1 and 0 in that order. With four values even that exclusion goes away.
+
+One reason for studying this example is that a list of possibilities for each reading can
+lose something important. Even adding “the readings must be different” need not restore what
+was lost.
+
+The problem
+
+There are n distinct values, including 0 and 1, with n at least two. A single unknown
+function f takes a value to a value from this same set. It has no other input, state or
+source of variation. Use it k times, with k a positive integer. Call the result of those k
+applications g. We are given g(a) = 0 and g(b) = 1. Each proposed pair of starts may use a
+different candidate f, but one candidate must serve both paths throughout. There are no
+other requirements on f.
+
+Which ordered pairs (a,b) work? The following four cases exhaust the possibilities.
+
+1. Equal starts never work
+
+The replies would still agree at every step.
+
+2. The exchange (1,0)
+
+Write k as a power of two times an odd number. Let L be twice that power of two, including L
+= 2 when k is odd. The exchange works exactly when n is at least L.
+
+Begin at 0. After k steps we must be at 1. After k more we must be back at 0. From the first
+step we are therefore on a cycle. Its length d divides 2k but does not divide k. Such a
+divisor must contain the full power of two in 2k, so the smallest d is L. Conversely put 0
+and 1 opposite each other on a cycle of length L. The k steps go halfway round an odd number
+of times. This exchanges them. Fix any unused values.
+
+For k = 2 the smallest cycle is 0 → 2 → 1 → 3 → 0. For k = 3 a swap works. For k = 4 we need
+eight values.
+
+3. One start is the other path’s end
+
+Take (1,x) or (x,0) where x is neither 0 nor 1. We need three distinct points x → t → z
+under g. For (1,x) these are x → 1 → 0. For (x,0) they are x → 0 → 1.
+
+This works if and only if at least one of the following holds.
+
+-   Some integer d with 2 ≤ d < n does not divide k.
+-   n does not divide 2k.
+
+For the first condition, make a cycle of d values with t and z separated by k forward steps.
+Keep x outside it. On the cycle find the point s that reaches t in k steps. Set f(x) = f(s).
+After one step the path from x follows the path from s, so g(x) = t and g(t) = z.
+
+For the second, use a cycle of all n values. Put x, t and z at positions 0, k and 2k counted
+round it. The condition ensures the three positions are distinct.
+
+Now suppose both conditions fail. If f uses a cycle of all n values, 2k steps return every
+value to its start. Otherwise every cycle has length less than n and divides k. Also k ≥ n
+− 1. By k steps every starting point has reached a cycle, since there are only n values to
+visit. Another k steps then leave that point unchanged. In the first case g(g(x)) = x, in
+the second g(g(x)) = g(x). Both forbid the three distinct points.
+
+4. Every other unequal pair works
+
+Fix 0 and 1. Send a to 0 and b to 1. In the remaining cases these instructions never
+conflict. Fix any unused values. One step suffices and further steps preserve the replies.
+
+The number of steps matters
+
+Values   Steps   Exchange   Three distinct points   Possible ordered starts
+------   -----   --------   ---------------------   -----------------------
+2        2       No         No third value          1
+3        2       No         Yes                     5
+4        2       Yes        Yes                     12
+4        4       No         Yes                     11
+4        6       Yes        No                      8
+4        12      No         No                      7
+
+
+Six applications with four values are particularly revealing. A cycle of four allows the
+exchange. Every shorter cycle returns to its start in six steps, and a cycle of four returns
+in twelve. Consequently a path going from 2 to 1 and then from 1 to 0 in blocks of six steps
+cannot occur. Exchange and passage through three different values are independent
+restrictions.
+
+Change the grant. Let the step number be available as an additional input. At the first step
+send a to 0 and b to 1. At every other step return the input unchanged. Every unequal pair
+now works. A device with changing internal state may also have more possibilities than our
+one-input rule. A record with repeating column headings does not establish that either
+exclusion holds of such a device.
+
+Counting the fillings
+
+For two steps write the paths a → x → 0 and b → y → 1. We count assignments of the four
+blanks. A filling must have a ≠ b and x ≠ y. An overlap between the two sets {a,b} and {x,y}
+requires the two instructions for that input to agree.
+
+Number of shared values   Why                                               Number of fillings
+-----------------------   -----------------------------------------------   ------------------
+0                         All four inputs are distinct.                     n(n−1)(n−2)(n−3)
+1                         a=x forces x=0, a=y forces x=1, b=x forces y=0,   4(n−1)(n−2)
+                          b=y forces y=1. In each case two further
+                          distinct values must be chosen.
+
+2                         On this pair f must be a permutation whose        2
+                          square has image {0,1}, so the pair is {0,1}
+                          and the order at the start is (0,1).
+
+
+Thus we have 2, 10 and 50 fillings for two, three and four values respectively. These counts
+do not measure the plausibility of any history.
+
+For a fixed unequal (a,b), let [P] be 1 when P holds and 0 otherwise. The three counts in
+the same order are
+
+-   D = (n−2)(n−3).
+-   E = (n−2)([a=0]+[b=1]) + [0 outside {a,b}] + [1 outside {a,b}].
+-   F = 2[(a,b)=(0,1)].
+
+For E, the same-side overlaps fix a=0 or b=1 and allow n−2 choices for the remaining
+intermediate. Each opposite-side overlap fixes that intermediate outside the starting pair.
+This explains the last two terms. For a complete function, each argument absent from the
+four rows has n possible replies. The number of functions is D n^(n−4) + E n^(n−3) + F
+n^(n−2), omitting empty classes. With four values and starts (2,3), four fillings give ten
+functions.
+
+What was checked
+
+The independent finite calculation lists all 873,611 functions for n from 2 to 7, follows
+each for 1 to 24 steps and compares their possible starts with the construction. The
+changed-step case is checked against the direct proof above. Together these give 6,672 pair
+checks. Every accepted pair includes two paths which can be followed step by step. For 36
+small settings the ordinary worksheet also checks every filling. The proofs carry the claim
+beyond those ranges.
+
+This is a statement about what the given relationships permit. In particular we supplied
+which reply continued which path, the range and the constancy of the rule. The calculation
+neither supplies an account of how a machine obtains those relationships nor establishes
+that it used the surviving restriction.
+
+
+06    CAN WE RECOVER WHICH READING WAS WHICH?
+
+The starting reader is at 0bab416. The first draft incorrectly reversed two binary starting
+values when it reversed the rule. Checking the four rows gave two binary fillings, both
+starting in the same order. Allowing a third symbol gave ten fillings but only five
+different ordered starting pairs. Those results were seen before this extension. They are
+the problem to explain.
+
+Assume a finite alphabet of n values, including 0 and 1. Two earlier values a and b are
+followed through k positive applications of a single unknown deterministic function f on
+that alphabet. The final replies are 0 and 1 respectively. There is no other changing input.
+The length, the common operation and the correspondence between entries are supplied by the
+examiner. Literal values are distinct. Two different names need not have different values.
+
+1.  Explain exactly which starting pairs remain possible after two applications. Does the
+    answer depend on what can be paired, even when each value is individually possible? A
+    working rule with reversed binary starts would defeat the proposed correction. A
+    three-symbol reversal would defeat the next conjecture.
+2.  Ask what changes when k varies. For the reversal, the two named values would need to
+    exchange places on a cycle under k steps. Try to derive an exact condition. Check any
+    more general characterisation by listing the functions on small sets directly. Keep the
+    count of fillings, the count of functions and the possible starting pairs separate.
+3.  Contrast a fixed rule throughout with common but possibly different rules at each stage.
+    Give the second stage its own mark only in the stipulated comparison. A working binary
+    reversal here would show that attributing the result solely to two possible states is a
+    mistake.
+4.  Make the reader display exactly the possible pairings after a finite, completed search.
+    With no working assignments, no value is inferred. Missing ranges and incomplete
+    searches confer no new permissions. Check the exported answers against independent
+    finite cases, and recheck previously saved questions. Do not silently turn the supply of
+    new labels into a fact about a device.
+
+Only logical tables, file checks and proofs are in scope. No run of Ada. A value recovered
+by an outside examiner need never be available to a later internal operation. The question
+for the project is which of these premises can actually reach that operation and what they
+let it do. ## What it would take to return to one earlier occasion
+
+An extension suggested by the binary case. Hold the rule fixed across occasions as well as
+within each. Each occasion starts with an arbitrary symbol independent of the others in the
+sense that all sequences are permitted. Deliver only the final symbol after k steps. The
+examiner asks which initial value is forced by the delivered record and otherwise assigns an
+open response. The distinction between these responses is a supplied specification. No
+question is asked by the mechanism.
+
+Compare three later uses after a prefix of t readings. Let exactly h further readings
+arrive. All are available to the later reader. The early mechanism can send one message
+before those readings. At the end require the forced original value, or the open response,
+for the latest item, for one early position fixed in advance, or for any one early position
+indicated only at the end. First allow the position as a grant. Then ask what remains when
+only one earlier activity, independently identified, can make the request relevant. No claim
+that the construction identifies such an activity on its own.
+
+Conjecture before the new checks. With two symbols and two applications, histories 01 and 10
+can merge for the latest use and cannot merge for the first. With n symbols, if every cycle
+length up to n divides k, seeing all the final values should settle what each delivered
+reading came from. Missing even one value may let a constant segment of a rule supply a
+rival history. The sets of symbols seen, a set plus one marked value, and the early sequence
+are rival forms of memory for the three uses. Short continuations may make part of these
+distinctions idle.
+
+Try to refute this by finding a history with an unobserved symbol but a unique forced start,
+an unrecognised rule with complete coverage that changes the original, a common suffix
+separating two proposed merged histories or an allegedly necessary difference that no
+allowed continuation could expose. Check the smallest cases independently from the table of
+permitted functions. This is a mathematical check on the examiner. No experimental change to
+Ada. ## Let an earlier operation determine where to return
+
+Before checking further tables, try to separate four requirements that might be getting
+conflated. A particular early position can be specified in advance. A position can be
+specified to the reader later. An operation can instead respond to the most recent change.
+And an actual internal registration can have occurred or been missed.
+
+Consider an operation which, whenever the delivered symbol changes, enters the symbol just
+left. The first delivery sets the point of comparison. The entry, if any, survives until
+replaced. At a specified boundary stop making entries. At the end require the value of the
+start underlying the last such entry when forced, the open reply when unsettled, and a
+distinct no-entry reply when no entry occurred. The event concerns a difference in
+deliveries. This does not define every difference between hidden conditions. The later
+reader receives no index. The comparison and the use of the most recent change are supplied.
+The choice of which letter was left and whether such a change ever happened depend on the
+history.
+
+First take two symbols and k = 2. The latest use and the earlier change might each need just
+three messages at the boundary, yet disagree on which histories may merge. I first thought
+that before the boundary four states would be needed, to remember the last symbol and
+whether any change occurred. There is an objection. If one more early symbol is guaranteed,
+and a change has already occurred, the value last left at the boundary is the opposite of
+the last symbol then delivered. The previous last symbol may be dispensable. Check the case
+of a boundary fixed in advance against one that can be declared with no warning after a
+symbol has arrived.
+
+Independently allow or suppress each entry while letting every delivery still update the
+running comparison. Signals showing what happened at the registration are available while
+the early memory is made. Later deliveries stop updating it. An interruption can leave a
+different entry or none. The three possible messages still appear to suffice at the
+boundary. While preparing them, six different states may now be needed after three early
+deliveries, even with a known boundary. If all registration effects are hidden, identical
+deliveries should sometimes require different replies.
+
+Try to defeat these accounts with identical preparations separated by a legal continuation,
+or apparently distinct preparations that give identical results for all continuations.
+Extend the automatic change argument to more than two symbols. Vary which later deliveries
+can still complete the set. Compare an uninterrupted device that makes the entries with a
+device that computes the same answer at the last step. A difference in their outputs without
+changing a premise would defeat the proposed equivalence. This is an additional mathematical
+question suggested by the proof, before any check of the new tables. No Ada experiment is
+proposed here. ## Clarification after the first review
+
+There are two readings of “signals showing what happened at the registration”. The six-state
+calculation counts the comparison and the entry together. Only the new symbol and permission
+arrive. If instead a recorder receives the new symbol and a report of an actual write, the
+comparison has already happened elsewhere. The different input rules give different memory
+requirements. Check both against the same successful and interrupted histories. A second
+check concerns blank ranges. When equality leaves only one candidate because one of the two
+ranges is known, a positive answer is premature if the other range has yet to admit it.
+
+
+07    REPEATING THE CHECKS
+
+Use the project root. The reader needs no network and does not run Ada. The command line
+below uses Python 3, Node.js and, for rendering the reports, Pandoc 3.1.11.1. The optional
+screen checks also use Python Playwright and Chromium. The ordinary project status and
+command line check named claims and can add a warning to the local project journal. Use a
+clean copy to repeat checks without touching working files.
+
+An original question, two previous editions
+
+The old challenge ran on 75d2e59. Follow the original replay instructions with that exact
+copy for the original failures. The first public repairs are in 0bab416. Do not test those
+original expectations against a changed reader. The saved questions, original checks and
+their results have been kept.
+
+    python3 -ISB tools/ada_trace/build.py --check
+    node tools/ada_trace/check_recalculate.js
+    node tools/ada_trace/cli.js --recalculate reports/breaking-trace/questions/arrival-2.json
+
+Ordinary Open accepts a question under the rules which created it. The new reader offers a
+separate recalculation for the two recognised prior versions. It checks the source, question
+structure and permitted controls. The output names the old and new rules. Saving a
+recalculated question gives a current copy. Keep the earlier file for the historical
+reading.
+
+The 24 saved questions are from the first version. For the second the check constructs
+equivalent packets with its rule identifier, after checking source identities. These are not
+a second set of independent historical records. A table provided by the investigator is
+itself the source. This check cannot authenticate how its contents were obtained.
+
+Missing information and memory
+
+    node tools/ada_trace/check_equalities.js
+    node tools/ada_trace/check_orders.js
+    node tools/ada_trace/cli.js --starts 3 2 1 0
+    node tools/ada_trace/cli.js --starts 3 2 1 0 --stages
+    python3 -ISB tools/ada_trace/check_coverage.py
+
+For a table of your own, use a heading, rows and an optional set of finite ranges after an
+empty line. Save these lines in a plain text file.
+
+    Row|Input|Reply
+    A|?a|?x
+    B|?b|?y
+    C|?x|0
+    D|?y|1
+
+    ?a|0|1
+    ?b|0|1
+    ?x|0|1
+    ?y|0|1
+
+Use node tools/ada_trace/cli.js --blanks FILE '?a' '?b' with the file’s path in place of
+FILE. The expected numbers are 2 working assignments out of 16, with one ordered starting
+pair. Add 2 to each range to obtain 10 of 81 assignments with five ordered starting pairs.
+If you omit the ranges, a contradiction from identifying the two starts still follows but
+existence is unresolved under unknown domains. With all ranges omitted, --unrestricted in
+place of --blanks explicitly allows as many new names as needed. Do not treat unknown
+hardware as providing such names.
+
+-   The equality check tries 4,096 labelled three-row tables with a single input and 25
+    choices of restrictions per table, including choices on unused names. These 102,400
+    comparisons contain repeated effective problems. The equality argument rejects 29,220.
+    Enumeration finds another 960 impossibilities. Of these, 900 have both ranges supplied,
+    out of 65,536 such comparisons. The remaining 60 omit a range for a name absent from the
+    rows. Every blank actually present in these 960 comparisons has a finite range. The two
+    techniques serve different purposes. A separate mixed-range example exercises finite
+    cases when other ranges are unknown. The same check covers 5,404 questions about whether
+    two blanks can agree and a further 10,808 comparisons with only one range supplied. It
+    tests both orders. In the display, repeated spaces within a value use the visible escape
+    \u0020 for each space. Downloads retain the actual strings.
+-   The order check enumerates all functions on 2 to 7 symbols and compares the two-step
+    counts and the possible pairs through 24 steps. It checks 36 settings of the ordinary
+    worksheet and the 32 patterns of three binary deliveries with two registration
+    permissions. The proof supplies the general conclusion.
+-   The memory check groups early histories by their exact replies to common continuations.
+    It also groups them by the proposed descriptions. It tests each direction of the claimed
+    agreement. Its 579 partition comparisons include early cuts, different stopping
+    conditions and suppressed registrations. Counts of comparisons include repetitions
+    across lengths. The separate recorder supplied with the comparison result is checked
+    against 10,922 delivery and permission sequences of lengths one to seven. Precise cases
+    and limits ## Evidence, project memory and presentation
+
+    node tools/ada_trace/checks.js
+    node tools/ada_trace/check_readings.js
+    python3 -ISB tools/ada_trace/check_sources.py -v
+    python3 -ISB tools/test_trace_memory.py
+    python3 -ISB tools/test_memory.py
+    python3 -ISB tools/memory.py check
+    python3 -ISB tools/memory.py trace scan
+    python3 -ISB tools/ada_trace/book.py --check
+    python3 -ISB tools/read_registration.py --check
+    python3 -B tools/ada_trace/check_revision_reader.py
+    python3 -B tools/ada_trace/check_reader.py
+    python3 -B tools/ada_trace/check_book.py
+
+The source checks alter copies only. One variant compares each interruption against the
+wrong order’s result. The report of the fifth reply should then disagree with the actual
+sequences. The check follows this through to the two dependent uses and the combined
+comparison. The earlier independent comparison must stay clear. Removing a record, leaving
+an empty order or supplying unrecognised instructions cannot be counted as agreement. A
+change only to the sixth reply leaves this specific fifth-reply comparison alone.
+
+The switch reader recognises complete specified phrases, including two different phrasings
+of the same requirement. A familiar fragment followed by a qualification is refused. This is
+deliberately restricted translation. No test claims general understanding of prose.
+
+There are 68 recorded checks on the existing edition, including the new direct comparison. A
+clean scan covers only the claims explicitly registered. It does not certify every
+conclusion in these papers. The browser can export a notice, but cannot write back to the
+repository. The project verifies the current evidence and keeps an existing warning open
+even after the evidence is restored, pending a recorded review.
+
+After intentional edits, build the reader with
+python3 -ISB tools/ada_trace/build.py --write, then its volume with
+python3 -ISB tools/ada_trace/book.py --write. Render the current paper with
+python3 -ISB tools/read_registration.py. Review the sources and project memory before
+relying on a rebuilt copy.
+
+
+Local project sources
+
+agenda/trace-revision.md
+papers/keeping-the-use.md
+papers/one-process-two-records.md
+papers/which-result-reached-the-site.md
+reports/breaking-trace/README.md
+reports/breaking-trace/replay.md
+reports/memory-as-environment/README.md
+tools/ada_trace/check_coverage.py
+tools/ada_trace/check_orders.js
+tools/ada_trace/orders.js
