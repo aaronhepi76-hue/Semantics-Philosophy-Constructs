@@ -757,3 +757,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which activity · 60aa4dc | Caught | Charge 1s both at source and at every test. Settings and readings both 00 or both 10 give even expenditure 0 or 2 and opposite first settings. |
 | Which activity · 60aa4dc | Missed | Charge one on Different and twice the delivered bit on Same. Every ordinary cost agrees. Inverting only the veto before payment leaves this charge unchanged. |
 | Which completion · d190104 | Missed | Cross only on equal results. Every upstream value test agrees with straight delivery. The selected branch can still change on the equal passage. |
+| Which completion · 2aae5bd | Caught | Ordinary 00 gives 00 and accepting 11 gives 11. The local operation orders suffice despite different times of performance. |
+| Which completion · 2aae5bd | Missed | Starts 00 and 01 give the same three first marks for the same order. The reading loses a starting distinction too. |
+| Which completion · 2aae5bd | Missed | Unlinked first recipients commute even on shared neighbours receiving the same operation. At least n(n−1)/2 directed strokes are required with fixed targets. |
