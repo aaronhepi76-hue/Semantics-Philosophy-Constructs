@@ -17,7 +17,7 @@ An earlier operation at each site has set one of two paths and started work on a
 
 The first reading everywhere was 0. The actual comparison setting s is 0 for Same and 1 for Different. Each site sent out its own second reading y in a sealed piece from the corresponding position. The pieces can exchange positions. Their contents persist. A discrepancy occurs at site i exactly when s at i differs from its own old y. The examiner specifies that exactly those loads should stop.
 
-For this construction, y contains two 1s and two 0s. There may be **zero or one discrepancy**. Every such pair of arrays and every permitted motion can occur together. No signal announces whether the comparisons were correct. We will see where the restrictions enter.
+For this construction, y contains two 1s and two 0s. There may be **zero or one discrepancy**. Every such pair of arrays and every permitted motion can occur together. There is no separate examiner label. Under these promises a simple property of the settings will already reveal **whether** there was a mistake. It is the **location** that needs explaining. We will see where the restrictions enter.
 
 ### What the part controlling the stops receives
 
@@ -115,6 +115,8 @@ Choose any coordinate. The starting record retained the parity of the settings i
 
 On the square, C and D form the lower half. If that half was even, C and D agreed. If it was odd, they differed. A fresh encounter with D now suffices to register what happened at C. In the first worked case the half was even and D gives Same. In the reversed case the same half was even and D gives Different. The stopping part alone gave C in both histories.
 
+In that particular reversal D alone changes. To defeat using just D, compare the following pair. In the first history the old 1s are at A,C and only A registered Different. In the second the old 1s are at A,B and A,B,C registered Different. In both cases the interruption is at C and D gives Same. C's actual setting reverses. The lower parity changes. So one pattern of local replies or one record alone is inadequate for the whole family.
+
 On eight sites there are four members in the half. Three contacts suffice. The next argument shows why a clever selection of just two cannot guarantee the result.
 
 ### Why fewer can fail
@@ -153,10 +155,22 @@ This criterion concerns a **guarantee across histories**. A particular passage m
 
 ## 5. What would defeat the interpretation?
 
-- **An extra signal.** Retain the actual number of Different settings. Given half 1s among the old readings and exactly one mistake, a count above half means the mistaken activity registered Different. A count below half means it registered Same. The additional inspections disappear for that demand. The count does not generally identify the setting at an independently requested site. For example, with one Different at A or at B, old 1s at A,B and one mistake, the count alone is the same. Giving access to j directly also changes the bound.
+- **An extra signal.** Retain the actual number of Different settings. Given half 1s among the old readings and exactly one mistake, a count above half means the mistaken activity registered Different. A count below half means it registered Same. The additional inspections disappear for that demand. On four sites with one mistake, the count together with the starting parities identifies **all** the settings. It gives the value of the unique exception whose place is already known. That ceases to hold at eight sites. With no movement, let the 1s be at 000, 001, 100, 101 or at 010, 011, 100, 101. In both histories take the 1s of s to be the same as those of y except omit 100. The count is three, both P(y) are 000, both P(s) are 100, and both stop 100. An independent request for 000 needs opposite service. Giving access to j directly also changes the bound.
 - **The limit on discrepancies breaks.** In the worked first history reverse only the four settings. The stopping part receives precisely the old signals. It stops C. C is now correct and the other three are wrong. The parities are mutually consistent. A change outside the assumed family need not announce itself. [The general obstruction](how-much-of-the-route.md) already applies if a second error is permitted.
 - **A changed record after preparation.** On the square change only the effect at D after the original parities have been sealed, with service requested for C using the lower pair. Service switches and the original comparison at C does not. The second part could be reporting the present condition of D accurately and employing an old relation that no longer works. This is a different failure from an inaccurate present contact.
 - **A competing route.** Substitute the motion preparation from the second worked history for the first, preserving the original input and the final contacts. The proposed part stops D instead of C. A mechanism consulting a separate log of movements could continue to stop C. Likewise, switch the recovered setting after the last contact and before service. Only a connection that depends on that switch must change its service. These are predictions for specified constructions. No such interventions were run.
+
+### A second route to the same service
+
+Suppose the stopping part discards c(s) and P(s) **after** it sends its instruction. The service part still receives the final half parities, the motion connections and the instruction specifying the set E of stops. For each half, the parity of the earlier settings equals the corresponding parity of the original second readings changed once for each stop in that half. Indeed
+
+**P(s) = L⁻¹(P(z)) ⊕ the sum by ⊕ of the names in E.**
+
+Also c(s) is the parity of the number of stops. Thus the same relation can be recovered without preserving that particular starting record after stopping. Even this route can depend on the earlier comparisons through the instruction.
+
+Changing only D, or changing the final service switch, does not separate these two procedures. After the stop has been fixed, reverse **only** the retained lower-row parity. Keep the stop, memory of motion, returned contacts and D still. The direct use of that parity now reverses service at C. The reconstruction using E leaves service alone. Conversely, keep the initial record and the independently requested site C fixed but switch the copy of E sent to service from {C} to the empty set. The reconstructed lower parity reverses and the direct one stays unchanged. The edits disturb an internal condition after it was formed. They are proposed tests of a pathway, outside the undamaged histories of the proof.
+
+The distinction at the service gate is necessary if its only remaining historical input comes from the new preparation and the two settings require disjoint commands. A physically separate labelled register is one implementation. Other distributions of that distinction can serve equally well.
 
 For the independent service demand, keep all original readings fixed, choose j, and compare a fully correct passage with one in which only the actual setting at j differs. A fresh correct comparison of the readings agrees in those two histories. The proposed service must differ. This separates the actual earlier act from merely repeating the original calculation.
 

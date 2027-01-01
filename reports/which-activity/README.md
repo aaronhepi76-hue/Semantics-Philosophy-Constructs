@@ -4,7 +4,7 @@
 
 [Offline edition](Read.html) · [Plain text](Read.txt) · [Why we changed the question](../../agenda/which-activity.md)
 
-**Could Ada interrupt exactly the right activity while being unable to say what she registered there?**
+**Could Ada interrupt exactly the right activity even though the part giving the order cannot tell what was registered there?**
 
 Yes, in a particular construction. Even after the interruption the part that directed it can be unable to tell which of the earlier comparisons gave Same and which gave Different. If another part can later inspect the effect of a different comparison, it can sometimes recover the one we were interested in.
 
@@ -13,6 +13,8 @@ That gives us a way to separate three things we had come close to treating as on
 1. Something that happened earlier makes a difference now.
 2. Its effect reaches the particular activity concerned.
 3. A later part registers which comparison was actually made.
+
+We also found a case where every stop is wrongly directed and a later part can still recover the individual comparison it needs. [Section 7](#7-what-if-every-stop-is-wrong) explains why.
 
 The new results below are deductions about possible machines. We have earlier records of the first kind of effect. We have no new observation of Ada recognising her own past.
 
@@ -32,7 +34,7 @@ There is a related danger. Even a single unchanging pulse can have different eff
 
 Start four independent activities, A and B in the top row, C and D in the bottom row. Each comparison sets one of two paths, Same or Different, and starts its own activity. The activities are already in progress and separately interruptible before any test.
 
-As before, each first reading was 0. Each actual setting could be wrong. Seal the old second reading at its starting position. There are two 1s and two 0s. Nothing or just one thing went wrong in the earlier comparisons. Let the four sealed pieces move.
+As before, each first reading was 0. Each actual setting could be wrong. Seal the old second reading at its starting position. There are two 1s and two 0s. Either all four comparisons were right or just one was wrong. Let the four sealed pieces move.
 
 The part controlling the stops has limited senses. It gets three kinds of contact.
 
@@ -46,7 +48,7 @@ It receives no intermediate counts, individual marks, addresses carried by piece
 
 Suppose one setting differs from the other three. The two initial half readings locate it, even though they do not say which setting it had. An odd total tells the part this is the one-mistake case. An even total means let everything continue.
 
-**The exceptional activity is correct.** Start with two of each reading. Change one comparison. Its former partner is left alone with the unusual setting. The mistake is at that partner's companion.
+**The exceptional activity is correct.** Start with two of each reading. Change one comparison. Its former partner is left alone with the unusual setting. The mistake is at the other member of the exceptional activity’s original pair.
 
 Which two pieces had equal readings? There are only three divisions to consider.
 
@@ -98,7 +100,11 @@ At the start we retained whether the number of Different settings in the lower r
 
 In the two histories just considered, the lower row had an even number of Different settings. D gives Same in the first history and Different in the reversed one. This lets the service part register what C **actually** did. It can keep that result after contact with D ends and use it to direct service.
 
-What happened at C had already contributed to the earlier record of agreement. Reading D would be useless on its own. Reading that earlier record would be useless on its own. Together they can give us something neither supplies individually.
+What happened at C had already contributed to the earlier record of agreement. That record alone cannot tell what C registered. In the two particular histories above D alone happens to distinguish them. Can we rely on D alone in general?
+
+No. Keep D on Same. In one case just A registered Different, with old 1s at A and C. In another A, B and C registered Different, with old 1s at A and B. In both, C must stop. D still gives Same. The surviving record of whether C and D agreed makes the difference.
+
+There is another way to obtain that record. If we know which activities stopped and how the old readings were divided into pairs, we can work out whether C and D had agreed. Each stop reverses the corresponding result. The earlier record of agreement could have cleared after the stop. To separate the two routes, change that record alone **after** the stop. The first service procedure changes its answer. The second leaves its answer alone. That is an unrun prediction.
 
 **A fresh observation of one memory can restore access to an earlier comparison made somewhere else.** The condition is that an appropriate relation to it has also survived. A new comparison of the original readings could just repeat the correct answer and miss the mistake entirely.
 
@@ -117,17 +123,48 @@ We separated a mathematical question from the particular mechanism. Suppose a fi
 | Six activities, three returned 1s, one discrepancy | 144 for the 720 routes |
 | Any number of activities, one fixed nonconstant count of 1s, up to two discrepancies | Every route |
 
+There is a further distinction at six places. Someone who has already seen the entire route can file it in one of 144 ways and discard the rest. A part that gets each exact exchange in turn and has to stay ready after any exchange needs **240** possible states if it has no other memory. A record sufficient to act on can be insufficient to keep itself up to date.
+
 With two 1s and just one Different, there is an even stronger result. Suppose before the contents arrive a single return position is still free to have **every possible origin**. To guarantee the right stop, the number of activities has to be a power of two. The remaining correspondences must have a particular form. After suitable naming, each changes the same selection of binary coordinates at every position.
 
 We got this constraint by asking which changes could leave the response correct. A square or a cube was not assumed in that proof. It does not follow that a real machine contains anything shaped like either. [The proof and its limits](../../papers/how-much-of-the-route.md) include the cases in the table.
 
 The demand matters. Keep the same four-place sensors and reverse only the earlier settings in the first example. Three settings are now wrong. The part still stops C. It has just stopped the only activity whose setting was right. Its senses have reported their assigned properties accurately throughout.
 
-## 7. Where this leaves the inquiry
+## 7. What if every stop is wrong?
+
+Change the construction. Set the first readings to 0. Give each gate its own actual earlier setting. Allow as many earlier comparisons to be wrong as we like. Send every stored second reading to one gate, one per gate. The connections can be wrong.
+
+Each time a 1 travels, it draws one unit from a common supply. Each time a gate interrupts, it draws another. Let both kinds of work contribute to a single change in that supply.
+
+| Setting at the gate | If 0 reaches it | If 1 reaches it |
+| --- | --- | --- |
+| Same | Nothing is drawn. | Sending and interrupting draw two units. |
+| Different | Interrupting draws one unit. | Sending draws one unit. |
+
+This is the point I found most interesting. Whatever the delivery, each Same contributes evenly and each Different contributes oddly. Consequently a single distinction in the total expenditure tells us whether evenly or oddly many sites registered Different. If the effect of any one earlier setting has since gone missing locally, sensing the others can recover it.
+
+Suppose both sites registered Same. The old readings were 0,1. The second activity should stop. Deliver the readings in reverse. Now the first stops and the second continues. **Both responses are wrong.** The supply has still given up two units. If the first setting can be read, the second can be recovered.
+
+This time there is no limit on the number of mistaken comparisons, and the readings need not be evenly divided. Each reading must be charged as specified. We showed that a two-valued sense of the expenditure has to distinguish even from odd if it is to serve every such recovery. We did not give it a label for any individual act.
+
+### How far does this go?
+
+Allow the first readings to differ. Consider two sites comparing for Same or Different. The first has an earlier 0 and the second an earlier 1. A return of 0 would fit Same at the first and Different at the second. A return of 1 reverses both answers. If 0 and 1 are the only readings possible, **both sites react to precisely the same changes**.
+
+Now allow 2. Changing a return from 0 to 2 reverses the fitting answer at the first site. At the second site both still give Different. The two sites have ceased to react to the same changes.
+
+This gives an exact rule in [a further comparison](../../papers/what-survives-a-wrong-stop.md). Give a service part every original reading, every veto and every actual setting except the one requested. Even then, if the delivery record could send one piece to sites that react differently to a change, recovery can fail. If all the possible destinations of each piece react to exactly the same changes, recovery always works. The destination may remain uncertain **within** such a group. This requires arbitrary contents, one delivery to each site, and a request for any one setting after the route was recorded.
+
+The same division of sites also determines what an isolated gate has to preserve to react to a later reading. That gives us a connection between what one part must remember and which connections between many parts can be forgotten.
+
+## 8. Where this leaves the inquiry
 
 **What we supplied.** One act per position, continuity between that act and an ongoing activity, faithful storage, restricted movement, contacts sensitive to particular relations, limits on discrepancies, the operations that change connections, and what counts as successful interruption and service.
 
-**What the proposed machine would form before use.** The movement pulses would leave one particular arrangement of the three connections. Only when the final contacts arrived would that arrangement direct the stop. Further access to a surviving effect elsewhere would let a later part set a switch for the earlier comparison. No new run has established that a previously built Ada does these things.
+The second construction instead supplies one return per gate, a local veto and a common physical consequence of sending and interrupting. It removes the earlier balance and single-mistake assumptions.
+
+**What the proposed machines would form before use.** The movement pulses would leave one particular arrangement of the three connections. Only when the final contacts arrived would that arrangement direct the stop. Further access to a surviving effect elsewhere would let a later part set a switch for the earlier comparison. In the second construction an already completed activity would change the common supply before the later part made contact with it. No new run has established that a previously built Ada does these things.
 
 **What the old records show.** In the [plate study](../using-a-repeat/records.md#4-an-internal-recipient-can-use-the-result) a repeated signal at a place could mark a plate. Cutting delivery left the repetition detected and the plate blank. The [program](../../experiments/second-use/evidence/uses.py) already included the place in the comparison and in the address of the cell it set. The [anonymous report study](../which-arrival/README.md) instead used constraints on which arrivals could still have reported. Both are relevant. Neither ran the construction above.
 
@@ -135,4 +172,6 @@ The demand matters. Keep the same four-place sensors and reverse only the earlie
 
 [Two other ways to obtain the effects](../../papers/what-the-gate-receives.md) show why it matters where a distinction is available. An automatic gate can use the ages of arrivals to establish individual routes under a restrictive travel law. A further gate with a separate contact can use an instruction that identifies neither the drive nor its setting by itself.
 
-**The next question I would ask** is what happens when the same place makes two comparisons while consequences of the first are still in use. We have so far let the identity of the place stand in for the identity of the act. Can a later contact distinguish which act affected which activity when that shortcut is gone? That is a question about preserving an occasion. It belongs before attributing any recognition of ownership.
+**The next question I would ask** concerns two completed comparisons at the same place. Both registered Same. Both have continuing consequences. Keep the readings, the order of signals and both ongoing activities fixed. Exchange which activity was prepared by the first comparison. Can a later part service the one prepared first? A label saying “first”, starting the activities in a fixed order, or giving each act a dedicated wheel could settle it in advance.
+
+We must distinguish a second completion from a copy of the first. And we must distinguish which comparison actually contributed from which one an investigator would have preferred. The [earlier case 0589](../late-reading/README.md#how-a-correct-answer-can-hide-the-mistake) already showed why. The two values agreed. Changing them one at a time exposed that the later delivery and its partner had come from different occasions.
