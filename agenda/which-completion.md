@@ -28,3 +28,16 @@ The following ideas came up in posing this question. These are candidate deducti
 4. The strongest possible interpretation would be that a part has identified its own earlier act. Can every later outcome still be explained by an operation on present joint conditions? Specify what, if anything, would separate the accounts.
 
 No new trials. Use hand arguments, the existing scientific records and explicit unrun counterfactuals.
+
+## What the first derivations added
+
+A surprising possibility arose while working on the question. Requiring a part to be able to select just the first recipient can force **every turn** to leave a different local condition. A later binary contact may nevertheless distinguish just the first. In this narrower family a count of possible preparations suggests a further test of the difference between a sense, an observation and what remains available for a later observation.
+
+Keep every common starting condition open. Use one fixed binary indication of each local condition, without access to anything else. A later part can take an initial set of readings. If separately granted, it can also give every location one ordinary change U without making a new comparison and read again. These are new contacts with the **same** part. They have a specified effect and no outside time reference. The new claim concerns consecutive sets of readings starting with the original contact. It does not concern every possible way of interrogating the state.
+
+- Try to hide the later turns even from the complete final state. Try once more with irreversible operations. Inspect how much of the claim depends on the unknown common starting position.
+- With a binary observation at each position, seek fewer than 2 to the power n − 1 local states under the reversible conditions. Seek a failure of full recovery at that size after n − 1 successive sets of such readings. Try to settle the last two positions earlier.
+- Remove the size restriction. Can **all** the available readings, however often repeated under U, agree on opposite orders of the last two recipients? The question was prompted by the possibility of hidden differences outside the part the sense can reach. A candidate construction with separate stores for later contacts was considered in posing this stronger challenge.
+- Cross the actual data route after the selector has acted and before the activity accepts the result. Keep comparison order, timing, supply and selection unchanged. A device driven by selection alone need not follow the exchange. A signal copied faithfully at the point of acceptance can still defeat this comparison.
+
+These are consecutive stages of a paper investigation. They concern what follows from supplied changes of state and do not grant a machine the ability to formulate or criticise a problem.
