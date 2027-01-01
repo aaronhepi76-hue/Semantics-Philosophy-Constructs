@@ -2,6 +2,8 @@
 
 1 January 2027 · Computational Semantics and Fable Inquiry
 
+[Offline edition](Read.html) · [Plain text](Read.txt)
+
 [Earlier evidence](records.md) · [How the question changed](../../agenda/using-a-repeat.md) · [Full argument](../../papers/remembering-a-mistake.md)
 
 Suppose Ada received 0 and then 0. Something went wrong in the comparison. She registered **Different**.
@@ -79,6 +81,10 @@ Give that later registration work to do. Suppose the earlier setting had loaded 
 
 Return to 0 and 0 with an erroneous Different. The three paths are closed, open, open. The later part correctly prepares the route for Different. A fresh correct comparison of 0 and 0 would service the wrong spring.
 
+**Does the servicing part thereby know there was a mistake?** Keep 0 as the first reading and Different as the actual setting. Change the second reading from 0 to 1. All three paths stay as they were. The servicing part routes the pulse exactly as before. The first passage contained a mistake and the second did not. Nothing this part can encounter tells them apart.
+
+So either ability can exist without the other. A part can detect a mistake having lost which comparison was made. A different part can recover the comparison having no way to tell whether it was a mistake.
+
 This is a proposed mechanism. **We have supplied** the link from setting to paths, the separate memory of the second reading, distinct contacts and the service requirement. The particular arrangement and the later return route would be formed before service. The explanation of which past act they concern is ours.
 
 ## 4. What might we still be attributing to Ada?
@@ -87,7 +93,7 @@ Keep the earlier mistaken setting fixed. Close one of those two open paths. The 
 
 We have identified a failure of the service. Where was the error? A mistaken registration of the past and an accurate registration of the present put to an inappropriate use can describe the same events. The service result alone cannot decide between them.
 
-The [full argument](../../papers/remembering-a-mistake.md) gives further conditions under which the construction fails, and how many contacts it would take if some paths could change. It also explains why this particular turning point at three belongs to equality. Three possible inputs grouped into just two relevant classes can still behave like two.
+The [full argument](../../papers/remembering-a-mistake.md) gives further conditions under which the construction fails, and how many contacts it would take if some paths could be damaged before inspection. Even one damaged path can defeat the clash test. Let the only open path close. Whether it was the path for 0 or the path for 1, all are now closed. A return of 0 should pass in one case and stop in the other. It also explains why this particular turning point at three belongs to equality. Three possible inputs grouped into just two relevant classes can still behave like two.
 
 ## 5. What this changes in our theory
 
@@ -109,10 +115,30 @@ For a possible explainer, a new solution to the original problem can erase a dis
 
 Two other [deductions about time](../../papers/which-repetitions-count.md) and [copies](../../papers/a-copy-or-a-repeat.md) limit the reading. What counts as a repeat depends on which past contacts are still eligible. A fresh delivery can be a copy of an older observation. The source of a new contact needs its own account.
 
-## 6. Where I would go next
+## 6. Can Ada observe the memory while it changes?
 
-We let the later part encounter three paths of **one** arrangement while it held still. Remove that provision. Can separate contacts with memory establish something true of one earlier act when the memory itself is changing between contacts?
+A single opening is first at A and then at B. If a part inspects A and then B, it finds two openings in succession. It could take this to mean Different even though there was only ever one opening.
 
-For example, suppose only one path is ever open at once, but it moves from the first position to the second between encounters. Finding both positions open in turn could now imitate the indication of Different. We need to say what continuity would be enough, which changes would do no harm and which would defeat every possible reading under the available access.
+Suppose the paths can trade places. The connection from a returning value travels with its path. The inspecting part can sense only whether a path at a fixed place is open or closed. There are three places. The lone opening or lone closure can change place once. The same earlier setting continues to govern the arrangement.
 
-This is the next question on paper. It matters to any claim that a later activity observes a past comparison through an arrangement still being used. No new Ada trial has been made.
+**Temporarily suppress the last place where an opening was found. Do the same, separately, for a closure.** At least one of the three places is always available. Each new reply replaces the temporary suppression for its own kind. There is no need to detect a move.
+
+Now suppose a single opening is encountered a second time. It has to be somewhere else, so it has moved. It cannot be encountered a third time because that would require another move. Conversely, a single closure cannot be encountered three times either.
+
+After five contacts one reply must have occurred at least three times. If it is open, the earlier setting was Different. If closed, it was Same.
+
+Could any order have done this? **No fixed order of five or even six contacts suffices on these three sites.** Seven suffice. The [proof](../../papers/observing-moving-memory.md) covers any known maximum number of moves. Feedback changes which distinctions can be reached with the same means of contact. If enough extra places are available to avoid returning to any place at all, this advantage disappears.
+
+If there is no known limit, even a promise that movement will eventually stop does not suffice for a guaranteed final decision. At any finite commitment, two opposite earlier settings could have given all the same replies and then held still. Yet a part that keeps revising its service route can eventually be right for good. It may never receive anything announcing that this has happened.
+
+## 7. What we still supplied
+
+The earlier question was whether another delivery that leaves a value unchanged can matter. The old records already establish that it can. A new experiment simply showing another response would cover ground we have crossed.
+
+A more exact question has taken its place. Suppose one part can recover that a comparison was Different. Another detects a mistake. What connects those results to **the same comparison**?
+
+Consider two comparisons, one Same and one Different. Exactly one was wrong. A list of settings and a separate report that one was wrong leave it open which comparison was wrong. We could hand Ada matching positions on two lists. That would give her the connection we mean to investigate.
+
+This is where I would resume. Look first for some ongoing effect of the earlier operation that could constrain both later activities. Try to exchange which comparison produced the discrepancy while preserving everything the recipient can encounter. If that exchange is possible, the connection has not become available to that recipient. If it is impossible, we still need to locate what the recipient actually does with the difference.
+
+This inquiry used existing records and deductions on paper. No new Ada experiment ran.

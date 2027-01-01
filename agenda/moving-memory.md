@@ -1,6 +1,6 @@
 # Is it the same earlier comparison that each contact reaches?
 
-1 January 2027 · Extension of [the proposed question](../reports/using-a-repeat/README.md#6-where-i-would-go-next) at 04f2839
+1 January 2027 · Extension of [the proposed question](../reports/using-a-repeat/README.md#6-can-ada-observe-the-memory-while-it-changes) at 04f2839
 
 ## What was already known
 
