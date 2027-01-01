@@ -748,3 +748,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Moving memory · 992d991 | Missed | One inspection of two switches. Every opposite pair differs somewhere. Neither fixed inspection settles agreement. |
 | Moving memory · 992d991 | Missed | If changes are unrestricted by the demand, two states interrupt every contact after the first. If only conflict requires interruption, a constant interruption suffices. |
 | Moving memory · 4c5c452 | Missed | Three sites, one move confined to the first gap. Ignore contact one and visit all three sites. Four contacts suffice. |
+| Which activity · efcc2bc | Missed | First readings 0000, returns 0111. SSDD and SDSD need stops 2 and 3. Four acts are minimal with both settings repeated. With both return values repeated as well, five suffice using 00111 and SSSDD or SSDSD. |
