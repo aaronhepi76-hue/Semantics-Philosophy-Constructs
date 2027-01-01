@@ -90,6 +90,12 @@ For three sites, start at 00 and let A, B, C take the results in that order. The
 
 Exchange B and C in the assignments. The first reading still gives 0,1,1. The second now gives 1,1,0. A receiver could direct one further use by just the exception in the second set of replies. It need never have read the entire order at the first contact.
 
+### Exactly what could still be missing at a larger size?
+
+At contact p, put aside every activity identified on earlier contacts. Among the remaining sites those from turn i ≥ p respond just as they would on turn i − p from the common start Uᵖx. As long as at least three are left, exactly one is exceptional. It took turn p. Thus for **every** size the first n − 2 contacts identify the first n − 2 recipients, using the earlier identifications to restrict the later comparison.
+
+Only the last two can remain in doubt. At contact n − 2 they give opposite indications. If the common initial state x is given, the required polarity at that contact is known from the rules. More generally at any fixed start two different orders necessarily separate by contact n − 2, counting the initial one as contact 0. Without knowledge of x, even the whole previous record need not identify that polarity. The histories in the next section have **different starts**.
+
 ## 5. Can all further readings miss something still present?
 
 Yes. The guarantee in section 4 used the smallest local capacity. Here is a family of larger reversible arrangements. The first reading still gives exact first service from every common start. Yet exchanging the last two recipients can leave **all the binary readings, however often repeated with ordinary strokes, unchanged**. The full states still settle the order. This is a limit on the permitted contacts, not a disappearance of the distinction.
@@ -143,7 +149,7 @@ This construction does not show that adding unused storage destroys an ability. 
 
 ## 6. What would count against the proposed use?
 
-Keep the actual deliveries and final states fixed. Withhold the extra stroke before the second contact in section 4. A second direct reading then repeats the first. An independent device consulting a kept schedule could still send the second instruction to B. Alternatively apply the stroke and keep the first readings in place at the receiving wires. That distinguishes a second use of the sensor from a fresh calculation on stored full states, provided the alternative has no dependence on those wires.
+Keep the actual deliveries and final states fixed. In the three-activity example with order A,B,C, withhold the extra stroke before the second contact in section 4. A second direct reading then repeats the first. An independent device consulting a kept schedule could still send the second instruction to B. Alternatively apply the stroke and keep the first readings in place at the receiving wires. That distinguishes a second use of the sensor from a fresh calculation on stored full states, provided the alternative has no dependence on those wires.
 
 This would be a change in the **access to an existing record**. It supplies neither the order of actual data transfer nor grounds for interpreting the instruction as a claim about the observer's own past. The first-gate rule can be described entirely as a response to a present difference. The new contacts can be ordinary automatic operations. No proposed intervention or new Ada trial has been run.
 
@@ -171,4 +177,4 @@ There is no suggestion that m! repetitions are necessary. Finiteness and reversi
 
 ### The two futures
 
-The two conclusions have different quantifiers. One pair agrees for **all** future contacts made solely through U. In the larger family of allowed operations **one** common schedule can distinguish every two histories requiring different orders. Neither says that a passive recipient will obtain the necessary events, that an unobserved external process will supply them, or that the recipient invented the schedule. If an old distinction had vanished from every permitted future contact, extending the calculation alone could do nothing. Here extending the range of contacts does something.
+The two conclusions have different quantifiers. One pair agrees for **all** future contacts made solely through U. In the larger family of allowed operations **one** common schedule can distinguish every two histories requiring different orders. Restoration concerns the specified local memories. It makes no claim to undo the new work elsewhere or erase the inspector's record. Neither conclusion says that a passive recipient will obtain the necessary events, that an unobserved external process will supply them, or that the recipient invented the schedule. If an old distinction had vanished from every permitted future contact, extending the calculation alone could do nothing. Here extending the range of contacts does something.

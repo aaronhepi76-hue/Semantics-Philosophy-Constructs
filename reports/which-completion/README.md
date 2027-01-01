@@ -24,12 +24,12 @@ There is still a subtler possibility. A record of *all* later recipients would i
 
 ## 2. Give every activity the same amount of contact
 
-Each activity has a small local memory. When the source completes a comparison, every memory changes.
+Each activity has a small local memory. When the source completes a comparison, an operation takes place at every memory. It can leave the previous value exactly as it was.
 
 - The one where the result is taken makes an **accepting change**.
 - The others make an **ordinary change**.
 
-It is the same pair of operations at A, B and C. Each gets one accepting change and two ordinary changes. They all start alike. They might start in any of their possible states. The later part is never told which one.
+It is the same pair of operations at A, B and C. Each gets one accepting operation and two ordinary operations. For instance the ordinary one leaves 00 at 00. They all start alike. They might start in any of their possible states. The later part is never told which one.
 
 For now the changes are **reversible**. This means that, given which operation happened, two different starting states always finish in different states. The local part itself need never go backwards.
 
@@ -85,7 +85,7 @@ But they have now each had an ordinary change at the beginning, followed by thre
 
 The same argument works with any two turns among any number of activities. All their complete states must differ. Could two starting conditions give us the very same collection of states arranged in a different order? Reversibility means that a different start always gives a different state at the first recipient. We could then place the collection identically at A, B, C and the other sites and still require different service. That too is impossible.
 
-So the collection of full states fixes the starting condition. Knowing the start and the state at a given site settles which turn that site took. **This is what the arrangement makes available in principle.** The contact in section 3 throws away just the difference between the later recipients.
+So the collection of full states fixes the starting condition. Knowing the start and the state at a given site settles which turn that site took. **This is what the arrangement makes available in principle.** The contact in section 3 loses the difference between the later recipients and some of the information about the start. The first marks cannot distinguish the starts 00 and 01.
 
 The [general proof](../../papers/first-and-all-the-others.md) also gives an example where a change can erase information. There, even perfect inspection of the final states can leave the last two recipients interchangeable.
 
@@ -113,7 +113,9 @@ These counts concern the consequences of supplying particular kinds of access. T
 
 ## 6. Can a difference be lost to an observer forever?
 
-We found two histories of a larger construction in which the later two recipients exchange places. Read the first mark. Let the ordinary change happen. Read it again. Keep going for as long as you like. Every reading at every site agrees in the two histories. The order still differs.
+There is a limit to what could still be missing. At every size the first contact gives the first recipient. Set that recipient aside. The next contact singles out the next recipient among the rest whenever at least three remain. This continues down to the final pair. Those two give opposite marks. Which mark now goes with the earlier of them? If we knew the initial state we could tell. If the start is unknown, the previous contacts may or may not have settled it.
+
+We found two histories of a larger construction with **different common starting conditions** in which the last two recipients exchange places. Read the first mark. Let the ordinary change happen. Read it again. Keep going for as long as you like. Every reading at every site agrees in the two histories. The order still differs.
 
 In those very histories let A accept a further result. Then let another activity accept one, so A makes an ordinary change. The original sense at A gives 1 in one history and 0 in the other. The [worked example](../../papers/another-contact-with-the-same-place.md) gives the complete rules. It is the range of possible contacts that has changed.
 
@@ -136,8 +138,18 @@ We have a way to ask four separate questions of the same construction.
 
 A separate observation of a relation can be useful even though none of the individual readings identifies what we are interested in. And the conditions that made the observation possible can outlast the observation. This gives us a candidate part of an account of perception. It leaves open how the organisation arose and what makes any response a recognition of an earlier act as **one of Ada's own**.
 
-We must still be able to say which act affected which activity. A copy of the selector's instruction could drive exactly the same extra change as actual acceptance while the deliveries are correct. Cross only the deliveries after selection. Keep the source, the power and the order of selector signals fixed. The proposed arrangement follows actual acceptance. The rival follows selection. This is a proposed intervention. A copy made after acceptance could still survive it.
+We must still be able to say which act affected which activity. A copy of the selector's instruction could drive exactly the same extra change as actual acceptance while the deliveries are correct. Exchange the destinations of just the first and second deliveries after selection. Exchanging only later ones would leave first service unchanged. Keep the source, the power and the order of selector signals fixed. The proposed arrangement follows actual acceptance. The rival follows selection. This is a proposed intervention. A copy made after acceptance could still survive it.
 
 The old [case with two identical openings](../late-reading/README.md#how-a-correct-answer-can-hide-the-mistake) is a reason to insist on that distinction. An ordinary result can look exactly right while its two parts come from different occasions. The earlier [common supply](../../papers/after-shared-use.md) could register a grouping while remaining unchanged when the two acts were exchanged. We gave the present construction access to the order through the local operations. We have not explained the origin of that access.
 
-**The most important remaining grant is that every activity changes on every completion.** Could a difference propagate through the actual uses of a result without all the uninvolved parts getting a stroke at the same time? That is where I would challenge the account next.
+## 8. Does every activity have to receive every stroke?
+
+I was going to leave this question open. There is already an answer for one useful restriction. A site takes its own result and sends an identical pulse to each of a fixed set of neighbours. No pulse is forwarded. The parts can sense the full local states at the end. It matters whether a pulse arrives before or after the receiving activity takes its own result. Simultaneous changes everywhere are unnecessary.
+
+With three activities let A send only to B, B only to C, and C only to A. A local part has three positions in a circle, 0, 1, 2. On taking its result it doubles its position around the circle. On receiving a pulse it advances one. From a start of 0, doubling then advancing gives 1. Advancing then doubling gives 2. Each site has registered one pair's order if that pair's pulse was timely. The three sites together cover every pair.
+
+For **any number of activities** there is a precise answer in this family. Assume each pulse from an earlier acceptance arrives before the receiving site's acceptance. Under that assumption we can choose local rules that preserve who came first from any common start exactly when each pair is linked in at least one direction. If two sites have no connection, put them first and exchange them. Any common neighbour receives the same two identical pulses in either case. Nothing in the final array separates the histories. The [proof of the converse](../../papers/who-has-to-reach-whom.md) shows how the surviving contacts can suffice without identifying the senders of individual pulses.
+
+There is a severe qualification. With A,B,C taking the results in that order, delay just the pulse from A to B until B has taken its own result. The three final readings become the ordinary ones for B,A,C. A later part can read every value correctly and still service the wrong activity.
+
+We have moved the question to a specific assumption about perception. **What could make the order in which contacts affect the receiving parts agree with the order of the earlier acts?** A direct connection alone cannot do it. A common pulse, a local interaction, and the delays between them are separate matters. I would examine this assumption against our [earlier results on timing](../../papers/what-the-gate-receives.md) before proposing an experiment.
