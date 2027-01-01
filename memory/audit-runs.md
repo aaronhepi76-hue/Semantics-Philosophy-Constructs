@@ -585,3 +585,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [When another write leaves the value unchanged](../papers/when-writing-changes-nothing.md) at a37d27a. One 1.1a comparison. Separated the counter from the level assignment and a stream of unnumbered writes from an aligned history. Checked the early operation when each change must issue a write. Applied the same delimiter throughout a worksheet. The other continuation now requires both strict orders in place.
 
 [Final answer and intervening writes](../papers/which-change-was-entered.md) at 2ea2e5e. One 1.1a comparison. Counts, sender access and the alignment of the two continuations survived. A terminal tab could evade delimiter checks. Clarified the age reset on a changed level.
+
+[Can a repeated value matter as it arrives?](../agenda/using-a-repeat.md) at d7e61eb. One 1.1a comparison. An old setting can supply the value while the new one controls its selection. A first zero can already agree with a preset. Separate a first delivery, a matching contact, earlier completion and another use.

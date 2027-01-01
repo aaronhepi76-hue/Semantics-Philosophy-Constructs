@@ -738,3 +738,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Registration · a37d27a | Missed | Tab-separated range x followed by a literal bar and y became two options. Identical singletons with different replies were accepted. |
 | Registration · a37d27a | Missed | Swap the strict retained lists alone. Both fifth-bit checks still agree. The other continuation lost its correspondence. |
 | Registration · 2ea2e5e | Caught | changed_first_delivery, 00 ends at age one for both procedures. The second delivered level change resets the age before counting one. |
+| Using a repeat · d7e61eb | Missed | Level 0, age 0. The first delivered 0 agrees with the preset before any prior delivery. |
