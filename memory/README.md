@@ -4,21 +4,21 @@
 
 **Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)
 
-Latest recorded in this copy · [comparison-shelf-reported](checkpoints/comparison-shelf-reported.json)
+Latest recorded in this copy · [activity-and-service-reported](checkpoints/activity-and-service-reported.json)
 
-## affected-activity
+## which-completion
 
-**Which earlier activity should be interrupted when a discrepancy occurs?** · proposed
+**Which of two earlier comparisons at the same place supplied this continuing activity?** · proposed
 
-The present proofs give the inspector access to consequences of one earlier act. Repeating the setting leaves open which ongoing activity a later result concerns. Even a correct interruption could bypass recovery of the comparison.
+A continuing site identified an act only because it operated once. Even service of the right setting is silent about the particular completion when two settings agree.
 
-**Last checked** — What did Ada register the first time, section 7. Two Same acts on first readings of 0 have second readings 0 and 1 in either assignment. The unpaired records agree. The required interruption reverses. A recipient with a direct route from a local 1 could still ignore the earlier setting.
+**Last checked** — The two-site service gate, the earlier common supply and case 0589 separate equal readings, which source contributed, and what a later part could use. The new square starts with one act per place. Repeating a delivery and completing a second act need separate treatment.
 
-**Next** — Review the question on paper. Locate two ongoing consequences independently of the desired response. Hold the unpaired readings fixed and exchange which activity needs interruption. Reverse the earlier settings with identical later readings to separate the direct route. Inspect prior work on a shared use and the earlier plate before proposing a new comparison. No new experiment.
+**Next** — Audit the question on paper first. At one site two distinct completed acts have the same readings and setting. Keep two independently driven activities in use. Exchange which one took the first act. Require a later operation at the activity supplied by the first completion. Check case 0589, copies on alternate exits and the common supply before proposing any new test. No experiment.
 
-**What would change this** — For each permitted way of making contact, look for a pair giving the same accessible replies and requiring different interruptions. Do not supply a matching order, address, unique setting or feedback from successful service. If one procedure can work, identify the part actually using the difference before service.
+**What would change this** — First rule out a copied delivery. Compare a maintained connection and a later reconstruction. Do not let a dedicated wheel, labelled order, a unique reading or the order of starting the loads supply the answer. Vary availability of the act separately from power and delivery time. Look for identical full received histories requiring disjoint commands, allowing the same pulse at different local gates.
 
-Review if these change — [actual-comparison](studies.md#actual-comparison), [moving-memory](studies.md#moving-memory), [source-repetition](studies.md#source-repetition), [qualifying-ages](studies.md#qualifying-ages), [fresh-uptake](README.md#fresh-uptake), [shared-registration](studies.md#shared-registration), [after-shared-use](studies.md#after-shared-use), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [using-a-repeat](../reports/using-a-repeat/README.md) · [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [observing-moving-memory.md](../papers/observing-moving-memory.md) · [records.md](../reports/using-a-repeat/records.md)
+Review if these change — [which-activity](studies.md#which-activity), [command-and-stop](studies.md#command-and-stop), [after-a-wrong-stop](studies.md#after-a-wrong-stop), [source-repetition](studies.md#source-repetition), [late-reading](studies.md#late-reading), [after-shared-use](studies.md#after-shared-use), [affected-activity](README.md#affected-activity), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [which-activity](../reports/which-activity/README.md) · [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [a-copy-or-a-repeat.md](../papers/a-copy-or-a-repeat.md) · [after-shared-use.md](../papers/after-shared-use.md) · [prepared.csv](../experiments/late-reading/evidence/records/prepared.csv)
 
 ## Before continuing
 
@@ -373,6 +373,9 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [comparison-and-sources-communicated](checkpoints/comparison-and-sources-communicated.json) → [affected-activity](README.md#affected-activity). Reported the older plate result, the separation of service from accuracy, the role of the permitted moves, the limits on the proposed next step and the citation repair.
 - [comparison-shelf-checked](checkpoints/comparison-shelf-checked.json) → [affected-activity](README.md#affected-activity). Verified the exact replacement of the corrected source text in the older illustrated edition. All remaining bytes agree. Keep the two-activity question unchanged.
 - [comparison-shelf-reported](checkpoints/comparison-shelf-reported.json) → [affected-activity](README.md#affected-activity). Reported the corrected copy within the earlier account and verified the remainder is identical.
+- [right-stop-left-open](checkpoints/right-stop-left-open.json) → [which-completion](README.md#which-completion). The common switch defeated the proposed two-activity comparison. New deductions separate the site of an interruption, the setting available for later service and the effects of wrong delivery. Which completion of two at a reused site supplied the continuing work is still proposed. No new trial.
+- [activity-and-service-checked](checkpoints/activity-and-service-checked.json) → [which-completion](README.md#which-completion). Reviewed the four paper comparisons and the repeated-act question. The agenda adds one navigation entry. The earlier repeat reader still matches both issued files exactly. Compared the live index to the published edition. All 125 old entries, 15 cases, rules, source checks and reviewer logic are intact. Existing contact, timing, colour, survey and criticism plans keep their own conditions. A mathematical construction using shared timing gives no new alignment to a prior receiver.
+- [activity-and-service-reported](checkpoints/activity-and-service-reported.json) → [which-completion](README.md#which-completion). Communicated why the two-activity proposal allowed a common switch, which distinctions a later service can recover, what remained stable after wrong delivery and why reusing a site reopens the question about the act.
 
 ## survey
 
@@ -951,5 +954,11 @@ Review if these change — [testing-trace](studies.md#testing-trace), [trace-rev
 **Completed** · Can a part use a repeated value on its arrival while leaving no later difference in the store?. Revisited the click, plate, copy and inlet examples. Distinguished temporary use from retaining the result, counted the preparations for clash detection and derived the contact bounds for inspecting a moving memory. The archive records are unchanged.
 
 Review if these change — [trace-revision](README.md#trace-revision), [registered-change](studies.md#registered-change), [repeated-writing](studies.md#repeated-writing), [memory-as-environment](studies.md#memory-as-environment), [two-times](studies.md#two-times). [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [trace-revised](../reports/trace-revised/README.md) · [occasions](../experiments/occasions/README.md) · [wider.py](../experiments/private-inlets/evidence/wider.py)
+
+## affected-activity
+
+**Completed** · Which earlier activity should be interrupted when a discrepancy occurs?. The paper account identifies the common instruction left open by the old proposal, a moving square with six arrangements, the cost of updating, service through other contacts and a common expenditure that retains information even after every interruption is wrongly directed.
+
+Review if these change — [actual-comparison](studies.md#actual-comparison), [moving-memory](studies.md#moving-memory), [source-repetition](studies.md#source-repetition), [qualifying-ages](studies.md#qualifying-ages), [fresh-uptake](README.md#fresh-uptake), [shared-registration](studies.md#shared-registration), [after-shared-use](studies.md#after-shared-use), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [using-a-repeat](../reports/using-a-repeat/README.md) · [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [observing-moving-memory.md](../papers/observing-moving-memory.md) · [records.md](../reports/using-a-repeat/records.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -1,0 +1,44 @@
+{
+  "id": "right-stop-left-open",
+  "parents": [
+    "comparison-shelf-reported"
+  ],
+  "action": "advance",
+  "focus": "which-completion",
+  "note": "The common switch defeated the proposed two-activity comparison. New deductions separate the site of an interruption, the setting available for later service and the effects of wrong delivery. Which completion of two at a reused site supplied the continuing work is still proposed. No new trial.",
+  "returns": [],
+  "told": [],
+  "updates": {
+    "affected-activity": {
+      "state": "done",
+      "last": "The paper account identifies the common instruction left open by the old proposal, a moving square with six arrangements, the cost of updating, service through other contacts and a common expenditure that retains information even after every interruption is wrongly directed.",
+      "next": "Keep separate the proposed uses of stored parity and parity reconstructed from the stop. A change confined to the veto branch before payment would distinguish the common supply from a device charging the same ordinary amount directly. These are unrun comparisons. One act per site is still supplied."
+    },
+    "which-completion": {
+      "title": "Which of two earlier comparisons at the same place supplied this continuing activity?",
+      "state": "proposed",
+      "why": "A continuing site identified an act only because it operated once. Even service of the right setting is silent about the particular completion when two settings agree.",
+      "last": "The two-site service gate, the earlier common supply and case 0589 separate equal readings, which source contributed, and what a later part could use. The new square starts with one act per place. Repeating a delivery and completing a second act need separate treatment.",
+      "next": "Audit the question on paper first. At one site two distinct completed acts have the same readings and setting. Keep two independently driven activities in use. Exchange which one took the first act. Require a later operation at the activity supplied by the first completion. Check case 0589, copies on alternate exits and the common supply before proposing any new test. No experiment.",
+      "test": "First rule out a copied delivery. Compare a maintained connection and a later reconstruction. Do not let a dedicated wheel, labelled order, a unique reading or the order of starting the loads supply the answer. Vary availability of the act separately from power and delivery time. Look for identical full received histories requiring disjoint commands, allowing the same pulse at different local gates.",
+      "depends": [
+        "which-activity",
+        "command-and-stop",
+        "after-a-wrong-stop",
+        "source-repetition",
+        "late-reading",
+        "after-shared-use",
+        "affected-activity",
+        "roles",
+        "circularity"
+      ],
+      "refs": [
+        "reports/which-activity/README.md",
+        "papers/what-the-gate-receives.md",
+        "papers/a-copy-or-a-repeat.md",
+        "papers/after-shared-use.md",
+        "experiments/late-reading/evidence/records/prepared.csv"
+      ]
+    }
+  }
+}

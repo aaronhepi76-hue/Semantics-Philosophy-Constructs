@@ -104,6 +104,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [The earlier setting, the fact of a mistake and the activity affected can separate](#setting-and-correctness)
 - [Where do the two click receivers diverge?](#comparison-citations)
 - [Which copy carries the checked source lines?](#comparison-shelf)
+- [The right interruption, the earlier setting and the particular act can come apart](#service-and-setting)
 
 ## level
 
@@ -1504,5 +1505,19 @@ Review if these change — [affected-activity](README.md#affected-activity), [se
 **Keep** — Every other part of the illustrated account is byte-for-byte unchanged. The reported cases, proofs, review definitions, access rules and next question are unaffected.
 
 Review if these change — [trace-instrument](studies.md#trace-instrument), [comparison-citations](changes.md#comparison-citations). [book.py](../tools/ada_trace/book.py) · [records.md](../reports/using-a-repeat/records.md)
+
+## service-and-setting
+
+**The right interruption, the earlier setting and the particular act can come apart** · qualified
+
+**Earlier** — Reversing both earlier settings in the two-activity example was intended to distinguish local use of each earlier comparison from just following a later 1.
+
+**Current reading** — The one-error promise made both earlier settings agree. A common switch survives. The motion of four pieces can leave enough to locate an interruption with every individual setting and origin still unsettled at that part. A further contact elsewhere can recover the actual comparison. Even wrong deliveries can leave a useful distinction in a common supply. Repeated acts at one site reopen which occasion supplied the work.
+
+**Why** — For the square, reversing every bit and setting preserves the signals and the stop. In the separate supply example one payment per returned 1 and one per veto leaves the parity of all settings. Two gates responding to the same changes can exchange pieces without loss for recovery under the stated access. Restricted joint contents can defeat necessity. A record ready after a route has formed may also need more states to be updated along the way.
+
+**Keep** — The single-comparison and earlier plate results stand. No new Ada trials or independent changes to gates were run. The inquiry supplies the gates and uses. It establishes no self-recognition or criticism. The local index now covers 129 studies. The public GPT release is frozen at its earlier 125 studies. The 15 examples and the comparison rules are unchanged.
+
+Review if these change — [after-a-wrong-stop](studies.md#after-a-wrong-stop), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [command-and-stop](studies.md#command-and-stop), [comparison-citations](changes.md#comparison-citations), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reader-links](changes.md#reader-links), [repeat-use](studies.md#repeat-use), [route-classes](studies.md#route-classes), [setting-and-correctness](changes.md#setting-and-correctness), [shutter](README.md#shutter), [stage](clarifications.md#stage), [trace-instrument](studies.md#trace-instrument), [where-entered](README.md#where-entered), [which-activity](studies.md#which-activity), [which-completion](README.md#which-completion). [which-activity](../reports/which-activity/README.md) · [what-survives-a-wrong-stop.md](../papers/what-survives-a-wrong-stop.md) · [stopping-without-the-setting.md](../papers/stopping-without-the-setting.md) · [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [how-much-of-the-route.md](../papers/how-much-of-the-route.md) · [which-activity.md](../agenda/which-activity.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

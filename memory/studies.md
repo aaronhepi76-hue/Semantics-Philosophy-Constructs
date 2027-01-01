@@ -134,6 +134,10 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Was another delivery a copy of the previous reading?](#source-repetition)
 - [Can Ada remember a mistaken comparison?](#actual-comparison)
 - [How can Ada observe a memory while its parts move?](#moving-memory)
+- [What has to reach the gate?](#command-and-stop)
+- [Which activity should stop?](#which-activity)
+- [How much of a route can disappear?](#route-classes)
+- [What survives when every stop is wrong?](#after-a-wrong-stop)
 
 ## sensor-limits
 
@@ -1384,5 +1388,45 @@ moving exception · suppression and access · revisable service · three sites �
 At least three sites. Every sequence with at most m moves of the exceptional path is allowed under either setting. A later part can settle the setting in exactly 2m + 3 contacts in the worst case with feedback. A fixed order on three sites requires 4m + 3. It matches the shorter count from m + 3 sites. Eventual rest alone leaves commitment open. This supplies continuity of one setting, leaving which operation to interrupt among several an open question.
 
 Review if these change — [actual-comparison](studies.md#actual-comparison), [shared-motion](studies.md#shared-motion), [automatic](clarifications.md#automatic), [means-and-result](clarifications.md#means-and-result). [observing-moving-memory.md](../papers/observing-moving-memory.md) · [moving-memory.md](../agenda/moving-memory.md) · [using-a-repeat](../reports/using-a-repeat/README.md) · [Read.html](../reports/using-a-repeat/Read.html) · [Read.txt](../reports/using-a-repeat/Read.txt)
+
+## command-and-stop
+
+**What has to reach the gate?**
+
+which earlier activity · the common switch · which brake · one command · two transit durations · the last chance to arrive · what the gate receives
+
+Opposite returns and one wrong comparison forced the two actual settings to agree. Different effects can use a common command. Two exact permitted transit times and complete delivery can establish all connections while three can defeat the guarantee. A gate with one of two features can service four historical combinations using two instructions.
+
+Review if these change — [actual-comparison](studies.md#actual-comparison), [late-reading](studies.md#late-reading), [anonymous-reports](studies.md#anonymous-reports), [after-shared-use](studies.md#after-shared-use). [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [which-activity.md](../agenda/which-activity.md) · [which-activity](../reports/which-activity/README.md) · [using-a-repeat](../reports/using-a-repeat/README.md)
+
+## which-activity
+
+**Which activity should stop?**
+
+stop the wrong activity · other comparisons · a memory at D · reversing all the settings · missing sites · earlier comparison at C · what the stop reveals · three divisions
+
+With balanced readings on a binary grid, the specified exchanges and up to one discrepancy, half parities and movement contacts locate the stop while leaving each setting and individual origin unsettled. One setting can be recovered from half the number of sites minus one further contacts in the worst case. The stop and final contacts can replace the earlier parity record after stopping.
+
+Review if these change — [moving-memory](studies.md#moving-memory), [command-and-stop](studies.md#command-and-stop), [agreement-without-values](studies.md#agreement-without-values), [surviving-effect](studies.md#surviving-effect). [which-activity](../reports/which-activity/README.md) · [stopping-without-the-setting.md](../papers/stopping-without-the-setting.md) · [which-activity.md](../agenda/which-activity.md) · [Read.html](../reports/which-activity/Read.html) · [Read.txt](../reports/which-activity/Read.txt) · [read_activity.py](../tools/read_activity.py)
+
+## route-classes
+
+**How much of a route can disappear?**
+
+six states for 24 routes · which connections can be forgotten · forming the state · updating an assignment · six places · 144 or 240 · two marked pieces · cycles of equal length
+
+A preliminary description of delivery alone can merge two routes exactly when all relative cycles have the same length dividing each permitted nonconstant count, for unrestricted contents at those counts and one discrepancy. With six places and three marked, a finished route needs 144 states. Continuous updates with every exchange reported require 240. Two possible errors can force every route to remain distinct.
+
+Review if these change — [surviving-effect](studies.md#surviving-effect), [command-and-stop](studies.md#command-and-stop). [how-much-of-the-route.md](../papers/how-much-of-the-route.md) · [which-activity.md](../agenda/which-activity.md) · [which-activity](../reports/which-activity/README.md)
+
+## after-a-wrong-stop
+
+**What survives when every stop is wrong?**
+
+all stops wrong · common supply · parity of expenditure · veto · response to change · third reading · route within a class · reaction classes · which gate received which piece · work as memory
+
+When the two costs are one unit for a returned 1 and one for a veto, even arbitrary permutations of binary returns preserve enough for service of one missing comparison. With every content possible, the classes of gates that respond to exactly the same changes determine both single-gate requirements and how much delivery information must survive for later service. Restricting combinations of contents changes the guarantee.
+
+Review if these change — [actual-comparison](studies.md#actual-comparison), [agreement-without-values](studies.md#agreement-without-values), [after-shared-use](studies.md#after-shared-use), [which-activity](studies.md#which-activity), [route-classes](studies.md#route-classes). [what-survives-a-wrong-stop.md](../papers/what-survives-a-wrong-stop.md) · [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [which-activity.md](../agenda/which-activity.md) · [which-activity](../reports/which-activity/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
