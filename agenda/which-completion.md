@@ -41,3 +41,9 @@ Keep every common starting condition open. Use one fixed binary indication of ea
 - Cross the actual data route after the selector has acted and before the activity accepts the result. Keep comparison order, timing, supply and selection unchanged. A device driven by selection alone need not follow the exchange. A signal copied faithfully at the point of acceptance can still defeat this comparison.
 
 These are consecutive stages of a paper investigation. They concern what follows from supplied changes of state and do not grant a machine the ability to formulate or criticise a problem.
+
+## A further limit on a claim about the future
+
+After deriving a larger case in which every later ordinary stroke left two orders indistinguishable through the chosen contact, we noticed that an **acceptance** could change which difference reached the same sense. This motivates one further conjecture. A later part that can exercise both reversible local operations in controlled sequences may always be able to recover the whole order with the original sense. The first changes in the larger example suggested this. It is not a prediction made before deriving the example.
+
+Require one finite schedule across all permitted pasts, with one chosen recipient per new stroke and all other sites undergoing their usual change. Allow arbitrary future recipient sequences, even repetitions, after an externally established start of inspection. No later recipient is told which past to recover. Require a record that distinguishes orders, without assuming inspection of the hidden states, a separate copy of the passage or a reset to an arbitrary state. A pair of different orders agreeing under all such contacts would defeat the proposal. So would pairwise revealing contacts that cannot be combined on a single actual memory.
