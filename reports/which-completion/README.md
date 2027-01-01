@@ -14,6 +14,8 @@ This is a deduction about a family of possible machines. I have not run a new ex
 
 ## 1. Why three?
 
+In [the preceding inquiry](../which-activity/README.md), each place made only one comparison. Identifying the place gave us the act for free. This time we reuse the same place.
+
 Our first proposal used two activities. Let A take the first result and B the second. Then exchange them.
 
 There is a shortcut. Remember only the last recipient and service the other one. It works even if everything the first transfer wrote into that particular memory has been erased by the second.
@@ -117,9 +119,9 @@ There is a limit to what could still be missing. At every size the first contact
 
 We found two histories of a larger construction with **different common starting conditions** in which the last two recipients exchange places. Read the first mark. Let the ordinary change happen. Read it again. Keep going for as long as you like. Every reading at every site agrees in the two histories. The order still differs.
 
-In those very histories let A accept a further result. Then let another activity accept one, so A makes an ordinary change. The original sense at A gives 1 in one history and 0 in the other. The [worked example](../../papers/another-contact-with-the-same-place.md) gives the complete rules. It is the range of possible contacts that has changed.
+In those very histories, return to the moment just after the original three transfers. Before any extra ordinary changes, let A accept a further result. Then let another activity accept one, so A makes an ordinary change. The original sense at A gives 1 in one history and 0 in the other. The timing matters. If two ordinary changes intervene before A accepts, this same test gives 0 in both histories. The [worked example](../../papers/another-contact-with-the-same-place.md) gives the complete rules. It is the range of possible contacts that has changed.
 
-We can go further. Suppose we can direct fresh completions one at a time to whichever activities we choose, with repetitions allowed. We can retain the replies. In the finite reversible family, if the first recipient was always identifiable from the first readings, **one finite schedule fixed in advance can expose the whole earlier order, for every possible start and assignment**. We can even leave the original arrangement restored.
+We can go further. Suppose we can direct fresh completions one at a time to whichever activities we choose, with repetitions allowed. We can retain the replies. In the finite reversible family, if the first recipient was always identifiable from the first readings, **one finite schedule fixed in advance can expose the whole earlier order, for every possible start and assignment**. We can even restore all the local memories afterwards. That says nothing about undoing any other work the new results set in motion.
 
 Why? Group together states no possible later use of this sense can distinguish. Reversible operations still act reversibly on those groups. The first recipient can still be serviced, so the same argument from section 4 applies to the groups. They must still distinguish the whole order. A finite reversible change can be repeated until it restores the starting state. We can therefore take a reading that distinguishes two groups, restore the arrangement, and make a different contact with the same memory. [The proof](../../papers/another-contact-with-the-same-place.md#7-if-both-ordinary-change-and-acceptance-are-available-again) spells out the restrictions.
 
@@ -146,10 +148,12 @@ The old [case with two identical openings](../late-reading/README.md#how-a-corre
 
 I was going to leave this question open. There is already an answer for one useful restriction. A site takes its own result and sends an identical pulse to each of a fixed set of neighbours. No pulse is forwarded. The parts can sense the full local states at the end. It matters whether a pulse arrives before or after the receiving activity takes its own result. Simultaneous changes everywhere are unnecessary.
 
-With three activities let A send only to B, B only to C, and C only to A. A local part has three positions in a circle, 0, 1, 2. On taking its result it doubles its position around the circle. On receiving a pulse it advances one. From a start of 0, doubling then advancing gives 1. Advancing then doubling gives 2. Each site has registered one pair's order if that pair's pulse was timely. The three sites together cover every pair.
+With three activities let A send only to B, B only to C, and C only to A. A local part has three positions in a circle, 0, 1, 2. On taking its result it doubles its position around the circle. On receiving a pulse it advances one. From a start of 0, doubling then advancing gives 1. Advancing then doubling gives 2. Each site has registered one pair's order if that pair's pulse was timely. The three sites together cover every pair. For A then B then C, the final positions are 1, 2, 2. Two sites finish alike. Three local states suffice here, where the earlier construction needed at least four. We changed how contact occurs, so the earlier bound no longer applies.
 
 For **any number of activities** there is a precise answer in this family. Assume each pulse from an earlier acceptance arrives before the receiving site's acceptance. Under that assumption we can choose local rules that preserve who came first from any common start exactly when each pair is linked in at least one direction. If two sites have no connection, put them first and exchange them. Any common neighbour receives the same two identical pulses in either case. Nothing in the final array separates the histories. The [proof of the converse](../../papers/who-has-to-reach-whom.md) shows how the surviving contacts can suffice without identifying the senders of individual pulses.
 
 There is a severe qualification. With A,B,C taking the results in that order, delay just the pulse from A to B until B has taken its own result. The three final readings become the ordinary ones for B,A,C. A later part can read every value correctly and still service the wrong activity.
+
+There is also a way of testing whether the pulse comes from taking a result or from an earlier instruction to send it. [The last section of the proof](../../papers/who-has-to-reach-whom.md#which-event-sent-the-pulse) shows why exchanging deliveries by itself can fail to separate the two.
 
 We have moved the question to a specific assumption about perception. **What could make the order in which contacts affect the receiving parts agree with the order of the earlier acts?** A direct connection alone cannot do it. A common pulse, a local interaction, and the delays between them are separate matters. I would examine this assumption against our [earlier results on timing](../../papers/what-the-gate-receives.md) before proposing an experiment.

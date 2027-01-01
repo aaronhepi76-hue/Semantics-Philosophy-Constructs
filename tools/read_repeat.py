@@ -160,9 +160,10 @@ def build_edition(folder, chapters, heading, styles, figures):
         if key == 'account':
             head += '<p class="date">1 January 2027 · Memory and observation</p>'
             frag = frag.replace('<h2 ', '<nav id="contents"><details><summary>Contents and proofs</summary><ol>CHAPTERS</ol><a href="#sources">Project sources</a></details></nav><h2 ', 1)
-            for lead, figure in figures:
-                assert frag.count(lead) == 1
-                frag = frag.replace(lead,figure+lead)
+        inserts = figures if isinstance(figures, dict) else {'account': figures}
+        for lead, figure in inserts.get(key, ()):
+            assert frag.count(lead) == 1, (key, lead)
+            frag = frag.replace(lead,figure+lead)
         bodies.append(f'<section id="{key}">{head}{frag}<a class="back" href="#contents">Contents ↑</a></section>')
     catalog, items = [], []
     for name, (anchor, note, raw) in sorted(refs.items()):

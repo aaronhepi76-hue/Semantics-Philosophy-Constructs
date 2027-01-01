@@ -5261,5 +5261,90 @@
       "agenda/which-activity.md",
       "reports/which-activity/README.md"
     ]
+  },
+  "first-and-order": {
+    "title": "When identifying the first leaves the whole order available",
+    "aliases": [
+      "same place twice",
+      "two completions at one site",
+      "first recipient",
+      "first service",
+      "last destination shortcut",
+      "two acts at one place",
+      "three activities",
+      "first comparison",
+      "which completion"
+    ],
+    "comparison": "With two destinations the last identifies the first by exclusion. For any number with a common unknown start, identical reversible operations at all activities on each completion and every order possible, exact first service from the final array forces the order and starting state to survive. No individual local state rules out any rank. The full array needs at least n + 1 states per site, and this suffices.",
+    "depends": [
+      "which-activity",
+      "actual-comparison",
+      "source-repetition",
+      "surviving-order",
+      "after-shared-use"
+    ],
+    "refs": [
+      "reports/which-completion/README.md",
+      "agenda/which-completion.md",
+      "papers/first-and-all-the-others.md",
+      "reports/which-completion/Read.html",
+      "reports/which-completion/Read.txt",
+      "tools/read_completion.py"
+    ]
+  },
+  "contact-again": {
+    "title": "What can another contact with the same place reveal?",
+    "aliases": [
+      "one bit at each site",
+      "same sense again",
+      "hidden last pair",
+      "one exceptional bit",
+      "unlimited ordinary contacts",
+      "two possible futures",
+      "fresh acceptance",
+      "a restored schedule",
+      "last two in doubt"
+    ],
+    "comparison": "In the reversible common-start family with at least three activities the first service using one bit per site requires local capacity divisible by 2 raised to n minus one. At the smallest size, ordinary changes and renewed contact expose the entire order. At larger sizes the final pair can stay hidden forever across different starts. Permitting controlled repeated deliveries and retained replies gives one schedule exposing the order and restoring the local memories.",
+    "depends": [
+      "first-and-order",
+      "memory-as-environment",
+      "successive-access",
+      "surviving-effect"
+    ],
+    "refs": [
+      "papers/another-contact-with-the-same-place.md",
+      "papers/two-continuations.md",
+      "papers/one-chance-to-tell.md",
+      "reports/which-completion/README.md",
+      "agenda/which-completion.md"
+    ]
+  },
+  "direct-pulses": {
+    "title": "Who has to reach whom to preserve the first use?",
+    "aliases": [
+      "one neighbour",
+      "cycle of three",
+      "one pulse per pair",
+      "timely contact",
+      "late signal",
+      "delay a single pulse",
+      "no relays",
+      "which event sent the pulse",
+      "actual uptake"
+    ],
+    "comparison": "With fixed outgoing pulses on uptake, no relays and all earlier pulses reaching each recipient before it accepts, some finite reversible local design preserves first service exactly when each pair has at least one directed link. The construction can preserve every rank with no sender marks. In a three-site cycle delaying one pulse makes A then B then C look exactly like B then A then C.",
+    "depends": [
+      "first-and-order",
+      "command-and-stop",
+      "late-reading",
+      "complete-deliveries"
+    ],
+    "refs": [
+      "papers/who-has-to-reach-whom.md",
+      "papers/what-the-gate-receives.md",
+      "reports/which-completion/README.md",
+      "agenda/which-completion.md"
+    ]
   }
 }

@@ -1,5 +1,7 @@
 # Research reports
 
+[**Can the first comparison leave the whole order behind?**](which-completion/README.md) · 1 January 2027 · [Two studies with diagrams](which-completion/Read.html) · [Plain text](which-completion/Read.txt) · [When a late pulse changes the answer](../papers/who-has-to-reach-whom.md#4-what-can-be-dispensed-with)
+
 [**Which activity should stop?**](which-activity/README.md) · 1 January 2027 · [Offline reader and sources](which-activity/Read.html) · [Plain text](which-activity/Read.txt) · [What survives a wrong stop?](../papers/what-survives-a-wrong-stop.md)
 
 [**What did Ada register the first time?**](using-a-repeat/README.md) · 1 January 2027 · [Offline report and sources](using-a-repeat/Read.html) · [Plain text](using-a-repeat/Read.txt) · [Earlier records](using-a-repeat/records.md) · [Observation while memory moves](../papers/observing-moving-memory.md)

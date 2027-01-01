@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Can the first comparison leave the whole order behind?**](reports/which-completion/README.md) · [Two studies offline](reports/which-completion/Read.html) · [Plain text](reports/which-completion/Read.txt) · [What another contact reveals](papers/another-contact-with-the-same-place.md) · [Which connections suffice?](papers/who-has-to-reach-whom.md)
+
 [**Which activity should stop?**](reports/which-activity/README.md) · [Read offline](reports/which-activity/Read.html) · [Plain text](reports/which-activity/Read.txt) · [What survives when every stop is wrong?](papers/what-survives-a-wrong-stop.md) · [What the assignments cost in memory](papers/how-much-of-the-route.md)
 
 [**What did Ada register the first time?**](reports/using-a-repeat/README.md) · [Read offline](reports/using-a-repeat/Read.html) · [Plain text](reports/using-a-repeat/Read.txt) · [Earlier records](reports/using-a-repeat/records.md) · [Observing a moving memory](papers/observing-moving-memory.md)

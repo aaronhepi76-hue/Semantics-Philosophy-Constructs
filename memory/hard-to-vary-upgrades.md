@@ -760,3 +760,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which completion · 2aae5bd | Caught | Ordinary 00 gives 00 and accepting 11 gives 11. The local operation orders suffice despite different times of performance. |
 | Which completion · 2aae5bd | Missed | Starts 00 and 01 give the same three first marks for the same order. The reading loses a starting distinction too. |
 | Which completion · 2aae5bd | Missed | Unlinked first recipients commute even on shared neighbours receiving the same operation. At least n(n−1)/2 directed strokes are required with fixed targets. |
+| Which completion · be7a5f4 | Missed | Start the A acceptance test after two extra ordinary shifts. Both histories give 0. At the original endpoint they give 1 and 0. |

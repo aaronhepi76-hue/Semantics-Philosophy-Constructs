@@ -1,0 +1,2998 @@
+Computational Semantics and Fable Inquiry
+1 January 2027 · Memory and observation
+
+01    Can the first comparison leave the whole order behind?
+02    What the complete states preserve
+03    What the same sense can reveal
+04    Which direct connections are needed?
+05    The starting question and the changes of scope
+06    Previous study · Which activity should stop?
+07    The mechanism and the limits on later contact
+08    What survives when every stop is wrong?
+09    When can two routes be left alike?
+10    Commands, timing and the receiving gate
+11    What did the earlier question miss?
+
+
+01    CAN THE FIRST COMPARISON LEAVE THE WHOLE ORDER BEHIND?
+
+Suppose the same part of Ada compares the same two readings three times. Each comparison
+gives Same. Three different activities, A, B and C, take one result apiece. All keep
+working.
+
+Later something must happen at whichever activity took the first result. Is there anything
+left that could make this possible?
+
+In the construction below we have a curious answer. If the first recipient can always be
+identified, the whole order must still be available somewhere in the arrangement. And yet a
+part that senses that arrangement can be quite incapable of distinguishing second from third
+at the time it acts.
+
+This is a deduction about a family of possible machines. I have not run a new experiment.
+
+1. Why three?
+
+In the preceding inquiry, each place made only one comparison. Identifying the place gave us
+the act for free. This time we reuse the same place.
+
+Our first proposal used two activities. Let A take the first result and B the second. Then
+exchange them.
+
+There is a shortcut. Remember only the last recipient and service the other one. It works
+even if everything the first transfer wrote into that particular memory has been erased by
+the second.
+
+With three, let A then B then C take the results. Now change that to B then A then C. The
+last recipient has stayed the same. The required service has changed. A record of the last
+recipient alone cannot work here.
+
+There is still a subtler possibility. A record of all later recipients would identify the
+first by elimination. So even if the right activity receives service, we cannot simply say
+the later part has returned to the first act. We have to look at what was left and what it
+used.
+
+2. Give every activity the same amount of contact
+
+Each activity has a small local memory. When the source completes a comparison, an operation
+takes place at every memory. It can leave the previous value exactly as it was.
+
+-   The one where the result is taken makes an accepting change.
+-   The others make an ordinary change.
+
+It is the same pair of operations at A, B and C. Each gets one accepting operation and two
+ordinary operations. For instance the ordinary one leaves 00 at 00. They all start alike.
+They might start in any of their possible states. The later part is never told which one.
+
+For now the changes are reversible. This means that, given which operation happened, two
+different starting states always finish in different states. The local part itself need
+never go backwards.
+
+We supplied a way for the work at the source to affect every site, including the ones that
+did not take that result. We also supplied the common start, the end of the passage, and the
+connection between accepting the result and the local change. Nothing counts passing
+seconds. If the source does nothing, these parts keep still.
+
+3. Try two bits of memory at each activity
+
+Each local memory has two marks. The possible states are 00, 01, 10 and 11.
+
+An ordinary change compares the marks. Put 0 in the first position if they agreed, 1 if they
+differed. Put the old first mark in the second position. An accepting change does exactly
+that, then reverses the new first mark.
+
+Before   Ordinary change   Accepting change
+------   ---------------   ----------------
+00       00                10
+01       10                00
+10       11                01
+11       01                11
+
+
+Start at 00. Let A, B and C take the results in that order.
+
+After                   A    B    C
+---------------------   --   --   --
+The first comparison    10   00   00
+The second comparison   11   10   00
+The third comparison    01   11   10
+
+
+Now look at just the first mark at each site. A gives 0. B and C give 1. The site with the
+different mark is the one that took the first result.
+
+Try a different starting condition. Here are all four. This time the columns refer to
+whichever activity took each result.
+
+Common start   First recipient   Second recipient   Third recipient   First marks only
+------------   ---------------   ----------------   ---------------   ----------------
+00             01                11                 10                0,1,1
+01             00                10                 11                0,1,1
+10             11                01                 00                1,0,0
+11             10                00                 01                1,0,0
+
+
+Notice three different things.
+
+1.  Look down any column of complete states. Every state occurs. If all we have is the
+    complete state at A, even knowing it perfectly leaves open every place A could have
+    occupied in the order.
+2.  Look along a row. The one state missing from the row tells us which row it is. Given
+    that row, the full state at each activity tells us which turn it took.
+3.  Look only at the first marks. We can always pick out the first activity. Exchange the
+    two later activities. Every one of these readings agrees with what it was before.
+
+A gate could direct service to an activity when its reading differs from both others. No
+part needs to reconstruct the entire order to perform that operation.
+
+4. Why the whole order has to be there
+
+This surprised me more than the example. We asked only for the first. Why should the
+distinction between second and third have to survive?
+
+Suppose the complete states at the second and third recipients could finish alike. Give each
+of those finished states one more ordinary change on paper. They must still agree.
+
+But they have now each had an ordinary change at the beginning, followed by three changes.
+In the last three, one took the result first and the other took it second. Both started
+those last three changes in the same new condition. That is an allowed start. So we would
+have found a passage where the first and second recipients finished alike. Exchanging them
+would leave every state unchanged and require opposite service. That is impossible.
+
+The same argument works with any two turns among any number of activities. All their
+complete states must differ. Could two starting conditions give us the very same collection
+of states arranged in a different order? Reversibility means that a different start always
+gives a different state at the first recipient. We could then place the collection
+identically at A, B, C and the other sites and still require different service. That too is
+impossible.
+
+So the collection of full states fixes the starting condition. Knowing the start and the
+state at a given site settles which turn that site took. This is what the arrangement makes
+available in principle. The contact in section 3 loses the difference between the later
+recipients and some of the information about the start. The first marks cannot distinguish
+the starts 00 and 01.
+
+The general proof also gives an example where a change can erase information. There, even
+perfect inspection of the final states can leave the last two recipients interchangeable.
+
+5. Let the same sense make another observation
+
+Go back to the first example. Give the service part one extra ability. It can let the
+ordinary change happen once more at every site, without another acceptance. It can then use
+exactly the same sense again.
+
+A    B    C
+-------------------------------------   --   --   --
+State after the three transfers         01   11   10
+First mark at this contact              0    1    1
+State after the extra ordinary change   10   01   11
+First mark at the next contact          1    0    1
+
+
+The first contact singles out A. The next singles out B. If B and C had taken the other
+order, it would have singled out C. The same kind of sense, operating in the same way, can
+now expose a distinction it could not register earlier.
+
+There was a difference in what B and C retained before that last change. We had already
+established that there had to be. The additional change let it affect the part of memory
+that the sense can reach. Repeating the contact while leaving everything still would do
+nothing.
+
+How general is this? Write n for the number of activities. Keep all starting conditions
+possible, the two operations reversible and identical across activities, every order
+possible, and the same sense limited to a single bit per activity. For n at least three we
+obtained the following results.
+
+-   The smallest number of local states that permits exact first service is 2 raised to the
+    power n − 1. If the sense could read the entire local state, only n + 1 would be needed.
+    At five activities these numbers are sixteen and six.
+-   At that smallest size for a one-bit sense, n − 1 consecutive sets of readings, starting
+    with the first, always suffice for the whole order if a suitable reader records them.
+    One fewer cannot guarantee it.
+
+These counts concern the consequences of supplying particular kinds of access. They are not
+targets for Ada.
+
+6. Can a difference be lost to an observer forever?
+
+There is a limit to what could still be missing. At every size the first contact gives the
+first recipient. Set that recipient aside. The next contact singles out the next recipient
+among the rest whenever at least three remain. This continues down to the final pair. Those
+two give opposite marks. Which mark now goes with the earlier of them? If we knew the
+initial state we could tell. If the start is unknown, the previous contacts may or may not
+have settled it.
+
+We found two histories of a larger construction with different common starting conditions in
+which the last two recipients exchange places. Read the first mark. Let the ordinary change
+happen. Read it again. Keep going for as long as you like. Every reading at every site
+agrees in the two histories. The order still differs.
+
+In those very histories, return to the moment just after the original three transfers.
+Before any extra ordinary changes, let A accept a further result. Then let another activity
+accept one, so A makes an ordinary change. The original sense at A gives 1 in one history
+and 0 in the other. The timing matters. If two ordinary changes intervene before A accepts,
+this same test gives 0 in both histories. The worked example gives the complete rules. It is
+the range of possible contacts that has changed.
+
+We can go further. Suppose we can direct fresh completions one at a time to whichever
+activities we choose, with repetitions allowed. We can retain the replies. In the finite
+reversible family, if the first recipient was always identifiable from the first readings,
+one finite schedule fixed in advance can expose the whole earlier order, for every possible
+start and assignment. We can even restore all the local memories afterwards. That says
+nothing about undoing any other work the new results set in motion.
+
+Why? Group together states no possible later use of this sense can distinguish. Reversible
+operations still act reversibly on those groups. The first recipient can still be serviced,
+so the same argument from section 4 applies to the groups. They must still distinguish the
+whole order. A finite reversible change can be repeated until it restores the starting
+state. We can therefore take a reading that distinguishes two groups, restore the
+arrangement, and make a different contact with the same memory. The proof spells out the
+restrictions.
+
+That schedule is available to an investigator given the rules and control of future
+deliveries. Ada has not invented it. Nothing says those events will happen on their own.
+
+7. What this adds to our account of perception
+
+We have a way to ask four separate questions of the same construction.
+
+Question                                        In the three-activity example
+---------------------------------------------   ----------------------------------------------
+What can the sense encounter?                   Just the first mark at each place.
+What can an observation register from it?       Which place differs from the others.
+What does the continuing arrangement            Enough to recover the order of all three
+preserve?                                       transfers.
+
+Which distinction actually directs the          The position of the exceptional mark at that
+proposed service?                               contact.
+
+
+A separate observation of a relation can be useful even though none of the individual
+readings identifies what we are interested in. And the conditions that made the observation
+possible can outlast the observation. This gives us a candidate part of an account of
+perception. It leaves open how the organisation arose and what makes any response a
+recognition of an earlier act as one of Ada’s own.
+
+We must still be able to say which act affected which activity. A copy of the selector’s
+instruction could drive exactly the same extra change as actual acceptance while the
+deliveries are correct. Exchange the destinations of just the first and second deliveries
+after selection. Exchanging only later ones would leave first service unchanged. Keep the
+source, the power and the order of selector signals fixed. The proposed arrangement follows
+actual acceptance. The rival follows selection. This is a proposed intervention. A copy made
+after acceptance could still survive it.
+
+The old case with two identical openings is a reason to insist on that distinction. An
+ordinary result can look exactly right while its two parts come from different occasions.
+The earlier common supply could register a grouping while remaining unchanged when the two
+acts were exchanged. We gave the present construction access to the order through the local
+operations. We have not explained the origin of that access.
+
+8. Does every activity have to receive every stroke?
+
+I was going to leave this question open. There is already an answer for one useful
+restriction. A site takes its own result and sends an identical pulse to each of a fixed set
+of neighbours. No pulse is forwarded. The parts can sense the full local states at the end.
+It matters whether a pulse arrives before or after the receiving activity takes its own
+result. Simultaneous changes everywhere are unnecessary.
+
+With three activities let A send only to B, B only to C, and C only to A. A local part has
+three positions in a circle, 0, 1, 2. On taking its result it doubles its position around
+the circle. On receiving a pulse it advances one. From a start of 0, doubling then advancing
+gives 1. Advancing then doubling gives 2. Each site has registered one pair’s order if that
+pair’s pulse was timely. The three sites together cover every pair. For A then B then C, the
+final positions are 1, 2, 2. Two sites finish alike. Three local states suffice here, where
+the earlier construction needed at least four. We changed how contact occurs, so the earlier
+bound no longer applies.
+
+For any number of activities there is a precise answer in this family. Assume each pulse
+from an earlier acceptance arrives before the receiving site’s acceptance. Under that
+assumption we can choose local rules that preserve who came first from any common start
+exactly when each pair is linked in at least one direction. If two sites have no connection,
+put them first and exchange them. Any common neighbour receives the same two identical
+pulses in either case. Nothing in the final array separates the histories. The proof of the
+converse shows how the surviving contacts can suffice without identifying the senders of
+individual pulses.
+
+There is a severe qualification. With A,B,C taking the results in that order, delay just the
+pulse from A to B until B has taken its own result. The three final readings become the
+ordinary ones for B,A,C. A later part can read every value correctly and still service the
+wrong activity.
+
+There is also a way of testing whether the pulse comes from taking a result or from an
+earlier instruction to send it. The last section of the proof shows why exchanging
+deliveries by itself can fail to separate the two.
+
+We have moved the question to a specific assumption about perception. What could make the
+order in which contacts affect the receiving parts agree with the order of the earlier acts?
+A direct connection alone cannot do it. A common pulse, a local interaction, and the delays
+between them are separate matters. I would examine this assumption against our earlier
+results on timing before proposing an experiment.
+
+
+02    WHEN IDENTIFYING THE FIRST LEAVES THE WHOLE ORDER AVAILABLE
+
+1. Where the order can enter
+
+One place completes n comparisons, n ≥ 2. Each compares the same readings and gives Same.
+There are n ongoing activities. Each actually takes one result. The activities have
+independent identities and remain separately in operation. Which branch is first available
+for an update can vary. All n! assignments in order are possible.
+
+We supply a common influence from each completion. Each activity has a local part with m
+possible states, the same choices at every site. At each completion the part at the
+accepting activity undergoes V. Every other one undergoes U. Thus the same two rules apply
+throughout. The order of acceptance is the order of the completions. There is one settled
+step per completion, no delay across steps, no copies and no omissions. Each site receives V
+once and U exactly n − 1 times.
+
+This need not be a sequence of readings of a clock. There is a supplied common sequence of
+changes, with a boundary on each passage. A waiting interval with no completion does
+nothing. The changes at the other sites are a real resource. For instance a common
+mechanical stroke could change all the positions, with an extra movement on the branch where
+a result is taken.
+
+At the beginning every local part is in the same unknown state x. Every such state is
+possible for every order. In particular the designer cannot select one privileged start for
+a given assignment. This equality might come from a common preparation. Its origin is left
+open.
+
+The later part comes into contact after all the updates. It can read the final local states
+at the distinct activities. It has no intervening record, phase, clock, memory of x or other
+source. It must send a single service instruction to the activity that actually took the
+first comparison. There is one fixed outlet per activity. No local condition at those
+outlets can interpret a common instruction differently. Their only job is to obey. There is
+no further feedback. This is the narrow demand used in the proof.
+
+A claim about what the joint state allows will mean an exact function of this full array
+exists. A claim about the operation used would need information about the later contacts,
+prepared distinctions and subsequent effects. Those questions diverge in the next paper.
+
+2. Why the demand about just one turn can force the others
+
+Number turns from 0 through n − 1 so that turn i has i earlier completions. Write powers for
+repeated applications, and read a product of operations from right to left. The state at the
+site accepting on turn i from common start x is
+
+Fᵢ(x) = Uⁿ⁻¹⁻ⁱ V Uⁱ(x).
+
+Thus this site has i ordinary changes, one acceptance, then n − 1 − i ordinary changes. The
+list in order of turns is a tool of our analysis. The recipient sees the positions of the
+activities, with no turn numbers.
+
+Lemma. All n states occurring together must differ
+
+First, for each possible x, F₀(x) must differ from all the other entries. If it agreed with
+another, exchanging those two assignments would leave the complete final array at the fixed
+activities unchanged while changing the required instruction.
+
+Now suppose two later entries coincide, Fᵢ(x) = Fⱼ(x) with i < j. Apply U another i times to
+both sides of that equality. On the left we get F₀(Uⁱ(x)). On the right we get the entry for
+turn j − i with start Uⁱ(x). This is the forbidden collision with the first turn. The new
+start is permitted. The extra applications are a step in the proof. The mechanism has only
+run the stated n steps in each possible history.
+
+This argument needs neither reversibility nor a sensor of all the states. It shows that m ≥
+n. If the first task works even with less access, the full states still have to differ.
+
+Theorem. Suppose U and V are reversible
+
+Reversible here means that different local states always go to different states under the
+same operation. With finitely many states each operation permutes the available states.
+
+For a given common start x, call the unordered collection of its n different final states
+T(x). Suppose two different starts give the same collection. We can place the states
+identically at the activities by choosing the order separately in each history. But F₀ is a
+composition of reversible operations. The first state for one start differs from the first
+state for the other. Thus the first recipient would differ in the two identical arrays. That
+is impossible.
+
+Hence the unordered collection determines the common start. With the start fixed and all
+entries distinct, the position of each state tells us the corresponding turn. The whole
+order is available. In the other direction these two conditions suffice for exact service.
+The recipient could use the collection to find the required first state and open only the
+outlet at which it occurs.
+
+Now stand at a single fixed site, without the others. For any specified turn, Fᵢ is a
+permutation of the m states. Every one of those states could have resulted from every turn.
+No reading of that site alone, even its entire state, excludes a single position in the
+order. An initial correlation can make the information available jointly while no member
+individually rules out any turn.
+
+This is not a general claim about the minimum information a person needs to know who came
+first. It follows from reusing the same operations in the same way on every possible common
+start.
+
+3. The smallest reversible arrangement
+
+If m = n, every T(x) contains every state. It cannot identify the start. Thus m ≥ n + 1.
+
+At equality each collection omits exactly one state. Every turn, across all m starts, gives
+each state once. Each state therefore occurs in n different collections, counting starts,
+provided the entries within each collection are distinct. It is missing at exactly one
+start. Hence at this size distinct entries alone suffice. The missing state identifies the
+start. In fact every array of n distinct states at the named activities is attainable, with
+just one common start and order.
+
+We give constructions for every n. Write U as a permutation and let acceptance consist of an
+extra operation W followed by the ordinary operation U, so V = U W. For ease of calculation,
+rename all final states by undoing n ordinary changes. This is the same renaming at every
+site. The list becomes
+
+aᵢ(x) = U⁻ⁱ W Uⁱ(x).
+
+No act must reverse its own history to use these names. A fixed table can implement the
+naming.
+
+Even n. Arrange n + 1 positions in a circle, numbered 0 to n. U advances by one and W
+doubles the position number modulo n + 1. Doubling is reversible because the length is odd.
+Then aᵢ(x) = 2x + i around the circle. The n entries are consecutive and distinct. The
+position just following the missing one identifies the first.
+
+Odd n. Put 0 through n − 1 on a circle and add one further position called star. U advances
+on the circle and fixes star. W exchanges 0 and star, and sends each other t to −t around
+the circle. For a finite start x the entries would run through −x − 2i around the circle,
+except that at i = −x the value x is replaced by star. Since n is odd they are all distinct
+and x is missing. From star the entries are −i and star is missing. In both cases Uⁿ is the
+identity. The first state is W applied to the missing one. At n = 3 the two exchanges by W
+are 0 with star and 1 with 2.
+
+These constructions use the common start and the common stroke. Independent arbitrary starts
+defeat every reversible construction of this form. Choose any desired final array and order.
+At each site pick the inverse image of its desired final state under the turn assigned to
+it. The identical final array is now possible under every other order too.
+
+Why a later part may need to contact all n sites
+
+Take m = n + 1. Let P send the missing state to the first state. Both are permutations of
+the common start. Hence P is a permutation with no fixed point. Leave two state names a,b
+out of the first n − 1 contacts with distinct sites. The last site might have a or b. In one
+case the required first state is P(b), in the other P(a). They differ.
+
+The same physical site can be first in both cases only if it is that last site, with P
+interchanging a and b. Since m ≥ 3, choose two names P does not interchange. Return the
+other n − 1 names in order as a proposed procedure addresses distinct sites, consistently on
+repeats. Every partial set of replies is feasible. Both completions work even if the
+procedure chooses its addresses using earlier replies. Thus it can require all n contacts to
+settle the first, counting one site per contact and allowing no disturbance. The complete
+collection suffices.
+
+With more local storage, n − 1 can suffice for n ≥ 3. Let all sites begin with the same
+arbitrary row of n digits, each digit 0, 1 or 2. U rotates the row by one. At the receiving
+site perform U and advance the digit now at position 0 by one modulo three. After n turns
+every site has the original row with a different single position advanced. The position
+identifies its turn given the start. Compare any two sites by subtraction modulo three. The
+digit giving 1 is the advance of the first site in the subtraction. The digit giving 2 is
+the other site’s advance. All other differences are zero. Thus any n − 1 sites, including at
+least two, determine the remaining site’s turn by exclusion. Inspecting fewer always leaves
+two uninspected places in which we can arrange the first and another turn and exchange them.
+The last lower bound is for arbitrary order and individual site contacts. A simultaneous
+sense of all sites is a different resource.
+
+4. Removing reversibility
+
+The lemma still forces n different states to be present. This time n states suffice. Let
+acceptance reset to zero and let U advance until it reaches n − 1 and stay there. Each final
+value now counts the ordinary changes since acceptance. The first is the unique n − 1.
+
+In fact with exactly n states, even irreversible U and V must leave the full order available
+whenever the first is always identifiable. Every row then contains all n states, so F₀ must
+be constant across starts. For any i > 0,
+
+U Fᵢ(x) = Fᵢ₋₁(Ux).
+
+For fixed x, the n − 1 states on the left before U are all the states except that fixed
+first one. Their images are all distinct by the lemma at Ux. Hence U is injective on this
+entire set. If the previous turn always gives one fixed state, its successor in the list
+must also be fixed, by that injectivity. This applies successively to all turns.
+
+A larger arrangement can leave the first and lose the rest
+
+Here is a three-activity example. It uses two four-place cycles and five further states
+named 1 to 5. The ordinary operation U rotates each four-place cycle one step and fixes the
+five numbered states. Write the cycles as a,b,c,d and p,q,r,s. Let V act as follows.
+
+Earlier state   a   b   c   d   p   q   r   s   Any numbered state
+-------------   -   -   -   -   -   -   -   -   ------------------
+After V         1   2   3   4   1   3   2   5   a
+
+
+From a starting point on either cycle the three states in turn order are three consecutive
+entries of its four-number row, read cyclically. Once a site accepts, ordinary changes leave
+the number fixed. Three successive entries from one cycle omit a different number for each
+start. Collections from different cycles differ, except for {1,2,3}. In that common case the
+orders are 1,2,3 and 1,3,2 and the first is always 1. A numbered start gives c,b,a in turn
+order, also unambiguous about first. Every common start is covered.
+
+Hence a device can select the first under every start and assignment. Yet giving activities
+A,B,C the roles in that order from start a, or giving activities A,C,B the roles in that
+order from start p, leaves the identical array A = 1, B = 2, C = 3. The last two recipients
+have exchanged places. This is ambiguity in the full local states, before the later contact
+loses anything.
+
+5. Two limits on what has been established
+
+First, exact selection need not use an independent remnant of the first transfer. If the
+part already identifies all other recipients the last one by exclusion is enough. The
+question review gives the two-site case. To locate an actual use, identify and alter a
+particular surviving connection after the transfers with the rest held fixed. Even a rule
+which matches the required service throughout the assigned family may only react to current
+conditions.
+
+Second, the order of the operations on the parts has been tied by construction to the order
+in which the activities took the results. If selection triggers V while a crossed route
+actually delivers the result elsewhere, service can follow the selected branch perfectly and
+be wrong about the user of the result. An intervention after selection, before uptake, that
+crosses only the first two deliveries while retaining the order of acceptance opportunities
+would separate the two specified accounts. Observing an equal value again, or varying an
+upstream value that can affect the route, need not do so. See which result arrived and the
+shared supply. No intervention was run.
+
+
+03    WHAT CAN ANOTHER CONTACT WITH THE SAME PLACE REVEAL?
+
+We have n continuing activities and n equal completed comparisons. At each completion one
+activity takes the result. All n! orders in which each activity takes one are possible from
+every common initial state x. The local parts are identical. An ordinary change U acts at
+each activity that does not take the result. A change V acts where it is taken. U and V are
+permutations of the same finite set of m states. The first transfer is turn 0, the last turn
+n − 1.
+
+The full-state argument established that if we can always use the first recipient, the whole
+order is determined by the final array. At one site by itself any state could have followed
+any turn. Now distinguish the actual state from what another part can contact.
+
+1. Just one binary sense at each site
+
+A fixed function h of one local state gives 0 or 1. It is the same at each activity. After
+the transfers a service part gets one such reading per site in fixed activity positions. It
+has no access to any other information about the passage. Access must cover every common
+initial state with every assignment. Its one required use is to deliver service to the first
+recipient via an outlet that obeys the command.
+
+Let Fᵢ(x) be the state of the site accepting on turn i. Then
+
+Fᵢ(x) = Uⁿ⁻¹⁻ⁱ V Uⁱ(x).
+
+At a given start x write g(x) for the bit at the first recipient. Every other recipient has
+to give the opposite bit. If even one gave the same bit, exchanging those two turns would
+defeat the service requirement on identical readings.
+
+Thus for n ≥ 3 the necessary and sufficient pattern is a single exception. An ordinary gate
+can combine the comparisons of its bit with each other bit. It gives the instruction to its
+own outlet when it differs from all of them. A binary contact array alone cannot distinguish
+any permutation of the remaining n − 1 recipients. All those orders give the identical
+readings at that same start.
+
+For n = 2 no such binary sense can do the job. Each turn can finish in any state because U
+and V are reversible. The first can read either 0 or 1 if h is nonconstant. Under the
+required opposition, the same array 0,1 can thus have either site first. A constant sense
+also fails. With three states, direct access to all three indications can work as in the
+full-state construction.
+
+2. Why the binary sense imposes a larger demand on the parts
+
+For n ≥ 3 the least number of local states compatible with this fixed binary contact and
+exact first service is 2 raised to the power n − 1. The count concerns the local states
+before sensing, with every common start admitted. No aim of making Ada small is involved.
+
+Set k = n − 1. List all m possible starts once each, allowing each resulting word its actual
+multiplicity. We use no frequencies from an experiment. For each x write a word of k + 1
+bits
+
+    h(U^k Vx), h(U^(k−1) Vx), ..., h(Vx).
+
+We can describe its first k places and its last k places in two ways.
+
+1.  As x runs through the starts, the first k and last k places give the same collection of
+    words including repetitions. Indeed Vx visits every state once and U Vx does too.
+    Dropping the last place just shifts the observation of that state by one U.
+2.  The first bit is g(x). For i > 0 the bit at position i is the opposite of g(U⁻ⁱx). The
+    reason is that a site accepting on turn i from start U⁻ⁱx has the state Uᵏ⁻ⁱ Vx. That is
+    a later recipient, so its reading must be the opposite of the first one at that start.
+
+Consider therefore the k-bit words
+
+    g(x), g(U⁻¹x), ..., g(U⁻⁽ᵏ⁻¹⁾x).
+
+The first k places in the earlier display are these words with all bits except the first
+reversed. The last k places give these same words with all bits reversed, since U⁻¹x runs
+through the starts once each. The collections agree. Undo the common reversals. The
+collection of k-bit words and their multiplicities is therefore unchanged by flipping just
+the first bit.
+
+This holds for every shorter prefix too. At every length up to k, the suffix obtained by
+dropping the first bit occurs with exactly the multiplicities of a prefix one place shorter,
+by shifting x through U⁻¹. Each such suffix occurs equally often with either preceding bit.
+Starting with the empty word, it follows that every binary word of each length occurs
+equally often. At length k, each occurs m divided by 2ᵏ times. In particular 2ᵏ divides m.
+
+The count applies even though neither the service part nor any individual site needs to
+register a turn number. We derived it from a change at one place on actual acceptance, an
+ordinary change at every other one, and what must happen on exchanges.
+
+3. An arrangement meeting the bound
+
+Give each site k bits written a₁ through aₖ. The common starting word can be anything.
+Ordinary change takes the first two bits, writes their difference at the front, shifts a₃
+through aₖ left by one position, and writes the old first bit at the end. In symbols, where
+⊕ is addition with pairs of 1s cancelling,
+
+    U(a₁, a₂, a₃, …, aₖ) = (a₁ ⊕ a₂, a₃, …, aₖ, a₁).
+
+For k = 2 this is just (a₁ ⊕ a₂, a₁). The old first bit is at the end. Using it with the new
+first bit gives the old second bit. All other bits are copied. So U is reversible. For V do
+this same ordinary change and then reverse the new first bit. That too is reversible.
+Contact h reads just the first bit.
+
+Let eᵢ denote the word with just bit i high. The only departure from n ordinary changes at a
+site is the extra e₁ on its turn. U preserves ⊕. There are k − i ordinary changes after turn
+i. So the state there is the common word Uⁿx combined with Uᵏ⁻ⁱ e₁.
+
+Start with e₁. Each of the first k − 1 ordinary changes adds a further 1 to a growing run at
+the right, keeping the first bit high. The words run from e₁ through e₁ ⊕ eₖ and on to all
+1s. The kth change sends all 1s to a word starting with 0 and followed by 1s. This follows
+directly from the displayed rule. Hence only the first recipient, with k later changes, has
+the exceptional first bit. This proves sufficiency using exactly 2ᵏ local states. Each
+activity has the same number of changes, the same amount of contact and the same two rules.
+
+Three activities
+
+For two local bits a complete sequence of three ordinary changes returns the starting word.
+In the table the columns refer to the order of actual acceptance. An outside reader sees the
+words at A, B and C in their physical positions.
+
+Common start   First   Second   Third   First bits in turn order
+------------   -----   ------   -----   ------------------------
+00             01      11       10      0,1,1
+01             00      10       11      0,1,1
+10             11      01       00      1,0,0
+11             10      00       01      1,0,0
+
+
+Each column uses every state. The absence of one word from a row identifies the start. The
+three full words together identify the order. The three first bits identify only the first
+recipient among the turns. Either polarity can accompany each order.
+
+4. Another contact through the same sense
+
+Here is a new physical grant. Between readings a common stroke can now apply U at every site
+without a further acceptance, no new comparison and no feedback from service. Each contact
+reads h at all the sites. It leaves the state as it found it. The change U between contacts
+is important. Repeatedly observing an unchanged state through an unchanged sense would add
+nothing.
+
+Suppose the local store has exactly 2ᵏ states and the single binary reading can always
+direct the first service. Then k consecutive readings, including the initial one, suffice to
+recover the entire order in any such arrangement. Fewer consecutive readings cannot
+guarantee it. This necessity also holds at larger sizes. Sufficiency at larger sizes is a
+separate matter.
+
+Why k suffice at equality. The proof in section 2 says that the first k bits of its long
+display run through every k-bit word once at equality. Removing the fixed bit reversals does
+not affect this conclusion. Read those first k bits backwards. They are
+
+    h(z), h(Uz), ..., h(U^(k−1)z)     for z = U Vx.
+
+Since z runs through every state once, these k readings identify the initial state of the
+inspection, whatever it was. Make the contacts in parallel at each site, retaining their
+replies. They identify the full final array that existed before inspection. The full-state
+theorem then gives all turns. This shows what a suitably prepared later reader could do. The
+single-contact gate in section 1 has no such memory of successive replies.
+
+Why fewer cannot guarantee it. After p strokes, a site that took turn i ≥ p is in exactly
+the state it would have had on turn i − p from common start Uᵖx. For i > p that contact
+gives the common later bit of this shifted start. At contacts p = 0 through n − 3, the last
+two recipients are both still later. Exchange them. Every reply to all n − 2 initial
+contacts agrees. The order differs.
+
+This lower bound counts consecutive readings from the original endpoint. It makes no claim
+about a different sensor, jumps to chosen future stages, direct interventions at particular
+locations, or a part already informed of the original order.
+
+A simple use in the exhibited arrangement
+
+For three sites, start at 00 and let A, B, C take the results in that order. The endpoint
+words are 01, 11, 10. Reading their first bits gives 0,1,1. Apply U once to all of them. The
+words become 10, 01, 11. The same contact now gives 1,0,1. The first inspection singled out
+A. The second singles out B. C is left over.
+
+Exchange B and C in the assignments. The first reading still gives 0,1,1. The second now
+gives 1,1,0. A receiver could direct one further use by just the exception in the second set
+of replies. It need never have read the entire order at the first contact.
+
+Exactly what could still be missing at a larger size?
+
+At contact p, put aside every activity identified on earlier contacts. Among the remaining
+sites those from turn i ≥ p respond just as they would on turn i − p from the common start
+Uᵖx. As long as at least three are left, exactly one is exceptional. It took turn p. Thus
+for every size the first n − 2 contacts identify the first n − 2 recipients, using the
+earlier identifications to restrict the later comparison.
+
+Only the last two can remain in doubt. At contact n − 2 they give opposite indications. If
+the common initial state x is given, the required polarity at that contact is known from the
+rules. More generally at any fixed start two different orders necessarily separate by
+contact n − 2, counting the initial one as contact 0. Without knowledge of x, even the whole
+previous record need not identify that polarity. The histories in the next section have
+different starts.
+
+5. Can all further readings miss something still present?
+
+Yes. The guarantee in section 4 used the smallest local capacity. Here is a family of larger
+reversible arrangements. The first reading still gives exact first service from every common
+start. Yet exchanging the last two recipients can leave all the binary readings, however
+often repeated with ordinary strokes, unchanged. The full states still settle the order.
+This is a limit on the permitted contacts, not a disappearance of the distinction.
+
+The three-site case in full
+
+Give each site three circular rows of five bits, called a, b and c. Number the columns
+0,1,2,3,4. Every site starts with the same arbitrary contents. The ordinary operation U
+shifts all rows one step so that column 1 moves into column 0, and so on. Column 0 moves
+around to column 4. The contact h always reads b at column 0.
+
+On acceptance, V replaces the ordinary stroke. Its output row b, in column order, is
+
+    opposite of a₃, opposite of a₄, a₀, c₀, b₄.
+
+These subscripts start at zero throughout section 5. Implement the first four assignments by
+exchanging each indicated a or c bit with the corresponding b bit, then complementing the
+first two b bits. Leave every other bit alone. V is reversible, as is U.
+
+If the site takes turn 0, the initial contact reads column 2 of V’s output, namely a₀. For
+turn 1 it reads column 1 of V’s output after one preceding shift, namely the opposite of a₀.
+For turn 2 it reads column 0 after two preceding shifts, again the opposite of a₀. So the
+first service works for every start.
+
+Compare these two allowed common starts.
+
+a       b       c
+------   -----   -----   -----
+First    00000   11111   11111
+Second   01100   11111   10111
+
+
+For each start here are the five successive replies at the three roles, including the
+initial contact. After five they cycle.
+
+First recipient   Second recipient   Third recipient
+------------   ---------------   ----------------   ---------------
+First start    01111             10111              11011
+Second start   01111             11011              10111
+
+
+For instance, at the second start with one preceding ordinary stroke the two inputs before
+complementing are the original a₄ and a₀, both zero. The other three inputs are the original
+a₁, c₁ and b₀. The acceptance writes 1,1,1,0,1 to b. One subsequent ordinary shift gives
+1,1,0,1,1.
+
+Use A, B, C in order at the first start and A, C, B at the second. At the three named
+positions every binary contact now agrees indefinitely. An inspector allowed to choose when
+to pause or resume those same ordinary changes can receive no further distinction from b.
+The other rows are still present. Access to them or a different way of acting on the store
+is outside this impossibility.
+
+A family for every n ≥ 3
+
+Let k = n − 1 and take row length L = 2k + 1. All subscripts on the rows are taken around
+the circle. Use the same U and h. At acceptance write row b as follows using distinct input
+positions, exchanging the indicated bits first as in the three-site case.
+
+-   At columns j from 0 to k − 1 take the opposite of a at j − k.
+-   At column k take a at 0.
+-   At column k + 1 take c at 0.
+-   Leave the remaining columns of b as they were.
+
+The exchanges and complements are reversible. On turn i the initial reply uses column k − i
+written after i preceding shifts. This is a₀ if i = 0 and its opposite otherwise. Every
+common start works.
+
+After p additional ordinary shifts, the reply for turn i uses column j = p + k − i modulo L
+of the row written on acceptance. For j ≤ k it depends on the original a at p, complemented
+for j < k. For j = k + 1 it uses the original c at i. Otherwise it uses the original b at
+j + i.
+
+Start with a all zero, b and c all one. Over a period of L readings each recipient has just
+one zero, at p = i. For a second common start, change a at k − 1 and k to 1 and c at k − 1
+to 0. The changed a bits can affect only p = k − 1 or k in one period. At p = k − 1 the last
+two recipients use j = k and k − 1. Both bits reverse. At p = k only the last recipient
+still uses a, at j = k. The penultimate one uses c at k − 1. Both reverse. Earlier
+recipients at both contacts use columns beyond k and encounter no changed c. No wraparound
+interferes since p + k ≤ 2k at these contacts. Thus the two last patterns exchange and the
+others remain unchanged. Exchanging assignments of the last two sites now hides the change
+in order for all future readings.
+
+This construction does not show that adding unused storage destroys an ability. One could
+add independent unused bits to the exact small design and preserve its readable order. What
+fails at larger sizes is an implication from successful first selection alone.
+
+6. What would count against the proposed use?
+
+Keep the actual deliveries and final states fixed. In the three-activity example with order
+A,B,C, withhold the extra stroke before the second contact in section 4. A second direct
+reading then repeats the first. An independent device consulting a kept schedule could still
+send the second instruction to B. Alternatively apply the stroke and keep the first readings
+in place at the receiving wires. That distinguishes a second use of the sensor from a fresh
+calculation on stored full states, provided the alternative has no dependence on those
+wires.
+
+This would be a change in the access to an existing record. It supplies neither the order of
+actual data transfer nor grounds for interpreting the instruction as a claim about the
+observer’s own past. The first-gate rule can be described entirely as a response to a
+present difference. The new contacts can be ordinary automatic operations. No proposed
+intervention or new Ada trial has been run.
+
+7. If both ordinary change and acceptance are available again
+
+Section 5 might suggest that the later observer could never recover the order. It could
+never do so through the stipulated sequence of ordinary changes alone. Allowing something
+else to happen makes a decisive difference.
+
+In the three-site example, inspect A, the first recipient in both histories. Immediately
+after the original passage the row a there is 01110 in the first history and 11111 in the
+second. This follows by exchanging the four pairs in V and then shifting twice. Grant a
+fresh acceptance at A and an ordinary change there on the next completion, with another
+activity receiving that result. The sense now reads the complement of the former a₄. It
+gives 1 in the first case and 0 in the second. The same sense that could keep reading
+forever without distinguishing these histories has a way to distinguish them after two other
+events. This is one separating pair. It does not by itself give one procedure for every
+possible past.
+
+A general result, without assuming the smallest store
+
+Keep the finite, reversible, common-start family, with n ≥ 2. Allow any fixed local reading
+h, including a binary one when feasible. Suppose the first set of readings at the end of the
+passage always suffices for exact service of the first recipient. For inspection we can now
+obtain fresh completions with the same operations as before. Each time we may direct
+acceptance to any one of the sites. Repetitions are allowed. Every other site makes its
+ordinary change. We can read the same h after steps, retain the replies and specify the
+schedule. No copy of the original passage, independently resettable memory or new local
+sense is provided.
+
+Then there exists one finite sequence of such completions, the same for all pasts, whose
+replies together with the original readings suffice to recover the entire earlier order. The
+local array can be restored exactly at the end. The supply of later events, control of their
+destinations and the ability to keep the replies are extra conditions. These are operations
+available to an inspector in the proposed construction.
+
+First remove differences the sense could never find. Group two local states together if the
+same h is obtained from them after every finite sequence of U and V, including no change.
+Applying either operation to states in the same group leaves them in the same group as each
+other. Any proposed distinguishing continuation could have been prefixed with that
+operation. Each induced operation on the groups is reversible. A finite permutation has an
+inverse obtained by applying it some more times, so equivalence of its outputs also implies
+equivalence of its inputs.
+
+The groups therefore form another machine of the kind in the full-state theorem. Every
+common starting group is possible with every assignment. The present readings still
+distinguish the first recipient. Hence the groups at the activities determine the whole
+order. If it were possible to lose the order even in these groups, that would contradict the
+theorem applied to them. The result need not identify the exact starting state inside a
+group.
+
+Then make those distinctions on one actual passage. For each pair of different groups choose
+one local sequence giving different final readings. The list is finite. At a particular site
+each sequence is possible. For V direct the next acceptance there. For U direct it to a
+different site. The other sites will have changed too.
+
+After recording the answer, repeat that whole schedule enough times to restore the prior
+array. Each individual site’s composite operation over the schedule is a permutation of m
+states. A total of m! repetitions of the schedule, counting the first, certainly restores
+all of them. Use the initial contact directly for an empty local sequence. Repeat for all
+chosen tests and sites. The schedule can be fixed before seeing any replies. No restoration
+erases the separately retained replies. They identify the groups in the original array,
+hence the order.
+
+There is no suggestion that m! repetitions are necessary. Finiteness and reversibility are
+what allow a single procedure in the proof. The argument reuses the earlier continuation
+result about reversible effects on distinguishable groups and the concern about separate
+tests on one preparation. The new step is that the first service alone forces even these
+groups to retain the entire order.
+
+The two futures
+
+The two conclusions have different quantifiers. One pair agrees for all future contacts made
+solely through U. In the larger family of allowed operations one common schedule can
+distinguish every two histories requiring different orders. Restoration concerns the
+specified local memories. It makes no claim to undo the new work elsewhere or erase the
+inspector’s record. Neither conclusion says that a passive recipient will obtain the
+necessary events, that an unobserved external process will supply them, or that the
+recipient invented the schedule. If an old distinction had vanished from every permitted
+future contact, extending the calculation alone could do nothing. Here extending the range
+of contacts does something.
+
+
+04    WHO HAS TO REACH WHOM TO PRESERVE THE FIRST USE?
+
+Our first construction supplied every activity with an operation at every completion. It
+also made every local update occur in a common order. These are different provisions. From
+three activities onwards, the first provision can be relaxed. So can the second. We cannot
+remove every influence of the order.
+
+1. A local alternative
+
+Place A, B and C in a directed cycle. A can send to B, B to C and C to A. Each activity
+takes one of three equal completed comparisons. On acceptance its local part doubles its
+position around a three-position circle. It also sends one ordinary pulse to its successor.
+Receiving such a pulse advances the local part by one position. The numbers on a circle are
+0, 1, 2, then back to 0.
+
+All three sites start at the same unknown x. Take any one. If it accepts before its
+predecessor, it doubles and then advances, giving 2x + 1 around the circle. If its
+predecessor accepts first, that predecessor’s pulse must arrive before the site’s
+acceptance. It advances and then doubles, giving 2x + 2. A pair of identical operations in
+the other order would lose this distinction. Here the two operations can give different
+results in the two orders.
+
+Both outcomes must occur. It is impossible for every site to come before its predecessor all
+the way around the cycle. It is also impossible for every one to come after. The missing
+position on the circle is therefore 2x. Each observed position tells us which way one pair
+was ordered. With three sites this covers every pair.
+
+For x = 0 the final positions are as follows.
+
+Order of acceptance   A   B   C
+-------------------   -   -   -
+A then B then C       1   2   2
+B then A then C       1   1   2
+
+
+The site at 1 is not always unique. In the second row A precedes C, B precedes A, and C
+follows B. The first recipient is B. No site received a signal from both other sites.
+
+2. The condition for any number of activities
+
+Fix n ≥ 2 named activities and a directed network, with no self arrows and at most one arrow
+in a given direction between a pair. Each activity accepts once, in any order. Each has its
+own local state, with all states initially equal and any common value possible. Use the same
+two operations everywhere.
+
+-   An acceptance applies V to that site’s state and sends one identical pulse along each of
+    its outgoing arrows. It sends regardless of state.
+-   Each received pulse applies U. It has no sender mark, does not change the connections
+    and triggers no further messages. A site does nothing else. No other state carries
+    timing or order into the reading.
+-   Each pulse reaches its recipient exactly once before final contact. If the sending site
+    accepted first, the pulse must have arrived before the receiving site accepts. A pulse
+    sent later acts later. Pulses on the same side of the acceptance can arrive in any
+    order. There is no demand that all sites change together.
+-   A reader with access to the final states in site order and the fixed network must
+    address the first recipient through fixed outlets. No outside record of the order is
+    supplied. All orders and all common starts are possible. The reader is allowed a finite
+    calculation on this array.
+
+There exists a finite choice of local states, reversible U and V, and a suitable reader,
+exactly when every pair of activities has an arrow in at least one direction between them.
+In fact the construction below makes the entire order available. This is a claim of
+existence. If U and V are fixed in advance, even putting arrows in both directions
+everywhere may fail, for instance if they commute.
+
+Why no pair can be left unconnected
+
+Suppose A and B have no arrow between them. Put A and B first, in either order. Neither
+receives a pulse from the other. Somewhere else both might have sent pulses but each such
+site gets the same two ordinary operations before its own acceptance. A site reached by just
+one gets one ordinary operation either way. Continue with the same later acceptances. Every
+site’s sequence of local operations is identical in the two histories. The required first
+recipient differs. This proof allows irreversible operations too.
+
+A shared neighbour can fail to carry a distinction about the order of two arrivals. Here it
+gets the same operation twice. A neighbour that responds differently to the two senders
+would have a different resource.
+
+Why one direct influence per pair can suffice
+
+Let d at a site count its incoming arrows. Let c count the incoming pulses which arrived
+before its own acceptance. The site never has to count them explicitly. Let D be the largest
+d. Give each site positions numbered around a circle of length 2D + 1. Use the same advance
+and double operations as in section 1. Both are reversible since the length is odd.
+
+At a site experiencing c advances before its acceptance and d − c afterwards, the final
+position is
+
+    2(x + c) + d − c = 2x + d + c    around the circle.
+
+The fixed network supplies d. Subtract it at each position. The available values are now
+2x + c. The first recipient has c = 0. So 2x itself occurs. It is the unique occupied
+position from which every other occupied position is at most D steps forward. If two
+different occupied candidates both worked, the two positive distances around the circle
+between them would add to at most 2D. Their sum is 2D + 1. Once the reference is found, each
+site’s c is the forward distance from it.
+
+Now consider just the sites with c = 0. The first recipient belongs to this group. It cannot
+have an outgoing arrow to another member of the group, since that member would then have
+received an earlier pulse. Every other member has an arrow to the first because each pair
+has an arrow. So the first is the unique member sending to none of the others in the group.
+
+To recover the remainder, set that site aside. Subtract one from the count at every
+remaining site to which it sent a pulse. The new counts give the number of earlier senders
+among the remaining activities. Apply the same rule to them. At the last site the order is
+settled. No additional signals about the actual origins of the pulses are needed. For the
+first service alone the reader can stop at its first selection.
+
+3. Equal exposure and how much contact is being supplied
+
+Each arrow is used once per passage. There are n(n − 1)/2 unordered pairs. Hence at least
+that many ordinary pulses are needed in this family, and choosing just one direction per
+pair attains the bound. Each such ordinary pulse is separate from the site’s own acceptance.
+
+If every site must receive the same number d of ordinary pulses, then d is at least the
+smallest integer no less than (n − 1)/2. This can be attained while also making the number
+sent by each site equal to d.
+
+-   For n = 2k + 1 put the sites in a circle. Each sends to the next k sites around it.
+    Every pair has exactly one direction. Each site sends and receives k pulses.
+-   For n = 2k use the next k sites again. Opposite sites send in both directions, every
+    other pair in one. Each site sends and receives k pulses.
+
+For n ≥ 3 no acceptance needs to send to all other sites. But if each site can reach at most
+a fixed r others and every pair must be allowed to go first, the present construction rules
+out n > 2r + 1. This is a constraint on a single round of direct pulses. It says nothing
+comparable about repeated relays or variable connections.
+
+4. What can be dispensed with?
+
+A single late arrival can defeat even the three-site case. Let the order really be A,B,C
+with start 0. Delay just A’s pulse to B until after B accepts. Everything else is timely.
+The final positions are 1,1,2, exactly the ordinary result for B,A,C. A full reading of
+those positions and the arrow pattern alone cannot settle the two cases. If every pulse can
+wait until after every acceptance, all orders can end identically.
+
+It is enough to preserve each arrival’s side of its own site’s acceptance. The times between
+those events and the order of ordinary pulses on one side do not enter this result. A new
+proposal that changes which site accepts, lets pulses relay, tags senders, exposes timing,
+or makes local operations depend on extra states needs a fresh analysis.
+
+Which event sent the pulse?
+
+A selector might send the pulse when it directs a result to A. In the proposed arrangement A
+sends that pulse when it actually takes the result. With straight deliveries these can have
+exactly the same effect. Even a crossing after selection cannot separate them if both apply
+V on actual uptake and both preserve every pulse’s side of that uptake. Each site would
+still receive precisely c advances before doubling and d − c afterwards in both accounts.
+
+Use just A → B, a three-position circle and start 0. Keep the selections A then B. Give a
+pulse from the selector for A time to arrive at B before the first delivery. On an ordinary
+passage A takes the first result and sends to B before B takes the second. Either account
+gives B an advance before doubling, so B finishes at 2.
+
+Now exchange only the destinations of the results after selection. B takes the first and A
+the second. Both accounts still double on actual acceptance. If actual uptake at A sends the
+pulse, B now doubles before advancing and finishes at 1. If the selector sends the pulse, B
+still advances before doubling and finishes at 2. The selector’s pulse has changed sides
+relative to the order prescribed for actual uptake. The rule about timely delivery continues
+to hold for the acceptance-driven construction. A copy made at the instant of actual uptake
+could survive this test. This is a proposed comparison on paper.
+
+
+05    WHICH COMPARISON SUPPLIED THIS ACTIVITY?
+
+A correction before the argument
+
+Two successive completed comparisons made at one place give the same result. A and B each
+take one. Both keep working. Suppose a subsequent operation has to act on whichever took the
+first.
+
+A device could register only the last destination and act on the other one. It passes every
+exchange. Even deciding afterwards whether first or second will matter does not exclude it.
+This is a valid solution. It gives us no reason to say the device is using something that
+still depends on the first transfer independently of the second.
+
+Allow three or more activities. Compare A,B,C and B,A,C with identical results at every use.
+This defeats using the last destination alone. It still permits reconstruction from all
+later recipients by exclusion. To claim a particular dependence we will need an independent
+change to what survives. If instead two assignments to A are permitted, A,A and B,A hold the
+last fixed with two activities. That is a different demand if the second assignment replaces
+the first.
+
+Count completions before copying. Independent evidence of a source act matters, as in
+another delivery. A pair of working branches need not reveal where the setting went, as in
+the common supply. Even varying the values can fail to locate the contribution. Route
+straight except on equal results, when the routes cross. Every value still agrees with
+straight delivery. The old transfer argument already calls for stable routing or access
+after the choice and before copying. Treat the identities of earlier acts, their order,
+their effects on two loads, and the order of the loads’ visible movements as separate
+provisions.
+
+Proposed comparison
+
+There are n ≥ 2 distinct, independently continuing activities. A single source makes n
+successive identical comparisons. Each activity accepts exactly one of the results, in any
+order. At each completion the selected activity applies a local operation V. Every other
+activity applies one common operation U to its own local state. Each therefore experiences V
+once and U exactly n − 1 times. It gets no number for its turn. These equal totals prevent
+explaining an order effect solely by unequal exposure counts.
+
+Fix the same operations at all the activities. All start in the same unknown condition, with
+every common condition possible independently of order. Initially let U and V be reversible.
+The later part gets one simultaneous view of the full resulting states in fixed activity
+positions. There are no intermediate contacts, separate schedules or remaining routes unless
+explicitly added. It controls distinct fixed outlets. It is only required to affect the
+first recipient. The source and all the transitions are designed. Common preparation, a
+change at the other activities on every completion and the passage boundary deserve
+particular scrutiny.
+
+Proposals and possible refutations
+
+The following ideas came up in posing this question. These are candidate deductions for
+review.
+
+1.  A single final state at one location may carry no information about its own place in the
+    order, while the states taken together settle it. Seek a common final array under two
+    assignments with different first recipients. Check whether the common initial condition
+    is doing the work. Try independent initial conditions.
+2.  Within the reversible family, preserving just the first recipient may force all the
+    remaining positions to be available in the joint state. Try to exchange two later
+    positions without moving the first. Try giving each activity n states or fewer. A cyclic
+    change and one different local change suggest that n + 1 might suffice. Check all n,
+    including both parities.
+3.  Try to remove reversibility or weaken common preparation. Distinguish a lower bound on
+    what is left by earlier activity from a claim about what the observing part registers.
+    Try to realise the later use with limited access. Compare a mechanism that takes work
+    from the actual transfer with one that reacts only to the selected branch or to a copy.
+4.  The strongest possible interpretation would be that a part has identified its own
+    earlier act. Can every later outcome still be explained by an operation on present joint
+    conditions? Specify what, if anything, would separate the accounts.
+
+No new trials. Use hand arguments, the existing scientific records and explicit unrun
+counterfactuals.
+
+What the first derivations added
+
+A surprising possibility arose while working on the question. Requiring a part to be able to
+select just the first recipient can force every turn to leave a different local condition. A
+later binary contact may nevertheless distinguish just the first. In this narrower family a
+count of possible preparations suggests a further test of the difference between a sense, an
+observation and what remains available for a later observation.
+
+Keep every common starting condition open. Use one fixed binary indication of each local
+condition, without access to anything else. A later part can take an initial set of
+readings. If separately granted, it can also give every location one ordinary change U
+without making a new comparison and read again. These are new contacts with the same part.
+They have a specified effect and no outside time reference. The new claim concerns
+consecutive sets of readings starting with the original contact. It does not concern every
+possible way of interrogating the state.
+
+-   Try to hide the later turns even from the complete final state. Try once more with
+    irreversible operations. Inspect how much of the claim depends on the unknown common
+    starting position.
+-   With a binary observation at each position, seek fewer than 2 to the power n − 1 local
+    states under the reversible conditions. Seek a failure of full recovery at that size
+    after n − 1 successive sets of such readings. Try to settle the last two positions
+    earlier.
+-   Remove the size restriction. Can all the available readings, however often repeated
+    under U, agree on opposite orders of the last two recipients? The question was prompted
+    by the possibility of hidden differences outside the part the sense can reach. A
+    candidate construction with separate stores for later contacts was considered in posing
+    this stronger challenge.
+-   Cross the actual data route after the selector has acted and before the activity accepts
+    the result. Keep comparison order, timing, supply and selection unchanged. A device
+    driven by selection alone need not follow the exchange. A signal copied faithfully at
+    the point of acceptance can still defeat this comparison.
+
+These are consecutive stages of a paper investigation. They concern what follows from
+supplied changes of state and do not grant a machine the ability to formulate or criticise a
+problem.
+
+A further limit on a claim about the future
+
+After deriving a larger case in which every later ordinary stroke left two orders
+indistinguishable through the chosen contact, we noticed that an acceptance could change
+which difference reached the same sense. This motivates one further conjecture. A later part
+that can exercise both reversible local operations in controlled sequences may always be
+able to recover the whole order with the original sense. The first changes in the larger
+example suggested this. It is not a prediction made before deriving the example.
+
+Require one finite schedule across all permitted pasts, with one chosen recipient per new
+stroke and all other sites undergoing their usual change. Allow arbitrary future recipient
+sequences, even repetitions, after an externally established start of inspection. No later
+recipient is told which past to recover. Require a record that distinguishes orders, without
+assuming inspection of the hidden states, a separate copy of the passage or a reset to an
+arbitrary state. A pair of different orders agreeing under all such contacts would defeat
+the proposal. So would pairwise revealing contacts that cannot be combined on a single
+actual memory.
+
+One final restriction on the supplied contact
+
+The three-site cycle that emerged when reviewing 2aae5bd already removes a stroke to every
+other site. We therefore replace the yes or no question about a simultaneous stroke. Keep
+the local rule identical. A site receiving a result applies V to itself and sends a single
+ordinary pulse to each of a fixed set of neighbours. Each such pulse applies U. No other
+changes, no message identities and no other shared storage. An effect can remain local.
+Pulses produced by one acceptance can arrive at different times. We first require the order
+relative to acceptance at a receiving site to be preserved. Grant full terminal states. Seek
+the condition on the arrows for some finite choice of operations and a reader to identify
+the first recipient for every common start and order.
+
+Two potential first recipients without an arrow between them suggest an obstruction.
+Counting pulses that reached each site before its own acceptance suggests a converse. Try to
+find different first recipients giving the same counts. Try to conceal the absolute
+reference with a different shared start. Check even and odd numbers of sites and equal total
+participation. Try to defeat the guarantee by changing delivery timing alone. This is a
+boundary on this particular collection of local rules. A forwarded pulse, a different kind
+of common store, or a first-dependent setting selected in advance could change the answer.
+
+
+06    WHICH ACTIVITY SHOULD STOP?
+
+Could Ada interrupt exactly the right activity even though the part giving the order cannot
+tell what was registered there?
+
+Yes, in a particular construction. Even after the interruption the part that directed it can
+be unable to tell which of the earlier comparisons gave Same and which gave Different. If
+another part can later inspect the effect of a different comparison, it can sometimes
+recover the one we were interested in.
+
+That gives us a way to separate three things we had come close to treating as one.
+
+1.  Something that happened earlier makes a difference now.
+2.  Its effect reaches the particular activity concerned.
+3.  A later part registers whether that earlier comparison gave Same or Different.
+
+We also found a case where every stop is wrongly directed and a later part can still recover
+the individual comparison it needs. Section 7 explains why.
+
+The new results below are deductions about possible machines. We have earlier records of the
+first kind of effect. We have no new observation of Ada recognising her own past.
+
+1. Why the earlier question was too easy
+
+Suppose two earlier comparisons both gave Same. Each first reading was 0. The second
+readings were 0 and 1. Each second reading comes back later from memory. One comparison was
+wrong. Stop the activity that began with that comparison.
+
+Now exchange the second readings. The other activity must stop. Leave the readings alone and
+change both settings to Different. The required stop changes again. We thought this would
+make the connection to each particular comparison matter.
+
+It need not. If the second readings already go back to the right activities, use either
+earlier setting to operate a common switch. On Same stop wherever the local return is 1. On
+Different stop wherever the return is 0.
+
+Why did we miss this? With opposite second readings and exactly one mistake, the two actual
+settings have to agree. Our proposal left a common switch sufficient. We still need to
+explain what connects the returns to the activities.
+
+There is a related danger. Even a single unchanging pulse can have different effects at two
+differently prepared gates. If we want to claim a distinction reached the sender, we must
+rule out every common command that could succeed under the actual conditions at the gates.
+
+2. Give the returns somewhere else to go
+
+Start four independent activities, A and B in the top row, C and D in the bottom row. Each
+comparison sets one of two paths, Same or Different, and starts its own activity. The
+activities are already in progress and separately interruptible before any test.
+
+As before, each first reading was 0. Each actual setting could be wrong. Seal the old second
+reading at its starting position. There are two 1s and two 0s. Either all four comparisons
+were right or just one was wrong. Let the four sealed pieces move.
+
+The part controlling the stops has limited senses. It gets three kinds of contact.
+
+1.  Before movement, it can tell whether the number of Different settings is even or odd,
+    both overall and separately in the lower row and right column. Two and zero feel the
+    same to these switches.
+2.  During movement, it feels an exchange within one row or within one column. It cannot
+    tell which row or which column. It feels nothing if the whole square is flipped left to
+    right or top to bottom.
+3.  After movement, it can tell whether there are evenly or oddly many 1s in the lower row
+    and in the right column. The same two pieces as before carry the 1s, wherever they have
+    moved.
+
+It receives no intermediate counts, individual marks, addresses carried by pieces or
+feedback from successful stopping. We supplied the starting relation between each activity
+and its piece. The part must cope with what happens to that relation afterwards.
+
+3. What could survive all that movement?
+
+Suppose one setting differs from the other three. The two initial half readings locate it,
+even though they do not say which setting it had. An odd total tells the part this is the
+one-mistake case. An even total means let everything continue.
+
+The exceptional activity is correct. Start with two of each reading. Change one comparison.
+Its former partner is left alone with the unusual setting. The mistake is at the other
+member of the exceptional activity’s original pair.
+
+Which two pieces had equal readings? There are only three divisions to consider.
+
+Division    One pair   Other pair
+---------   --------   ----------
+Rows        A and B    C and D
+Columns     A and C    B and D
+Diagonals   A and D    B and C
+
+
+An exchange in either row leaves Rows alone and exchanges Columns with Diagonals. An
+exchange in either column leaves Columns alone and exchanges Rows with Diagonals. A whole
+flip changes none of the three divisions.
+
+Let each pulse exchange two of three connections. The resulting wiring takes the final
+division back to its original one. Send a stop to the other member of the exceptional
+activity’s original pair.
+
+A difference made by order alone
+
+In both histories below A registered Different. The others registered Same. The two 1s
+finish in the upper row. In each history we exchange the lower row once and the right column
+once. Only the order of these two pulses differs at the receiving part.
+
+Row then column           Column then row
+-------------------------------------   -----------------------   --------------------
+Original 1s, visible to us              A and C                   A and D
+After the first exchange                A and D                   A and B
+After the second exchange               A and B                   A and B
+Follow the connections back from Rows   Diagonals, then Columns   Rows, then Diagonals
+Who was paired with A?                  C                         D
+Which activity stops?                   C                         D
+
+
+The construction shows how each contact changes what the next one can do. A memory of the
+entire sequence could produce the same ordinary result. Substituting the other arrangement
+of the three connections before the final contact would distinguish the proposed use from a
+mechanism that ignored them and consulted a separate record. We have not made that
+intervention.
+
+4. What did the part that stopped C learn about C?
+
+Reverse every setting and every stored bit in the first history. A is now the only Same. The
+1s finish in the bottom row. The starting and ending switches all give exactly the same
+signals as before. So do the movement contacts. C is still the right activity to stop.
+
+In one history C registered Same. In the other it registered Different. Every signal that
+reached the stopping part agrees. Its own stopping response agrees. Nothing it can deduce
+from that record alone will settle what C registered. A future contact can change that.
+
+There is a second freedom. Flip the whole square at the end, in either or both directions.
+Nothing the stopping part receives changes. Pick one final position. Its piece could have
+started at any of the four activities.
+
+Yet the relations between the pieces cannot change just any way. If we list every possible
+origin beside each position, all four lists say exactly the same thing. They lose which
+combinations can occur together. That is precisely what the six possible arrangements of the
+three connections preserve for this use.
+
+The construction also works with eight activities, then sixteen, and so on. At eight sites,
+even with one mistake the two settings occur three and five times. The two readings occur
+four times each. The solution survives the loss of a unique exceptional setting.
+
+5. Now let another part return to memory
+
+Give it a different job. At C there were two possible paths. Service has to go to the one
+that actually got set, whether that comparison was right or wrong. The setting at C can no
+longer be inspected.
+
+At the start we retained whether the number of Different settings in the lower row was even
+or odd. That says whether C and D agreed. Now let the service part sense just the effect
+still present at D.
+
+-   If C and D agreed, register at the service switch what D gives now.
+-   If they differed, register the opposite.
+
+In the two histories just considered, the lower row had an even number of Different
+settings. D gives Same in the first history and Different in the reversed one. This lets the
+service part register what C actually did. It can keep that result after contact with D ends
+and use it to direct service.
+
+What happened at C had already contributed to the earlier record of agreement. That record
+alone cannot tell what C registered. In the two particular histories above D alone happens
+to distinguish them. Can we rely on D alone in general?
+
+No. Keep D on Same. In one case just A registered Different, with old 1s at A and C. In
+another A, B and C registered Different, with old 1s at A and B. In both, C must stop. D
+still gives Same. The surviving record of whether C and D agreed makes the difference.
+
+There is another way to obtain that record. If we know which activities stopped and how the
+old readings were divided into pairs, we can work out whether C and D had agreed. Each stop
+reverses the corresponding result. The earlier record of agreement could have cleared after
+the stop. To separate the two routes, change that record alone after the stop. The first
+service procedure changes its answer. The second leaves its answer alone. That is an unrun
+prediction.
+
+A fresh observation of one memory can restore access to an earlier comparison made somewhere
+else. The condition is that an appropriate relation to it has also survived. A new
+comparison of the original readings could just repeat the correct answer and miss the
+mistake entirely.
+
+How much additional contact does this require? With the particular switches and access
+above, four activities require one other contact in the worst case. Eight require three.
+Sixteen require seven. The general proof gives half the number of activities minus one, even
+when the next inspection can depend on all earlier replies. It also shows why losing three
+further records out of eight can leave this use intact in one arrangement and destroy it in
+another.
+
+These numbers would change if the service part could sense a different property. For
+example, let it know the precise number of Different settings. With exactly one mistake and
+half of the old readings equal to 1, a count above half means the mistaken activity
+registered Different. Below half means it registered Same. No further contact is needed for
+that particular use.
+
+6. When must the correspondence survive?
+
+We separated a mathematical question from the particular mechanism. Suppose a first part can
+preserve something about the route alone. Only afterwards do the complete settings and
+complete final readings become available to the next part. There is no other access to the
+route. The next part controls fixed stops. All permitted contents must work on each possible
+route.
+
+What must the part cope with?                   How many different preparations about the
+                                                route are required?
+---------------------------------------------   ----------------------------------------------
+Four activities, two returned 1s, one           6 for the 24 routes
+discrepancy
+
+Five activities, three returned 1s, one         All 120
+discrepancy
+
+Six activities, three returned 1s, one          144 for the 720 routes
+discrepancy
+
+Any number of activities, one fixed             Every route
+nonconstant count of 1s, up to two
+discrepancies
+
+
+There is a further distinction at six places. Someone who has already seen the entire route
+can file it in one of 144 ways and discard the rest. A part that gets each exact exchange in
+turn and has to stay ready after any exchange needs 240 possible states if it has no other
+memory. A record sufficient to act on can be insufficient to keep itself up to date.
+
+With two 1s and just one Different, there is an even stronger result. Suppose before the
+contents arrive a single return position is still free to have every possible origin. To
+guarantee the right stop, the number of activities has to be a power of two. The remaining
+correspondences must have a particular form. After suitable naming, each changes the same
+selection of binary coordinates at every position.
+
+We got this constraint by asking which changes could leave the response correct. A square or
+a cube was not assumed in that proof. It does not follow that a real machine contains
+anything shaped like either. The proof and its limits include the cases in the table.
+
+The demand matters. Keep the same four-place sensors and reverse only the earlier settings
+in the first example. Three settings are now wrong. The part still stops C. It has just
+stopped the only activity whose setting was right. Its senses have reported their assigned
+properties accurately throughout.
+
+7. What if every stop is wrong?
+
+Change the construction. Set the first readings to 0. Give each gate its own actual earlier
+setting. Allow as many earlier comparisons to be wrong as we like. Send every stored second
+reading to one gate, one per gate. The connections can be wrong.
+
+Each time a 1 travels, it draws one unit from a common supply. Each time a gate interrupts,
+it draws another. Let both kinds of work contribute to a single change in that supply.
+
+Setting at the gate   If 0 reaches it                If 1 reaches it
+-------------------   ----------------------------   ----------------------------------------
+Same                  Nothing is drawn.              Sending and interrupting draw two units.
+Different             Interrupting draws one unit.   Sending draws one unit.
+
+
+This is the point I found most interesting. Whatever the delivery, each Same contributes
+evenly and each Different contributes oddly. Consequently a single distinction in the total
+expenditure tells us whether evenly or oddly many sites registered Different. If the effect
+of any one earlier setting has since gone missing locally, sensing the others can recover
+it.
+
+Suppose both sites registered Same. The old readings were 0,1. The second activity should
+stop. Deliver the readings in reverse. Now the first stops and the second continues. Both
+responses are wrong. The supply has still given up two units. If the first setting can be
+read, the second can be recovered.
+
+This time there is no limit on the number of mistaken comparisons, and the readings need not
+be evenly divided. Each reading must be charged as specified. We showed that a two-valued
+sense of the expenditure has to distinguish even from odd if it is to serve every such
+recovery. We did not give it a label for any individual act.
+
+How far does this go?
+
+Allow the first readings to differ. Consider two sites comparing for Same or Different. The
+first has an earlier 0 and the second an earlier 1. A return of 0 would fit Same at the
+first and Different at the second. A return of 1 reverses both answers. If 0 and 1 are the
+only readings possible, both sites react to precisely the same changes.
+
+Now allow 2. Changing a return from 0 to 2 reverses the fitting answer at the first site. At
+the second site both still give Different. The two sites have ceased to react to the same
+changes.
+
+This gives an exact rule in a further comparison. Give a service part every original
+reading, every veto and every actual setting except the one requested. Even then, if the
+delivery record could send one piece to sites that react differently to a change, recovery
+can fail. If all the possible destinations of each piece react to exactly the same changes,
+recovery always works. The destination may remain uncertain within such a group. This
+requires arbitrary contents, one delivery to each site, and a request for any one setting
+after the route was recorded.
+
+There is a condition here that is easy to overlook. Suppose the only possible pairs of
+readings are 01, 10 and 22. Either place can still receive any of the three values. With
+first readings 0,1 the fitting answers at the two sites will now always agree. The actual
+settings agree exactly when the two vetoes agree. The other setting and the two vetoes
+suffice, even with no record of delivery. The combinations that can occur together matter.
+
+The same division of sites also determines what an isolated gate has to preserve to react to
+a later reading. That gives us a connection between what one part must remember and which
+connections between many parts can be forgotten.
+
+8. Where this leaves the inquiry
+
+What we supplied. One act per position, continuity between that act and an ongoing activity,
+faithful storage, restricted movement, contacts sensitive to particular relations, limits on
+discrepancies, the operations that change connections, and what counts as successful
+interruption and service.
+
+The second construction instead supplies one return per gate, a local veto and a common
+physical consequence of sending and interrupting. It removes the earlier balance and
+single-mistake assumptions.
+
+What the proposed machines would form before use. The movement pulses would leave one
+particular arrangement of the three connections. Only when the final contacts arrived would
+that arrangement direct the stop. Further access to a surviving effect elsewhere would let a
+later part set a switch for the earlier comparison. In the second construction an already
+completed activity would change the common supply before the later part made contact with
+it. No new run has established that a previously built Ada does these things.
+
+What the old records show. In the plate study a repeated signal at a place could mark a
+plate. At step 4 of the saved cases, the normal route and the cut connection both detected r
+at place 1 and s at place 4 again. Only the normal route printed them. The cut left the
+plate blank. The program already included the place in the comparison and in the address of
+the cell it set. The anonymous report study instead used constraints on which arrivals could
+still have reported. Both are relevant. Neither ran the construction above.
+
+What an interpreter can still dispute. The later part can also be described as responding to
+a present contact at D and to a surviving relation. And the total expenditure could have
+been produced by a different device that never consulted the veto. The proposed changes to
+the connections would distinguish these ways of producing the same total. Calling this a
+memory of C adds a historical interpretation. We have specified how to use the distinction
+and how the use could fail. We have given Ada neither a reason to doubt a rule nor an
+ability to recognise a comparison as her own.
+
+Two other ways to obtain the effects show why it matters where a distinction is available.
+An automatic gate can use the ages of arrivals to establish individual routes under a
+restrictive travel law. A further gate with a separate contact can use an instruction that
+identifies neither the drive nor its setting by itself.
+
+The next question I would ask concerns two completed comparisons at the same place. Both
+registered Same. Both have continuing consequences. Keep the readings, the order of signals
+and both ongoing activities fixed. Exchange which activity was prepared by the first
+comparison. Can a later part service the one prepared first? A label saying “first”,
+starting the activities in a fixed order, or giving each act a dedicated wheel could settle
+it in advance.
+
+We must distinguish a second completion from a copy of the first. And we must distinguish
+which comparison actually contributed from which one an investigator would have preferred.
+The earlier case 0589 already showed why. Both openings showed 01 in the outside record. The
+delayed 1 came from the first opening. The 0 used with it came from the second. Changing the
+values separately exposed the difference in contributions, even though the ordinary pairs
+agreed. See the signals and the prepared comparison for 0589 in the round called same.
+
+
+07    STOPPING THE RIGHT ACTIVITY AND RECOVERING THE EARLIER COMPARISON
+
+This is a construction and a series of deductions. The contacts, operations and demands
+below are supplied. No new machine was run. Compare the earlier single comparison and the
+case with a moving memory. This time one can make fresh contact with the effects of other
+comparisons and recover the one that can no longer be inspected.
+
+1. The construction
+
+For a first case, arrange four ongoing activities in two rows.
+
+Left   Right
+-----   ----   -----
+Upper   A      B
+Lower   C      D
+
+
+An earlier operation at each site has set one of two paths and started work on a separate
+load. Either setting permits that work to continue. Each of the four loads is already
+separately driven before the test. Stopping one leaves the others running. There is a
+separate stop wire for each. The supply of sites, the initial connections and the continued
+existence of these four activities matter. A failure of a motor does not rewrite the earlier
+comparison.
+
+The first reading everywhere was 0. The actual comparison setting s is 0 for Same and 1 for
+Different. Each site sent out its own second reading y in a sealed piece from the
+corresponding position. The pieces can exchange positions. Their contents persist. A
+discrepancy occurs at site i exactly when s at i differs from its own old y. The examiner
+specifies that exactly those loads should stop.
+
+For this construction, y contains two 1s and two 0s. There may be zero or one discrepancy.
+Every such pair of arrays and every permitted motion can occur together. There is no
+separate examiner label. Under these promises a simple property of the settings will already
+reveal whether there was a mistake. It is the location that needs explaining. We will see
+where the restrictions enter.
+
+What the part controlling the stops receives
+
+-   At the start, a set of switches gives the evenness or oddness of the number of Different
+    settings overall, in the lower row and in the right column. Each switch gives only even
+    or odd. For instance two and zero are indistinguishable to it. The stopping part cannot
+    sample the settings themselves, the individual contributions, intermediate totals or the
+    timing of contributions.
+-   While the pieces are covered, a pulse H reports an exchange of the two pieces in one
+    row. Either row is possible. A pulse V reports an exchange in one column. Either column
+    is possible. The pulses retain their order. Exchanging both rows as a whole or both
+    columns as a whole can also occur silently, even after the last pulse. There are no
+    other movements.
+-   At the end two switches give even or odd for the 1s now in the lower row and in the
+    right column. The part sees neither the individual pieces nor their marks. These are
+    simultaneous results of fixed connections. The collector can be built from pairwise
+    switches that fire on unlike inputs, with only the final outputs delivered. Its internal
+    operations are outside the receiving part.
+
+Thus we have given the part a way of sensing relations. We have not given it the division of
+the earlier activities according to the old second readings. That division can change while
+all the initial and final switch readings agree.
+
+How to use these contacts
+
+First consider exactly one mistake. The earlier settings then have a single exception,
+either one Different or one Same. A half containing it has odd parity. The other half has
+even parity. The two half readings locate the exception without revealing which setting it
+had. The exceptional activity is correct. Indeed the mistake changed one of the two formerly
+equal pairs, leaving the other member of that pair as the exception among the settings.
+
+At the end the pieces with equal marks divide the positions into two pairs. Lower and right
+give, respectively, even and odd for rows, odd and even for columns, odd and odd for
+diagonals. It makes no difference which pair carries the 1s.
+
+Division    Pairs       Effect of H   Effect of V
+---------   ---------   -----------   -----------
+Rows        AB and CD   Rows          Diagonals
+Columns     AC and BD   Diagonals     Columns
+Diagonals   AD and BC   Columns       Rows
+
+
+Either row exchange gives the same H column of this table. Either column exchange gives the
+same V column. The silent exchanges leave every division unchanged.
+
+A bank of three lines can start by connecting each possible final division to itself. For H
+interchange the inputs for Columns and Diagonals. For V interchange those for Rows and
+Diagonals. Thus a final impulse traverses the last interchange first. After each pulse the
+wiring maps a present division back to its original one. There are only six possible
+arrangements of the three lines, independent of how many pulses arrive. No list of movements
+need survive.
+
+When the overall setting switch is odd, take the original division and stop the partner of
+the exceptional activity. When it is even, stop nothing. Under our assumptions the latter
+means no mistake. The exceptional activity and its partner are different. A rule that stops
+the most unusual setting gets every one-error case wrong.
+
+A pair to check by hand
+
+In both cases only A registered Different. At the end the two 1s are in the upper row. The
+examiner can see this full description. The stopping part receives the switches and the
+pulses specified above.
+
+What the examiner sees                          First history             Second history
+---------------------------------------------   -----------------------   --------------------
+Original positions of the two 1s                A and C                   A and D
+First exchange                                  Lower row                 Right column
+Position of 1s after that exchange              A and D                   A and B
+Second exchange                                 Right column              Lower row
+Final position of 1s                            A and B                   A and B
+What reaches the motion switches                H then V                  V then H
+From Rows, reading the interchanges backwards   Diagonals, then Columns   Rows, then Diagonals
+Required stop                                   C                         D
+
+
+Either setting tally alone, both endpoint arrays of settings and returned pieces together,
+and a count of how often each kind of exchange occurred all fail to separate the two
+histories. With the motion switches they separate. A mechanism using an unobserved copy of
+the complete history could do it too.
+
+In the first history now reverse every setting and every stored bit. The original 1s are at
+B and D. At the end they are in the lower row. All the signals reaching the stopping part
+stay the same. It still stops C. The earlier setting at C has changed from Same to
+Different. So has the setting at every other activity.
+
+2. Remove the unique setting
+
+Use n = 2 to the power d sites, d ≥ 2. A position has d coordinates, each 0 or 1. Its name
+describes its fixed position in a bank. No piece has a name attached to it. For d = 3 use
+two layers of the square. Let exactly half the old second readings be 1. At eight sites with
+one mistake, one setting occurs three times and the other five. With no mistake both occur
+four times. Neither setting and neither reading ever occurs just once.
+
+Write ⊕ for addition of bits with pairs of 1s cancelling, acting separately on each
+coordinate of a name. For an array b define
+
+-   c(b) as the parity of all its 1s, with even represented by 0.
+-   P(b) as the sum using ⊕ of the position names carrying 1. Its coordinate k is the parity
+    of the 1s in the half whose coordinate k is 1. An empty sum gives the all-zero name.
+
+A movement pulse now identifies two different coordinates i and k. Exchange neighbours along
+i in the half with coordinate k equal to a hidden 0 or 1. This changes coordinate i of a
+moving position w to wᵢ ⊕ wₖ or to wᵢ ⊕ wₖ ⊕ 1. Thus the visible part of the operation adds
+coordinate k into i. The hidden choice adds the same constant to that coordinate for every
+position. A whole coordinate flip may also occur silently.
+
+Composing these operations moves an original site u to a final slot
+
+w = L(u) ⊕ t.
+
+Here L is the reversible operation obtained by doing the visible additions alone, in order.
+It preserves ⊕. The constant t is common to all pieces and can be any name because of the
+silent final flips. The formula follows by starting with the identity and applying each
+operation to the previous formula. The state of the motion switches can be updated on each
+pulse by that addition on the outputs. Reverse each addition in reverse order to undo L. An
+implementation can retain just the resulting connections for the inverse as in the square.
+The axis order, pulse meanings and reset before a new passage are all supplied.
+
+Let z be the final array, so z at L(u) ⊕ t equals the earlier y at u. Each 1 contributes t
+once to P(z). There are an even number of them. They cancel, giving
+
+P(z) = L(P(y)).
+
+The part receives and retains c(s) and P(s), updates the motion connections and receives
+P(z). It uses those connections to produce P(y). It does not need to settle t.
+
+-   If c(s) = 0, let all activities continue.
+-   Otherwise stop the site with name P(s) ⊕ L⁻¹(P(z)).
+
+In the last sum each matching position contributes either nothing or two copies of its name.
+They cancel. The sole discrepancy contributes its name once. A discrepancy at the all-zero
+position would give the same sum as no discrepancy. The separate parity c(s) distinguishes
+them.
+
+This uses the familiar principle of locating a single changed bit by parity checks. The
+question here is why the check can survive loss of the individual correspondences. Evenness
+of the number of returned 1s makes the hidden displacement disappear. Half the sites being 1
+is stronger than necessary for stopping. It will matter for a later comparison. The formula
+for stopping also works if the first readings x vary and the start switches receive the
+parities of x ⊕ s in place of s. Then those parities concern the predicted second readings.
+Subsequent claims about recovering s use the stated first readings of 0.
+
+Two independent things the part cannot tell
+
+1.  Complement all settings and all stored bits. Every inspected half has even size, as does
+    the whole. All the parities, motion signals and required stops stay the same. This
+    reverses each earlier setting. Even a reader given the complete history of the signals
+    received by this part cannot recover any one of those values with certainty.
+2.  Hold s, y and the visible motion fixed and vary the silent final flips. Pick any one
+    final slot. Any one of the original pieces can now occupy it. P(z) stays the same. This
+    remains true after receiving all the signals at this part. The individual final array
+    available to the examiner can change. A recipient seeing that full array is a different
+    case.
+
+These two arguments vary different things. Together they rule out both an absolute match and
+an individual earlier setting at this recipient, while the response is fully determined.
+They do not say these distinctions have vanished from the rest of the machine.
+
+3. Can the previous setting be registered again?
+
+One use of the earlier work has now finished. Introduce a different one. Suppose a later
+part must select the service connection for the path actually set at a particular site j. We
+can take j to be the interrupted activity. We can also select j by an independent demand
+after the comparisons. In the latter case service is required even when no activity stopped.
+The two possible paths require different connections. Neither connection consults the
+setting itself.
+
+The part has the stopping record of section 2 and the site j. The original comparisons and
+the pieces themselves are unavailable. The setting at j cannot be inspected again. At each
+of the other sites an effect of its setting can still be sensed, giving one bit, stable and
+faithful throughout inspection. A contact addresses one such site. It cannot count, inspect
+a combination or learn anything from delay. There is no information from the eventual
+service until the setting has been registered and the contacts have closed.
+
+Exactly half the number of activities minus one contacts are necessary in the worst case and
+sufficient in all cases. The choice of the next contact can depend on what arrived so far.
+The result holds even if the only request is for service of the unique interrupted activity.
+
+Why that many are sufficient
+
+Choose any coordinate. The starting record retained the parity of the settings in the half
+with coordinate 1. Together with the overall parity it gives the parity in the other half
+too. Use the half containing j. Inspect the settings of all the other members of that half.
+Cancel their contributions from its retained parity. The one bit left is the actual setting
+at j. Hold it on a switch until service.
+
+On the square, C and D form the lower half. If that half was even, C and D agreed. If it was
+odd, they differed. A fresh encounter with D now suffices to register what happened at C. In
+the first worked case the half was even and D gives Same. In the reversed case the same half
+was even and D gives Different. The stopping part alone gave C in both histories.
+
+In that particular reversal every setting changes. A contact with D alone separates the two
+histories. To defeat using just D, compare the following pair. In the first history the old
+1s are at A,C and only A registered Different. In the second the old 1s are at A,B and A,B,C
+registered Different. In both cases the interruption is at C and D gives Same. C’s actual
+setting reverses. The lower parity changes. So one pattern of local replies or one record
+alone is inadequate for the whole family.
+
+On eight sites there are four members in the half. Three contacts suffice. The next argument
+shows why a clever selection of just two cannot guarantee the result.
+
+Why fewer can fail
+
+Write m for half of n. Fix an original pattern y whose 1s fill one coordinate half. Make
+just the setting at j wrong. Leave the pieces in place. Consider the actual contacts
+selected by any proposed exact procedure on this history. Suppose the procedure finishes
+after fewer than m − 1 contacts. Include j among the uninspected sites. There are then at
+least m + 2 uninspected sites.
+
+Split these sites into T in the same coordinate half as j and V in the other half. Each half
+has size m, so T and V each contain at least two. Choose any b in V. Consider the two lists
+of displacements
+
+-   j ⊕ a for a in T,
+-   b ⊕ e for e in V.
+
+In both lists that coordinate of the displacement is zero, so there are only m possible
+names. Within each list the names are distinct. The list lengths sum to at least m + 2. The
+lists therefore share at least two names. One is zero. Choose a common nonzero name. We have
+found four different uninspected sites j, a, b, e whose names cancel when added together.
+
+Reverse the four settings and the four original readings at these sites. Two original 1s and
+two 0s change, preserving balance. The mistake is still at j. The total parity and the two
+collections of half parities stay the same because the four names cancel. Every site the
+procedure inspected has stayed the same. Its first contact and reply therefore repeat, then
+the next and so on until it stops. Its service must be identical, yet the actual setting at
+j is now opposite. This defeats it. The argument does not require a change during
+inspection. Both histories could have been fixed from the beginning.
+
+4. What if only some contacts survive?
+
+With eight sites, suppose the target is 000. Three further sites have lost their individual
+records. In both cases below four other records remain available and all the starting
+parities survived.
+
+The three others lost   Can this part always recover the setting at 000?
+---------------------   ------------------------------------------------
+001, 010, 011           No. All four missing names together cancel.
+001, 010, 100           Yes. Inspect 011, 101 and 110.
+
+
+In the second case the four sites with an even number of 1s in their names are 000, 011, 101
+and 110. Their setting parity is the total parity plus the three coordinate parities, using
+⊕. The three inspections leave the setting at 000. The fourth survivor, 111, is unnecessary
+for this use.
+
+Exact test for any pattern of lost records. Write U for the sites whose settings cannot now
+be inspected, including j. Keep all initial parity contacts intact. Service of j can be
+guaranteed for every admissible history exactly when no even-sized subset of U containing j
+has names that cancel to zero.
+
+For necessity, take such a subset. Put 1s on half of it and half of its complement. Put the
+only discrepancy at j. Keep the pieces in place. Reverse both readings and settings
+throughout the subset. As in section 3, all available signals and the target stay fixed, and
+the required service reverses.
+
+For sufficiency, append a 1 to each site name. The starting record is the sum of those
+extended names whose sites registered Different. The appended coordinate records total
+parity. Subtract the contributions of all accessible settings by adding them again. If two
+possible assignments to the missing sites differ at j and give the same remainder, the
+extended names of the sites where they differ cancel. The last coordinate says there must be
+evenly many of them. This contradicts the condition. Thus the setting is determined.
+
+There is also a direct way to choose the contacts. Find a combination of the retained parity
+switches in which j contributes and the other missing sites do not. Such a combination
+exists under this condition. Take a maximal independent collection of extended names of the
+other missing sites. All their sums omit the extended name at j, or there would be a
+cancelling subset containing j. Add that name and extend the independent collection to a
+basis. Read the coefficient of j in this basis. It is a sum of original coordinates, zero on
+the other missing names and one at j. Subtract each accessible contribution to that
+coefficient. The residual bit is the required setting. When some other site is missing, this
+combination selects exactly a half of the sites, since it varies with at least one binary
+coordinate. When j alone is missing, an ordinary coordinate half suffices.
+
+This criterion concerns a guarantee across histories. A particular passage may disclose
+more. It also depends on which actual contacts are possible. An inspector that cannot
+address these positions separately has a different task.
+
+5. What would defeat the interpretation?
+
+-   An extra signal. Retain the actual number of Different settings. Given half 1s among the
+    old readings and exactly one mistake, a count above half means the mistaken activity
+    registered Different. A count below half means it registered Same. The additional
+    inspections disappear for that demand. On four sites with one mistake, the count
+    together with the starting parities identifies all the settings. It gives the value of
+    the unique exception whose place is already known. That ceases to hold at eight sites.
+    With no movement, let the 1s be at 000, 001, 100, 101 or at 010, 011, 100, 101. In both
+    histories take the 1s of s to be the same as those of y except omit 100. The count is
+    three, both P(y) are 000, both P(s) are 100, and both stop 100. An independent request
+    for 000 needs opposite service. Giving access to j directly also changes the bound.
+-   The limit on discrepancies breaks. In the worked first history reverse only the four
+    settings. The stopping part receives precisely the old signals. It stops C. C is now
+    correct and the other three are wrong. The parities are mutually consistent. A change
+    outside the assumed family need not announce itself. The general obstruction already
+    applies if a second error is permitted.
+-   A changed record after preparation. On the square change only the effect at D after the
+    original parities have been sealed, with service requested for C using the lower pair.
+    Service switches and the original comparison at C does not. The second part could be
+    reporting the present condition of D accurately and employing an old relation that no
+    longer works. This is a different failure from an inaccurate present contact.
+-   A competing route. Substitute the motion preparation from the second worked history for
+    the first, preserving the original input and the final contacts. The proposed part stops
+    D instead of C. A mechanism consulting a separate log of movements could continue to
+    stop C. Likewise, switch the recovered setting after the last contact and before
+    service. Only a connection that depends on that switch must change its service. These
+    are predictions for specified constructions. No such interventions were run.
+
+A second route to the same service
+
+Suppose the stopping part discards c(s) and P(s) after it sends its instruction. The service
+part still receives the final half parities, the motion connections and the instruction
+specifying the set E of stops. For each half, the parity of the earlier settings equals the
+corresponding parity of the original second readings changed once for each stop in that
+half. Indeed
+
+P(s) = L⁻¹(P(z)) ⊕ the sum by ⊕ of the names in E.
+
+Also c(s) is the parity of the number of stops. Thus the same relation can be recovered
+without preserving that particular starting record after stopping. Even this route can
+depend on the earlier comparisons through the instruction.
+
+Changing only D, or changing the final service switch, does not separate these two
+procedures. After the stop has been fixed, reverse only the retained lower-row parity. Keep
+the stop, memory of motion, returned contacts and D still. The direct use of that parity now
+reverses service at C. The reconstruction using E leaves service alone. Conversely, keep the
+initial record and the independently requested site C fixed but switch the copy of E sent to
+service from {C} to the empty set. The reconstructed lower parity reverses and the direct
+one stays unchanged. The edits disturb an internal condition after it was formed. They are
+proposed tests of a pathway, outside the undamaged histories of the proof.
+
+The distinction at the service gate is necessary if its only remaining historical input
+comes from the new preparation and the two settings require disjoint commands. A physically
+separate labelled register is one implementation. Other distributions of that distinction
+can serve equally well.
+
+For the independent service demand, keep all original readings fixed, choose j, and compare
+a fully correct passage with one in which only the actual setting at j differs. A fresh
+correct comparison of the readings agrees in those two histories. The proposed service must
+differ. This separates the actual earlier act from merely repeating the original
+calculation.
+
+The setting available at the end was produced from a present contact and something left over
+from earlier comparisons. A present-only description of those operations still fits. The
+account does not settle whether Ada takes the setting to be hers, whether the automatic
+interruption constitutes criticism, or what led to the supplied organisation. It says
+exactly what distinctions could control each use and where access to the past could be lost.
+
+
+08    WHAT SURVIVES WHEN EVERY STOP IS WRONG?
+
+We started with a reason to doubt our own interpretation. In the square, a part could use
+the record of the earlier settings to direct a stop. After stopping, another part could use
+the stop and the returned contacts to reconstruct that very record. Which activity was
+interrupted could itself be a source of information.
+
+Here we remove the records used there. We can also allow the interruptions to reach the
+wrong activities. This leads to a connection with an older result about the possibility of a
+third reading. A distinction between sensors that mattered for a single earlier act also
+determines which connections between acts can disappear.
+
+1. What can the interruption contribute?
+
+Let an even number n of sites each have an earlier setting s, 0 for Same and 1 for
+Different. The first reading everywhere is 0. Half the n old second readings y are 1. Every
+balanced array is possible. At first each gate receives the right old reading. Its veto,
+which interrupts a drive, is 1 exactly when s differs from y there. Let E be the set of
+vetoes, identified by their sites. Allow any family of sets E independent of y. For each
+such E and y the settings are obtained by reversing the bits of y in E. Hence these are
+statements about permitted histories, without a claim that errors were caused by vetoes.
+
+A later demand can select any site j. The service part can inspect every actual setting
+except the one at j. It can also receive a signal depending on the set E alone. All other
+records are closed. It must give the actual earlier setting at j.
+
+Exact requirement. Two possible sets of vetoes can share a signal if both have even size or
+both have odd size. A signal allowing a pair of opposite parity to look the same cannot
+suffice for this family.
+
+Take ⊕ to mean addition with pairs of ones cancelling. Since each veto reverses one reading,
+the parity of all the settings equals the parity of n/2 combined by ⊕ with the parity of the
+number of vetoes. Remove the contributions from the other n − 1 settings to recover the one
+at j.
+
+To prove necessity, suppose two sets E and F of opposite parity give the same signal. Write
+△ for membership in only one of two sets. Choose any j. Form D by taking E △ F and then
+toggling membership of j. The size of D is even. Put 1s at half the positions in D and at
+half its complement. Use this balanced y with E. Reverse y throughout D to give a second
+balanced array and use it with F. The two arrays of settings now differ only at j. The
+signal and every available contact agree. The service requirements are opposite.
+
+Thus the signal can lose all information about which activity stopped. When zero or one veto
+is possible, the occurrence of a veto alone suffices. If exactly one is guaranteed the
+signal can be dispensed with entirely. The promise is already doing its work. This is why
+the no-mistake case mattered.
+
+If the number of old 1s can have either parity, the argument for sufficiency no longer
+applies without another restriction. With arbitrary contents even the whole set E can fail.
+Reverse both s and y at j. Every veto stays the same, as does each other setting.
+
+2. Remove the balance and allow wrong delivery
+
+Use a different arrangement. There are n ≥ 2 sites, with first readings still 0. All arrays
+of earlier settings and stored bits are permitted. There may be any number of mistakes. On
+return every stored bit reaches one gate, and every gate gets one bit. Any permutation is
+allowed. It can be unrelated to the original delivery. A gate vetoes if the bit reaching it
+differs from its earlier setting. The intended requirement for correct interruption still
+concerns the old reading from that gate’s own earlier comparison.
+
+Suppose sending a 1 expends one unit from a common supply. Sending 0 expends none. Each veto
+expends one further unit. There are no other expenditures in this interval. The amount
+expended is M. A service part can sense just one fixed property of M after these operations.
+Later it can encounter the settings at all but one site and must set a switch for the
+missing one. The missing site can be chosen after the contact with M. Its position is
+supplied for service. No individual return, veto or timing information is available to this
+part.
+
+Here are four possible local contributions. All four are allowed.
+
+Earlier setting   Bit actually delivered   Units for sending   Units for veto   Total
+---------------   ----------------------   -----------------   --------------   -----
+Same              0                        0                   0                0
+Same              1                        1                   1                2
+Different         0                        0                   1                1
+Different         1                        1                   0                1
+
+
+Wherever a 1 goes it affects the two contributions together. Each Same contributes an even
+amount and each Different contributes an odd amount. Thus the evenness or oddness of the
+entire expenditure equals that of the number of Different settings. Knowing the setting
+everywhere else then settles the missing one. This is a property of an aggregate of work
+already performed. We have supplied the link between work and the two kinds of signal.
+
+Both activities go wrong
+
+Take two actual settings Same, Same. The original second readings are 0,1. The right gate
+alone should interrupt. Deliver 1,0. The left gate interrupts instead. Every gate makes the
+wrong response for its own earlier comparison. In either delivery one 1 was sent and there
+was one veto. The supply lost two units. With either setting still accessible, its partner
+can be recovered as Same.
+
+The two responses need not even preserve the number of vetoes. Keep the original readings
+0,1 and change the settings to Same, Different. Proper delivery gives no vetoes and one unit
+expended. Reversed delivery gives two vetoes and three units expended. The parity again
+agrees.
+
+A realisation could use a level that decreases by one unit for each expenditure and an inlet
+alternating between two indications on successive integer levels. Take one contact before
+and one after the whole passage, with sufficient reserve. While the level itself can start
+unknown, a change in indication gives odd expenditure and agreement gives even. The starting
+indication has to survive until the comparison. No individual expenditure is visible to the
+later observer. The earlier release argument used a similar contact to settle agreement.
+Here the later use is an individual service, with additional effects still present at other
+sites.
+
+Which property is compulsory?
+
+Every successful sensor of M alone must distinguish every even amount from every odd amount
+in the range 0 through 2n. With only two indications there is a unique division up to
+naming.
+
+Fix j. Give every other site Same and make delivery direct. With Same also at j, any even
+total from zero to 2n can be obtained by varying the number of 1s. With Different at j, its
+one unit and the other sites’ contributions give every odd total from 1 to 2n − 1. All the
+other settings are identical in every case. A common indication on an even and an odd amount
+would require opposite service. This proof concerns a sensor seeing just the expenditure.
+Direct access to a particular gate is a different provision.
+
+How many contacts elsewhere? Here n − 1 are required in the worst case, even with exact M
+and contacts selected from previous replies. Take all second readings 0 and just one
+Different, at j. Each inspected site gives Same. If another site k is left uninspected,
+relocate the only Different to k. Every inspection is unchanged, including the decisions of
+where to inspect. M remains 1. Service at j must change. The richer set of initial relations
+in the square allowed fewer contacts. These are distinct grants.
+
+3. Which delivery failures matter to this use?
+
+Allow a fixed pattern of tests, possibly repeating or omitting some of the contacts.
+Maintain just the even or odd indication of expenditure and access to the other stored
+settings. Charge once for each old 1 at the supply, independently of how many gates test
+that piece later. Each subsequent test compares some s with some y and incurs one unit
+exactly on mismatch. Test patterns are independent of the freely varying contents. The
+following guarantee is for service at any one site named afterwards.
+
+Each setting and each reading must participate in an odd number of the tests. This suffices
+too.
+
+In the parity of M, each setting enters once per test in which it participates. Each old
+reading enters once on payment and once per test using it. If every participation count is
+odd, the readings cancel and the settings each contribute once. The actual pairing can be
+arbitrary.
+
+If a setting participates evenly, reverse it alone and request service there. No available
+signal changes. If all settings participate oddly and some reading participates evenly,
+reverse that reading and the requested setting. Both now toggle the aggregate signal, which
+stays as it was. Again all other accessible settings agree. These failures occur even with
+the pattern held fixed and known. The failures concern the parity contact. A more detailed
+contact has to be analysed on its own terms.
+
+Notice the specific role of payment. Suppose we replace the one payment per old 1 with one
+payment per test using a 1, keeping the veto charge. The multiplicity of each reading then
+cancels. Only the setting requirement remains. Charging both ways would leave the original
+reading parity in the result. For example, give two direct gates 00 as both readings and
+settings, or 10 as both. Charging both ways gives totals 0 and 2. The second setting is the
+same and service at the first must differ. This is why simply saying that repetition or loss
+is harmful obscures what the particular use depends on.
+
+4. Does this depend on two possible readings?
+
+What matters is a relation between the responses of sites to a change of reading. We can
+derive it without assuming parity sensing, a common supply or a limit on the number of
+vetoes.
+
+Give each site i a fixed binary rule fᵢ. On each possible reading v it gives the setting
+which would fit that reading. For Same and Different with first reading xᵢ, it gives 0 if v
+equals xᵢ and 1 otherwise. Retain the distinction between this answer and the setting sᵢ the
+earlier comparison actually entered. Each gate emits 1 for a mismatch between its actual
+setting and the answer to the reading it gets.
+
+Call two sites equivalent for this purpose if their answers agree on every possible reading
+or disagree on every possible reading. In the second case one always gives the opposite
+answer to the other. In either case the same changes of reading reverse their answers.
+
+Two places where exactly these classes arise
+
+A single preparation. Prepare one gate from the choice of site rule and the actual setting
+alone, with no other record of either. Later it receives v. It must veto exactly on a
+mismatch. Every v can occur later. Two preparations can be left identical exactly when their
+complete reactions to all v coincide. For each class of site rules this gives two different
+possible preparations, since the actual setting may be either way. Different classes give
+disjoint pairs of reactions. If there are c classes, 2c preparations suffice and are
+required. This recovers the earlier single-gate result without requiring the rules to
+compare for equality.
+
+Many gates. Fix the known list of site rules. Every vector of actual settings and every
+assignment of values to the n returning pieces is allowed. Each piece reaches one gate, each
+gate receives one piece. A preliminary state can depend only on this delivery route. For the
+moment grant the later service part the values of all the pieces in source order, all the
+individual vetoes in gate order, every setting except the requested one, the site requested
+and this preliminary state. No other connection tells it which gate tested which piece.
+Every request can follow every history. We have given it strong access to make a failure
+decisive.
+
+A state is sufficient precisely when every particular piece has possible destinations within
+one class of rules. It need not identify its destination inside the class. Different pieces
+can belong to different classes. In effect a delivery to another site is harmless for this
+later use when those two sites respond alike to changes, even when the delivery is
+disastrous for the earlier use.
+
+Why a crossing fails. Suppose one piece could reach either i or k across two routes with the
+same state. The sites belong to different classes. There must be values u,v such that
+changing u to v changes one site’s answer and leaves the other’s unchanged. Otherwise the
+two sites would agree on every change, hence always be equal or always opposite. Give just
+this piece v and every other piece u. The two routes give different fitting answers at
+exactly one site j. Choose the actual settings in each history to fit what each gate
+received. All vetoes are zero. The contents of every piece agree across histories, and the
+settings agree except at j. A request for j now requires opposite service. We could also
+demand a veto at j in both by reversing its actual setting in both.
+
+Why all remaining exchanges are harmless to recovery. In each class choose one reference
+rule. Write each site rule as its reference or the opposite, using a fixed bit aᵢ to mark
+the latter. Combine by ⊕ three contributions.
+
+1.  Each reference rule’s answer on each piece assigned to that class, counted once per
+    piece.
+2.  The fixed bits aᵢ of all the sites.
+3.  Every veto bit.
+
+The first two together give the parity of all the fitting answers, since every site gets one
+piece. Each veto reverses one answer. Thus the result is the parity of all the actual
+settings. Remove the other settings and the requested one remains. No search for an exact
+delivery is necessary. The proof of sufficiency uses less information than we granted in the
+proof of failure.
+
+With all permutations admitted the least number of different final descriptions of the route
+is n! divided by the product of the factorials of the class sizes. A description that gives
+each piece’s class suffices. Descriptions that differ on any piece’s class have to stay
+distinct by the crossing argument. Each assignment of classes allows precisely the
+independent permutations within those classes. This count is for a summary made from the
+route alone. If the requested site were fixed in advance, preserving just its supplier would
+always suffice with the indicated readings and veto. The lower bound used the freedom to ask
+for the separating site.
+
+A third possible reading
+
+With two values, comparing for equality against 0 and against 1 gives opposite answers
+everywhere. There is one class. The first readings can even vary among the sites if their
+values are available to the service part. All deliveries can be left indistinguishable. In
+section 2 the first readings were all 0 and the common supply made the calculation
+available.
+
+With at least three values, two different first readings now give site rules that disagree
+on either of those two values and agree on a third. The sites are in different classes.
+Which first reading the receiving site had must be preserved for every piece under the
+many-gate provisions. If all first readings coincide, there is still only one class, however
+large the alphabet.
+
+Take first readings 0 and 1. The two old pieces carry 0 and 2. No veto occurs.
+
+Piece 0 goes to the first       Piece 0 goes to the second
+                                site                            site
+-----------------------------   -----------------------------   ------------------------------
+What the first site receives    0                               2
+What the second site receives   2                               0
+Actual first setting            Same                            Different
+Actual second setting           Different                       Different
+
+
+The service part can have both old pieces, both first readings, both vetoes, and the second
+setting. None of them settles the first setting. This failure survives an exact count of
+every veto. One way to prevent it is to preserve which kind of receiving site handled each
+piece. This does not necessarily require a name for the individual site.
+
+What if only some combinations can occur?
+
+Keep the readings in source order visible, all settings possible and all individual vetoes
+available. A preliminary description fails for a particular request exactly when two routes
+it leaves alike admit the same list of readings and their fitting answers on that list
+differ only at the requested site.
+
+For a failure the full reading list, vetoes, and all other settings must agree. At each gate
+the fitting answer is fixed by the actual setting and the veto. So all fitting answers
+except the requested one must agree and that one must differ. Conversely use the indicated
+answers as the actual settings on each route. All vetoes are zero. The request separates the
+two histories. For a request that can arrive at any site, exclude such a pair for every
+site. This is a test of available information, even if no small device implements it.
+
+For instance take first readings 0 and 1 and allow only the three ordered lists 01, 10 and
+22. Each of the two pieces can take all three values. The two gate rules differ in which
+changes they register. Yet in either delivery the fitting answers agree within the pair.
+They are both Same or both Different. The two actual settings therefore agree exactly when
+the two vetoes agree. Knowing the other setting and both vetoes recovers either target with
+no record of the delivery. The list 02 used in the failure above is forbidden. Knowing what
+each contact can receive individually does not tell us which distinctions the connections
+must preserve.
+
+A fixed request can also weaken the demand. With three different first readings 0,1,2 and
+all contents permitted, allow two routes which agree at the first site but exchange the
+deliveries to the other two. A fixed request for the first setting can be met with its known
+supplier, its veto and the contents. A request for the second can fail. Put 1 and 0 on the
+two exchanged pieces. At site two the fitting answer changes. At site three both give
+Different. Choose the actual settings so that no vetoes occur.
+
+5. What the argument does and does not attribute
+
+A later signal can separate the actual settings even when the activity that produced it was
+wrongly directed. The incorrect delivery did not improve the service. It destroyed one use
+while leaving another intact.
+
+In the common supply construction, cross only the deliveries. The later service should be
+unchanged while individual vetoes can reverse. Change the measured level by one unit after
+the actions have completed before the final contact, holding fixed every actual gate and the
+other accessible settings. The proposed parity reader will now direct service wrongly. A
+direct surviving connection to the missing setting could still work. An independent change
+to a motor after the veto expenditure leaves this signal intact. Thus the contact follows
+the particular expenditure, which might continue even when a motor is jammed. These edits
+alone cannot establish what caused the expenditure.
+
+To see the remaining rival, supply a separate device at each gate. Let it charge one unit on
+Different regardless of the delivered bit. Let it charge twice the delivered bit on Same. It
+never consults the veto. The four ordinary costs agree exactly with the table. Crossed
+deliveries, a disturbed total and a jam after payment all preserve agreement between these
+two accounts. Invert just one veto on the branch to payment after the test and before it can
+contribute to the supply, leaving the earlier setting, the delivered bit, and the branch to
+the brake fixed. The two-payment arrangement reverses the service result. The separate
+device has no such dependence. This prediction requires independent access to that branch.
+Without it the rival remains live. All these comparisons are predictions on paper.
+
+We supplied the preparation of comparisons, the feedback into the common supply, the
+possibility of inspecting the other sites, reliable separation of passages and the service
+demand. Under those conditions one part could encounter a consequence of what other parts
+did, form a fresh distinction and use it after those other contacts close. The parity
+calculation is automatic. Nothing here requires Ada to have criticised her own conduct, to
+have understood the sensor’s dependence on the past, or to have discovered any rule.
+
+
+09    HOW MUCH OF A ROUTE CAN DISAPPEAR?
+
+Suppose we can lose every individual address. Pick any returned reading. As far as one
+particular part can tell, that reading might have come from any of the earlier activities.
+Could the part nevertheless direct a correction to precisely the activity in difficulty?
+
+For one specified family of cases, yes. We can derive the structure of the remaining
+possibilities before specifying the shape of the machine. We can also say when even
+forgetting the difference between two routes is too much.
+
+1. What is fixed in this argument
+
+There are n ongoing activities. Each arose from one comparison of a first reading 0 and a
+second reading 0 or 1. An earlier setting of Same is represented by 0, Different by 1. It is
+possible for a comparison to have gone either way on either pair of readings.
+
+The stored second readings come back faithfully, once each, in n positions. A route p takes
+a return position to the activity from which it came. It is a permutation. A preliminary
+state can depend on the route alone. Imagine the pieces have moved under covers and the
+state has been formed from consequences of that motion. The covers then open. The later part
+gets only this state, the settings in activity order and the readings in return order. We
+first grant it both complete arrays. This makes an impossibility stronger. A construction
+with weaker senses needs a separate argument.
+
+The part controls fixed separate stops. No local setting at a stop changes which instruction
+will work. No observations can be made of the consequences before committing. Success means
+stopping exactly the activities where the actual setting disagrees with the old second
+reading. We initially require exactly one such discrepancy. The investigator requires it.
+The part is given no label saying which comparison was wrong.
+
+A single preliminary state has to work across all allowed contents on each route it
+represents. We call these routes a class. If the same route can leave several states, each
+state it can leave must pass the test. The availability of those states cannot depend on the
+contents. These restrictions do real work. A state prepared after comparing the contents, a
+still engaged clutch or a second source of motion information changes the problem.
+
+Here is a short guide to the notation.
+
+-   R is the set of return positions carrying 1. Its size is r, with 0 < r < n.
+-   S is the set of activities that registered Different.
+-   pR is the set of activities whose second reading was 1. Membership in exactly one of S
+    and pR gives the required stops. We write this operation as S △ pR.
+-   For example, pR = {A,C} and S = {A} require a stop at C.
+
+One mistake permits S to be one smaller or one larger than pR. The next result holds even
+when we restrict attention to just one of these sizes, as long as all the contents of that
+size consistent with the promise are possible.
+
+2. Exactly when two routes can share a state
+
+First test. Routes p and q conflict precisely if some allowed R of size r makes pR and qR
+differ by the removal of one activity and the addition of another.
+
+For such a pair take S to be what the two sets have in common. One stop is due on either
+route, at different places. If more settings must be 1, take their union instead. In the
+other direction, if the same S requires two different single stops, changing the first stop
+into the second makes exactly this exchange. If zero mistakes are also allowed, the result
+is unchanged. With |S| = r a single discrepancy is impossible, and no stop is due on any
+fitting route.
+
+Cycle test. Follow p and then return through q in reverse. This gives a permutation of the
+return positions. Write its cycles, counting an unchanged position as a cycle of length one.
+The routes can share a state exactly when all cycles have the same length d, and d divides
+r. This includes d = 1 when the routes agree.
+
+To see why, colour the positions of R. The exchange above occurs exactly when one coloured
+position leads to an uncoloured position. There must be a single partially coloured cycle
+with one consecutive nonempty run of colour. The other cycles must each be entirely coloured
+or entirely clear. Thus some ordering of the cycles has the cut after position r strictly
+inside a cycle. Conversely, cutting there, colouring all the preceding cycles and the
+initial run of the cut cycle gives the desired exchange.
+
+Suppose no ordering works. In every order the cut falls at a boundary. Fix one such order.
+Move any cycle on the left to the end of that side and any on the right to the start of that
+side. Now exchange these two neighbours. If their lengths differ, the cut moves inside one
+of them. So every left length equals every right length. Both sides are nonempty. All
+lengths agree and divide r. The converse follows since every boundary in every order is then
+spaced d positions apart.
+
+Several routes. With one required set of stops per admissible situation, pairwise
+compatibility in a class suffices. For any common input, keep the routes that fit the
+promise. All give the same answer. This supplies a finite rule, possibly a very cumbersome
+one. It does not follow that an operating recipient examines a set of routes. With
+downstream gates allowing several commands per situation, use the common-command test
+instead.
+
+Consequences
+
+1.  Distinct compatible routes disagree at every individual position. Otherwise a length-one
+    cycle would have to accompany a longer cycle. A class therefore has at most n members.
+2.  If the permitted nonconstant weights are collected in W, apply the test at every r in W.
+    For all n! permutations the minimum number of states is n! exactly when n and all the
+    numbers in W have no common divisor greater than one. If they have a common prime
+    divisor p, arrange the n positions in circles of length p. Group routes by rotating
+    every circle by the same amount before following the route. The p alternatives in each
+    such group pass the test. This gives a saving. It need not be the largest saving.
+3.  If each value must occur at least k times, with k positive and n > 2k, the permitted
+    weights include two consecutive numbers. Even a single wrong setting then requires the
+    full distinction between routes. For n = 5, even restricting to three 1s already
+    requires all 120 routes. Both settings can occur repeatedly by choosing |S| = 2. The
+    same n! count in the older argument covered a different demand, with arbitrary contents
+    and possible questions about each passage.
+4.  A list for each slot can miss all the useful information. Suppose the remaining routes
+    include every bijection allowed by those individual lists. If two different routes could
+    share a state they would differ by several disjoint equal cycles, since d divides r and
+    r < n. Switch just one cycle. This still obeys the lists and is a bijection. It agrees
+    with the first route somewhere and differs elsewhere. That is impossible in a working
+    class. Under these premises any residual ambiguity needs a restriction on combinations
+    of connections. After the contents arrive the situation can be different.
+
+3. A geometry forced by what is still possible
+
+Take r = 2 and n ≥ 3. The return has two 1s. It is enough to grant the cases with a single
+Different setting. The other 1 must then stop its activity. Suppose that within one working
+preliminary state one particular slot could have come from any of the n activities. This is
+uncertainty before disclosing the contents.
+
+Then n is a power of two. After choosing names for the two sets of positions, the remaining
+routes are exactly all simultaneous flips of chosen binary coordinates. This is a conclusion
+about the possible correspondences. It asserts no square, wiring or binary register inside
+Ada.
+
+Here is the proof.
+
+1.  Use one route in the class to name the return positions after their activities. That
+    route now acts as the identity. Every other route is a set of disjoint exchanges that
+    moves every position, by the cycle test. Performing it twice restores the identity.
+2.  Any two such operations commute. Following one by the other has order two for distinct
+    operations, again by the cycle test. The inverse of their product is the product in
+    reverse order. Since the product is its own inverse, the orders agree.
+3.  Include all compositions. They commute and each squares to the identity. The given slot
+    can already reach every position. A composition that fixes it must fix every position,
+    since we may commute the composition past any operation reaching that position. Thus
+    exactly one composition sends this slot to any chosen position. All n already occur in
+    the original class.
+4.  Start from the identity and add an operation outside the compositions obtained so far.
+    It doubles their number. Each old composition gives one new composition by appending the
+    new operation. An overlap would put that operation among the old ones. Continue until
+    all are present. Hence n = 2 raised to the number of independent operations. Name each
+    position by the choices of operations carrying the initial slot there. Performing
+    another composition flips its selected coordinates everywhere.
+
+The converse is constructive. On binary names let ⊕ mean adding corresponding bits with two
+1s cancelling. Any route of the form u ↦ u ⊕ t sends the two marked return slots u and v to
+a pair whose difference u ⊕ v is unchanged. Given the one Different activity a, stop a ⊕ u ⊕
+v. Every possible t can be left open in the preliminary state. This is a description in the
+chosen names. How to form the useful relation from movements is a further question.
+
+What is forced on a second part? Suppose the class is fixed as above. One part sees just the
+two marked positions. It must send an instruction before learning which single activity a
+registered Different. The receiver gets that instruction and a. The two positions can be
+shifted together to put either one at a. Therefore every pair can be met by every a.
+Distinct nonzero differences require different instructions, even on the same a. There are n
+− 1 differences. Sending the difference meets the bound. With exactly n − 1 instructions
+every exact scheme distinguishes just these differences, up to renaming. A larger scheme can
+preserve more. This claim needs the separation of access and the possible later demands. The
+earlier motion state counts something else.
+
+How many states for two marked returns?
+
+Let b be the largest power of two dividing n, counting 1. Among all n! routes the least
+number of preliminary states for r = 2 is n! divided by b. This holds for all even weights
+together when they include 2.
+
+The commuting operations in the proof still exist if no slot has every possible origin.
+Their compositions split the positions into groups reachable from one another. On each group
+the distinct restrictions act as in step 3, since anything fixing one position there fixes
+that whole group. Thus each group has size a power of two. At least one size is at most b,
+otherwise their sum would be divisible by twice b. The routes of the class give distinct
+images even of a position in that smallest group, so the class contains at most b routes.
+For the matching construction make blocks of b positions, give each block binary names and
+apply the same flip in every block. Group the n! routes by these b simultaneous changes. All
+nonidentity changes consist entirely of exchanges. Their cycle length divides every even
+weight.
+
+For four activities there are 24 routes and six states suffice. They are the six
+permutations of the three divisions into two pairs. Each division is unchanged by the three
+simultaneous double exchanges. Exchanging just two positions leaves one division unchanged
+and exchanges the other two. Such exchanges generate all six permutations of the divisions.
+Hence the six states have four routes each.
+
+4. What a second discrepancy does
+
+Permit all contents at one fixed nonconstant weight r. Allow up to two discrepancies, and
+require all and only the discrepant activities to stop. Then every pair of distinct routes
+conflicts. This holds even if only exactly two discrepancies are permitted, for n ≥ 3.
+
+If the first test already gives two sets differing by an exchange, the one-error witness
+works for the first demand. For exactly two, toggle one further common position in S outside
+those two different positions. The two required sets of stops stay distinct.
+
+Otherwise all cycles have length d > 1 dividing r. Colour all of r/d − 1 cycles, one point
+in another cycle and all but one point in a further cycle. There are enough cycles since r <
+n. Now two coloured positions lead out. The two sets pR and qR differ in four places. Let S
+agree on the common positions and, of the four differing ones, include one from each of the
+two sides. Each route requires two stops and the two pairs of stops are disjoint.
+
+For a four-place example take pR = {A,B}, qR = {C,D}, S = {A,C}. The stops must be B,D or
+A,C. The two routes can be the identity and the simultaneous exchange of A with C and B with
+D. The one-error scheme is unable to settle this demand even if we give it both complete
+arrays.
+
+This is a limit on the preliminary description given this separation of access. A machine
+could preserve live connections, protect against a different set of changes, or wait to see
+the contents. A guarantee for arbitrary new demands has not followed from its success on the
+first one.
+
+5. An optional check at six places
+
+Two marked places and balanced contents become different problems beyond four. For six
+places and three marked returns the exact number of preliminary states for all routes and
+one discrepancy is 144, compared with 360 for two marked returns and 720 for up to two
+discrepancies. Here is a hand proof for the first number. The other two follow above.
+
+Name the places 1 to 6. Permutations act right to left in a product. A compatible class of
+size at least two can be renamed to include the identity and x = (123)(456). A further
+member using the same two triples must be the reverse of x on both, since it must disagree
+with x everywhere. Any other member has a triple containing two of 1,2,3. It must use one of
+the three reversed arrows between them. This excludes the reverse of x as a fellow member
+and allows at most three such mixed members, since no arrow can recur. The class has size at
+most five.
+
+Take h = (123)(465), y = (165)(432). Use the class consisting of the identity, x, y, h y h⁻¹
+and h² y h⁻². Conjugation by h cycles the last three and fixes x. The two remaining checks
+are x⁻¹ y = (153)(264) and y⁻¹ h y h⁻¹ = (143)(265). Thus every pair passes. The images of
+the pair {1,4} are 14, 25, 36, 23 and 56. These are an isolated pair and the four edges
+between {2,6} and {3,5}.
+
+Partition the six labels into three pairs. Relabel the output of the class in three ways,
+using each chosen pair as the isolated pair once and taking all four edges between the other
+two pairs. The three classes together send {1,4} exactly once to each of the 15 pairs. For
+each class, compose its members on the right with the same permutation preserving {1,4} as a
+set. There are 2 × 24 = 48 choices. Every resulting class still passes the cycle test. Each
+route occurs exactly once, since its image of {1,4} singles out the original member and the
+remaining factor is then fixed. We obtain 3 × 48 = 144 classes of five. This attains the
+bound.
+
+The state counts refer to what could be retained across this one separation in a finite
+machine. They count neither its total parts nor its time, the number of possible meanings,
+or the amount of work Ada did in an earlier study.
+
+6. What if the machine has to update that state itself?
+
+The distinction matters for a theory of formation. A description chosen after seeing the
+entire route can exploit a division into classes which cannot be maintained using that many
+states while the route is still changing.
+
+Now the pieces start in their own positions. The recipient gets each exact exchange of two
+positions. All exchanges are possible, in arbitrary finite sequences. At any stage the
+movement may end, the state must be ready and the same single-error demand applies. No
+running clock, hidden log, look ahead, content or other information about the motion is
+available. The state is the whole store for updating, and its update is deterministic.
+Different sequences giving the same final route need not leave the same state. In the
+convention of section 1 an exchange g changes p to p g.
+
+At six sites with three 1s this requires 240 states. The 144 states in section 5 suffice for
+the finished description but cannot suffice for this machine.
+
+For each reachable state collect all routes that can have led to it. Choose a largest
+collection K. From this state perform any further permutation g by a fixed sequence of
+exchanges. The state reached must account for at least the collection K g, obtained by
+following the same continuation on every member. Since the size is maximal, its collection
+must be exactly K g. This is why the argument works even if the machine has several memories
+for the same route.
+
+Let H be the permutations h with K h = K. Combining or reversing such changes stays in H.
+Two continuations g and f give the same collection exactly when g f⁻¹ belongs to H. Each
+collection therefore accounts for |H| of the n! continuations. There must be at least n!
+divided by |H| distinct states.
+
+Pick any route p in K. For h in H, the routes p and p h both belong to K. Hence each
+nonidentity h has all cycles of one length dividing the number of 1s. At six sites with
+three 1s, that length must be three. No such h fixes a place. From each place the movements
+in H therefore reach exactly |H| different places. These areas of reach are disjoint or
+identical, so |H| divides six. Also the nonidentity elements come in distinct inverse pairs,
+so |H| is odd and at most three. The lower bound is 720 divided by three.
+
+For sufficiency take H to consist of the identity and the two simultaneous rotations
+generated by (123)(456). Store which set H p contains the current route. The next exchange g
+takes that set to H p g, independent of which member was actual. Any two members differ by a
+relabelled member of H. They pass the cycle test. This gives 240 states that can actually be
+updated.
+
+The general count
+
+For any nonempty set W of allowed nonconstant weights, let B be the largest divisor of n
+whose prime factors each divide every weight in W. If there are no such primes, B is 1. The
+exact number of states under the present timing and access assumptions is n! divided by B.
+
+In the lower bound above |H| divides n by the same argument about reach. For each prime p
+dividing |H|, H contains an operation of order p. Here is a short proof of this standard
+fact. Consider lists of p elements of H whose product is the identity. The first p − 1
+entries are free, so the count is divisible by p. Cyclically rotating such a list keeps its
+product equal to the identity. Every nonconstant list has p distinct rotations. Hence the
+number of constant lists is divisible by p too. One uses only the identity, so some other
+repeated element also has its pth power equal to the identity. Its order is p. By the cycle
+test p must divide every permitted weight. This proves |H| ≤ B.
+
+For the upper bound, divide the positions into blocks of size B. Inside each block give
+positions one coordinate for each prime factor of B with repetitions. A coordinate for p
+takes p values arranged in a circle. Form H by shifting each coordinate independently, using
+the same shifts in every block. There are B such permutations. The period of a nonidentity
+shift at every position is the product of the distinct primes of its nonzero coordinates.
+That product divides every weight in W. Thus all sets H p of routes obey the cycle test and
+admit the update above. Here p denotes a route again.
+
+On the square this gives six states, agreeing with the direct construction even though that
+construction needs less detailed movement signals. These are two different questions. If the
+proposed pulses no longer distinguish two exchanges whose effects need to differ, counting
+storage cannot repair the missing contact.
+
+
+10    WHAT HAS TO REACH THE GATE?
+
+A common signal may have different consequences at gates prepared in different ways. This
+makes it hazardous to read what a signal carried straight from what happened next. Here are
+three paper comparisons. The routes, apertures, pulses, rules of operation and demands are
+our provisions.
+
+1. A test for a common instruction
+
+Fix the time a part must commit, its information up to then, the set of commands, and the
+operation of everything downstream. A command may be a whole permitted sequence fixed at
+that time. For each admissible history including downstream conditions, list the commands
+which produce the demanded effect. If an unknown later condition can vary, include every
+allowed continuation. For a guarantee one command must work across the continuations the
+part cannot yet distinguish.
+
+For finite sets and an unrestricted choice of rule, an exact rule exists if and only if the
+successful command sets of all histories indistinguishable at the sender share at least one
+member. Necessity follows because the sender must give the same command. For sufficiency
+select a common member for each attainable record. This extends the one-answer case. It is
+silent about which physical part, if any, implements the choice. A procedure able to make
+additional observations has to specify a common strategy, including which observation to
+make first.
+
+Two consequences matter here.
+
+-   Different required effects need not rule out a common command. A single pulse can
+    release a brake at whichever gate is armed. This gives no reason to credit the sender
+    with identifying that gate.
+-   Looking only at pairs may miss a failure. Give three alternative lines to a single
+    release. In each history one line is broken. Only one line may be pulsed. Any two
+    histories have a working line in common. If any of the three failures can occur with the
+    same input at the sender, no line works in all of them.
+
+For separately wired stops which always obey, one command names the set to stop. Then
+finding opposite required effects on the very same input is decisive.
+
+The old two-activity question
+
+With first readings 0, second readings 0 and 1 in either order and exactly one discrepancy,
+both settings must agree. If the returns are already delivered to their own gates, either
+setting can control a single common instruction. Stop on local 1 when that setting is Same.
+Stop on local 0 when it is Different. This survives both reversals in the earlier proposal.
+
+Give four activities the second readings 0,1,1,1. Settings Same, Same, Different, Different
+require stop 2. Settings Same, Different, Same, Different require stop 3. A common trigger
+that sees only totals and acts on unchanged local readings cannot work. A gate already
+affected by its own setting can. Five activities allow repetitions of both readings and both
+settings. Use 0,0,1,1,1 with Different at 4,5 or at 3,5. The discrepancy moves from 3 to 4.
+
+These corrections concern what could be claimed from success. A local gate still owes its
+success to the delivery of the right reading or to a relation that substitutes for that
+delivery.
+
+2. One way the delivery could actually arise
+
+A separate wheel is driven at each start. A record of its old second reading travels to a
+free memory whose place is unannounced. A mark at the wheel made by the actual earlier
+comparison sets a gate. Each memory gives a load pulse when it receives a sealed piece.
+Later it will release its bit through whichever connection was installed for it. The bits
+are unavailable when connections are made.
+
+Allow arbitrary settings, any number of mismatches, and one arrival per start with no loss
+or duplication. All starts have distinct times. So do all loads. A separate contact
+identifies the starting wheel and another identifies the loading memory. Neither identifies
+the other end. Waiting wheels can signal at two ages a and b on a reliable common time
+scale, with 0 < a < b. Each trip has one of these durations. All wheel-to-memory connections
+are possible. No already-used wheel may claim another memory.
+
+At a load, give an unmatched wheel of age b first access to the connection. If none
+responds, use age a. At most one wheel can have either particular age. Having claimed a
+memory, the wheel disables its other claims.
+
+Suppose all earlier locks are correct. If a waiting wheel of age b exists, this is its last
+chance. Its load must be here and there is only one load now. Otherwise the actual source
+must be the unique waiting wheel of age a. The argument begins with no earlier locks and
+repeats for each load. Every connection is formed correctly. When the bit is released, its
+wheel’s prepared gate can interrupt on a discrepancy without any central reconstruction of
+the earlier setting.
+
+For a = 5 and b = 7, take the following two histories. The numbers in the last column refer
+to wheels numbered by start order.
+
+Starts       Loads in memory order   Wheels connected in that order
+----------   ---------------------   ------------------------------
+0, 1, 2, 3   5, 6, 7, 8              1, 2, 3, 4
+0, 1, 2, 3   6, 7, 8, 9              2, 1, 4, 3
+
+
+Each bank taken alone has the same internal spacings. At time 7 wheel 1 has already been
+used in the first history and is still waiting in the second. With every setting Same,
+release 0,0,1,0 in memory order. Wheels 3 and 4 respectively must stop. If an older wheel
+were allowed to claim a second time without losing the earlier lock, the third release would
+instead reach wheels 1 and 2 respectively. The common time relation and prior suppression of
+claims do work. Neither bank’s order alone suffices.
+
+Limits on that construction
+
+Allow any three positive durations a < b < c. Use starts at 0, b − a, c − a. Load at b, c,
+b + c − a. These can be interleaved with starts. The order of wheels supplying the loads can
+be 1,3,2 with durations b,a,c or 2,1,3 with durations a,c,b. All the visible times and even
+the counts of each transit duration agree. Let all settings be Same and only the first
+memory release 1. Different wheels must stop. No rule on just those contacts can guarantee
+the right connections across all such histories. This does not exclude a different spacing
+law or a further signal.
+
+For a separate tolerance calculation allow durations in windows of radius δ around 5 and 7.
+Within each bank require separation of at least one time unit. Give a waiting wheel contacts
+that remain active throughout the two windows. This changes the exact-age switches. If δ <
+1/2, each window contains at most one candidate in either direction. A waiting wheel in its
+later window must take the present load, since there cannot be another in that window. At δ
+= 1/2, starts 0,1 and loads 5.5,7.5 admit either correspondence. This is a sharp threshold
+under the stated spacing.
+
+A part sensing only the order of the old exact-age pulses and loads would have a weaker
+resource. With starts 0,1 and a positive ε less than half a unit, compare loads at 5 + ε,
+6 + ε with loads at 6 − ε, 7 − ε. Both sequences put a load between pulses 5 and 6 and
+another between 6 and 7. At radius ε the first assignment must be in order and the second
+reversed. The ability to register actual membership in a window matters.
+
+These assumptions differ from the earlier shutter, which could prevent a reading from
+travelling. The need to fill every last opportunity would then be gone. In the anonymous
+reports limits on counts instead settled one address while leaving others open. Neither
+study tested this delay rule.
+
+A later calculation over all the start and load times could yield the same ordinary effects.
+Installing a different attainable set of locks after loading and before release would
+redirect the proposed machine. A rival consulting a separate record of times and ignoring
+the locks would keep its answer. This comparison has not been run.
+
+3. When the receiver gets another contact
+
+Two drives L and R each operated once. Each prepared a different pump through a temporary
+clutch. Either assignment is possible. Both pumps already deliver to distinct tanks. Call
+the drive that prepared a selected pump j, using 0 for L and 1 for R. Let s mean the setting
+actually made there and y its old second reading. The first reading was 0. Allow every
+combination and both equal and unequal settings across drives.
+
+At a drive let a gate send a veto d when the actual setting clashes with the returned y. In
+bits, d = s ⊕ y, where ⊕ is 1 exactly when the inputs differ. A pump’s brake can obey its
+veto directly. Its veto alone does not reveal the setting. With d = 1 it could have been
+Same on 1 or Different on 0.
+
+Add another use. A load at either pump independently selects it for service before
+disconnection. A tug through its clutch tilts a balance towards the drive that prepared it,
+giving j. A service part can meet the tilt, the veto before any movement and y at that
+drive. It can form s as d ⊕ y. Then all three contacts end. A coupling subsequently offered
+to a gate has either shaft size and either thread direction. All four possibilities remain
+open. The gate must admit it just when the size agrees with j and the thread agrees with s.
+The physical associations to size and thread are supplied.
+
+No second source at the gate. If one instruction is its only historical input, the gate
+needs four possible instructions. Any two different pairs (j,s) left alike can be met with
+the same future coupling that fits just one. Four suffice by sending the pair. If there are
+exactly four, the instruction distinguishes the pair up to a change of names.
+
+One additional contact at the gate. Now let the gate sense one feature of the prepared seat.
+It receives either j or s and can tell which it received. Both options remain possible after
+every history, and every coupling remains possible with either option. The writer has to
+commit before learning which. Two instructions suffice. Moreover every exact scheme using
+only two must give the following division, up to exchanging the names of the instructions.
+
+Earlier drive   Earlier setting   Instruction
+-------------   ---------------   -----------
+L               Same              0
+L               Different         1
+R               Same              1
+R               Different         0
+
+
+With the drive available locally, the two settings on a given drive need different
+instructions. With the setting available locally, the two drives with that setting need
+different instructions. The two-by-two table has to alternate. Even if there were extra
+history, no cell could use both instructions because a neighbouring cell needs a disjoint
+one.
+
+The gate checks the visible feature of the coupling against the seat and checks that the two
+coupling bits combine by ⊕ to the received instruction. Thus an instruction which singles
+out neither historical fact permits exact use of both. For example, send 0 and offer an L,
+Same coupling. A seat showing L admits it. A seat showing R rejects it. If a blank contact
+can follow every history and admit every candidate for inspection, four instructions become
+necessary again.
+
+The independence requirement matters. Suppose a mismatch always causes one mismatching
+feature to be exposed. Let matching couplings expose either. Then comparing the visible
+feature suffices with a constant instruction. Both kinds of inspection occur and so do all
+candidates, but particular combinations have been ruled out in advance.
+
+Keep equal settings among the allowed cases. If only opposite settings occur, j ⊕ s just
+equals the setting at L for either pump. With both drives on Same and y = 1 at both,
+exchange the clutches while selecting the same pump. The vetoes and readings agree and the
+required instruction reverses. Changing only the actual setting at the selected drive keeps
+the correct fresh comparison of the readings fixed but reverses the required instruction
+too.
+
+The continuity of each clutch, the reverse contact, the later gate’s access and the
+independent future demand are assumptions. To distinguish this arrangement from direct
+preparation, substitute a reachable instruction after disconnection and keep the seat and
+candidate fixed. With a matching candidate the proposed gate now rejects it. A gate
+connected directly to both features could ignore the substitution. Crossing only the reverse
+sensing connection could leave every brake correct while spoiling service. These too are
+predictions on paper.
+
+Which act? The drive identifies the act here only because it operated once. If the same
+drive acted twice with the same setting, every size and thread check might still work while
+the order of the acts was completely lost. To make the difference matter, let two equal
+completed acts supply different pumps and require service at the pump supplied by the first
+act. Neither a pump already labelled first nor visible start order should settle it in
+advance. Receiving a copy and using one act twice must be separated from completing two
+acts. This is a reason to keep the identity of an activity, the value of a comparison and
+the occasion on which it took place separate.
+
+
+11    WHAT MUST CONNECT A PAST COMPARISON TO THE ACTIVITY IT AFFECTS?
+
+What the first question got wrong
+
+We asked which activity should be interrupted. We let two different earlier comparisons both
+register Same, each with first reading 0. Later each second reading is returned from a
+separate memory. One is 0 and the other 1. We asked whether an interruption could follow the
+mistake when the returns exchange places. Then we proposed changing both settings to
+Different and leaving the readings alone.
+
+There is a short answer to all four cases. Let either setting control one common switch. If
+it is Same, stop every activity whose local return is 1. If it is Different, stop every
+activity whose local return is 0. The switch inputs could exchange places. Nothing would
+change.
+
+Why does this work? With first readings 0, a correct setting would be Same on 0 and
+Different on 1. For opposite second readings, exactly one error forces the actual settings
+to agree. We gave the common switch everything it needed. The local delivery of each second
+reading still needs explaining. If all a recipient gets are unpaired totals, even that
+shortcut can be unavailable.
+
+We also came close to mistaking different effects for different signals. A common pulse
+could reach two differently prepared local gates. It could always be the same pulse. To rule
+out a given source of signals, we have to show there is no signal that can work for every
+situation the source has to treat alike. For fixed separately wired stops we can just
+exchange the target. For variable downstream conditions that need not work.
+
+What is already known
+
+-   The plate in the older evidence carries the place into the comparison and uses it again
+    to set a cell. The earlier springs retain an association by construction. The shared
+    supply can preserve a relation even after the branches disappear. These are three
+    different provisions.
+-   With unrestricted returned patterns, an earlier one-way description made solely from a
+    routing can need one distinct value per permutation. Proposition 6 supplied no other
+    access to that routing. Anonymous reports instead used constraints on event order and
+    how many reports each was capable of producing. Repeating either conclusion by changing
+    the nouns would not advance the question.
+-   A preparation that can test for a clash need not preserve which setting occurred. And a
+    part able to recover a mistaken setting accurately may be unable to tell whether it was
+    mistaken. One earlier act was supplied.
+
+Revised question
+
+What must an earlier operation leave available for the appropriate ongoing activity to
+change, and when would a later part actually have to register something about that earlier
+operation?
+
+Define an activity by its ongoing consequence before the test. Distinct activities may be
+affected separately even when their settings coincide. The names used in a proof are the
+examiner’s. For now each of n earlier acts prepares exactly one ongoing activity and
+provides one later return. No later act has replaced it. This is a grant. Do not hand the
+recipient a list aligned with its targets. Locate whatever physical relation, restriction or
+intermediate operation could take its place.
+
+Take binary registered readings. With the first reading fixed at 0, an actual Same permits a
+later 0, an actual Different permits a later 1. The second reading is a faithful return of
+the old second reading. The two settings can be mistaken. Interruption is required exactly
+on a discrepancy for that activity. No question is asked inside the mechanism. The
+investigator supplies the condition of success.
+
+Proposals and ways they could fail, before developing them
+
+1.  Vary who contributed. Keep the second readings at 0, 1, 1, 1 and change Same, Same,
+    Different, Different to Same, Different, Same, Different. Only one interruption is due
+    in each case. Compare a common switch with each continuing effect. Try to defeat the
+    comparison using the same signal and a gate already set locally. Vary the relation to
+    ongoing activities independently of individual contents. Do not count a drive already
+    aimed at the right place as the origin of the correspondence.
+2.  Take away the particular alignment. Can equal local operations and unequal histories
+    leave enough to direct service without a named source, advance address or matching
+    order? A construction must exhibit a means of acquiring or maintaining the correlation.
+    If literally everything relevant can be exchanged without effect on the recipient, the
+    proposal should fail. Try it with all settings permitted, with none or several wrong,
+    before relying on a promised single discrepancy.
+3.  Restrict the demand. In a separate comparison assume a single discrepancy. Let the
+    relative routing settle before the contents. A first state can depend only on that
+    routing. A later part has the state, a return array in one layout and actual settings in
+    another. It must affect the right activity via fixed outlets. Does a promise of one
+    discrepancy really make it possible to forget correspondences? Try to merge two
+    permutations. A common pair of arrays requiring different targets defeats that merger.
+    Check what changes if each return value must occur several times. This is deliberately a
+    limit on available information.
+4.  Test attribution. Seek a recipient which uses the right route but forms no new
+    registration of the earlier act. Separate the contribution of the route, the result of
+    the comparison and a later registration with another use. If relaying, recomputing or
+    local prevention can give the same results, preserve those rivals.
+
+These proposals are for deductions and inspection of earlier records. No new experiment,
+recording of subjects or outside intervention is involved.
+
+The next claims to try to defeat
+
+The common-switch counterexample and the earlier unrestricted one-way bound stand. In
+developing alternatives we have already found a four-position candidate. A motion may
+exchange two positions without changing the division of the four into two equal pairs, or
+change that division in a predictable way. These are proposals for proof and criticism,
+recorded after that example occurred to us. They are not predictions made before seeing it.
+
+1.  How far can the absolute connection disappear? Suppose a preliminary state depends on
+    the route alone. Permit any return pattern with two 1s and one discrepancy in the
+    settings. Try to leave one return free to have come from every activity. Conjecture that
+    this forces a very specific structure on the remaining routes, even if the machine
+    designer specified no geometry. Try a number of positions other than a power of two. Try
+    to preserve any ambiguity when two discrepancies are possible. A single pair of
+    admissible routes giving the same available records but requiring different stops
+    defeats a proposed merger.
+2.  How could the useful relation be formed? Admit an unreported simultaneous exchange
+    across each axis of a square. Register the direction of an exchange inside a row or a
+    column. Try to use just the resulting arrangement of the three divisions, without access
+    to individual histories or total counts. Seek two cases with identical records and a
+    different required stop, including none. Extend to repeated values with no exceptional
+    setting. Claim no origin of the initial association, axes or motion law.
+3.  What becomes possible after further contact with memory? Seek a pair in which even the
+    complete record available for stopping cannot tell which comparison was made at the
+    affected activity. Allow further separate contacts only with effects of other
+    comparisons. Derive a sufficient number and try to do better by using the answers to
+    choose the next contact. Check whether access to a single extra total would undo the
+    result.
+4.  Two rivals. Inspect a different way of actually forming connections using the times of
+    events, allowing all settings. And ask what an instruction must carry if a further fixed
+    gate receives its own direct access to part of the past. Shared timing, a continuing
+    physical connection and separately prepared local gates must be charged to their
+    respective constructions.
+
+These are still paper comparisons. A recipient able to do something by these means, a real
+earlier record, and what one might later infer about Ada’s own past are different claims.
+
+An additional question after the first derivation
+
+After the reading of 8b7562e, a competing path to service made the consequences of stopping
+relevant. In the first construction the final contacts and the set of interruptions together
+can reconstruct the original setting parities. A direct use of the old parities and this
+reconstruction would survive many of the same tests. Change just the retained starting
+parity after the stop has committed, before service.
+
+How much of the later activity could stand in for the lost comparison if all those records
+were gone? Two possible cases motivated the following extension. We had already noticed both
+cancellations while formulating it.
+
+-   With balanced second readings the number of interruptions may preserve a distinction
+    about the settings. Try to defeat it using two different earlier arrays, with the
+    targeted setting unreadable and all the others still accessible. Check whether a promise
+    of exactly one error makes the interruptions unnecessary.
+-   Remove balance and allow all settings. Charge one unit to a common supply when an old 1
+    returns and one when a local gate interrupts. Let each return meet one setting. Even if
+    they are paired wrongly, might a property of the total still restore access to one
+    missing setting? Require a common sensor before any site is selected. Try to make it
+    fail by changing a route, omitting or repeating a delivery or withholding just one more
+    setting. Check which contribution and which sensory distinction are necessary under
+    these grants.
+
+Compare the group release, where a total already revealed agreement, and work left in a
+common supply, where a relation could remain even when its two sources were gone. This new
+question concerns a later use of an individual setting with access to effects at other
+sites. It does not assume an ability to identify a mistake, or that a present bodily effect
+is already experienced as one’s own.
+
+Extending the last comparison
+
+During that derivation a possible link to the third-value result appeared. In the earlier
+single comparison, a return can separate two preparations if their reactions differ on it.
+Here a gate at one site may react to every possible return just as a second gate would, or
+always oppositely. Could these same classes of reactions determine when a later service part
+can afford to forget which gate received which piece?
+
+Fix the gates and permit every set of actual settings and every list of return contents.
+Preserve the distinction between the place an old reading came from and the place where it
+was actually tested later. Compare routes chosen before any of the contents are inspected.
+Try to hold every gate result and every other setting fixed while changing the requested
+setting. A lone exceptional piece among otherwise equal returns should expose a failure if
+the two possible receiving sites can respond differently to a change. Test the scope of that
+claim with restricted contents and with a known service target. Prove sufficiency by an
+explicit operation if possible. The two-site idea preceded this extension. No new trials are
+proposed.
+
+
+Local project sources
+
+experiments/late-reading/evidence/records/outside.csv
+experiments/late-reading/evidence/records/prepared.csv
+experiments/late-reading/evidence/records/signals.csv
+experiments/second-use/evidence/late.py
+experiments/second-use/evidence/records/three.json
+experiments/second-use/evidence/uses.py
+papers/a-copy-or-a-repeat.md
+papers/after-shared-use.md
+papers/agreement-without-the-readings.md
+papers/observing-moving-memory.md
+papers/one-chance-to-tell.md
+papers/one-registration-or-two.md
+papers/reading-a-surviving-effect.md
+papers/remembering-a-mistake.md
+papers/two-continuations.md
+papers/which-result-reached-the-site.md
+reports/late-reading/README.md
+reports/using-a-repeat/README.md
+reports/using-a-repeat/records.md
+reports/which-arrival/README.md

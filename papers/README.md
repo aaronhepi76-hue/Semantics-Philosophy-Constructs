@@ -1,5 +1,9 @@
 # Papers
 
+## Can the first comparison leave the whole order behind?
+
+[The complete states](first-and-all-the-others.md) · [Another contact with the same place](another-contact-with-the-same-place.md) · [Who has to reach whom?](who-has-to-reach-whom.md) · [Report](../reports/which-completion/README.md)
+
 ## Which activity should stop?
 
 [Recovery through other contacts](stopping-without-the-setting.md) · [What survives when every stop is wrong?](what-survives-a-wrong-stop.md) · [How much of a route can disappear?](how-much-of-the-route.md) · [What has to reach the gate?](what-the-gate-receives.md) · [Report](../reports/which-activity/README.md)

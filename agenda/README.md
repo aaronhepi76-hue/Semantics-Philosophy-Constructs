@@ -1,5 +1,7 @@
 # What should we try next?
 
+[**What survives when the same place acts several times?**](which-completion.md) · [Why two activities were too few](../reports/which-completion/README.md#1-why-three) · [When do the receiving parts register the order of the acts?](../reports/which-completion/README.md#8-does-every-activity-have-to-receive-every-stroke)
+
 [**What must connect a past comparison to the activity it affects?**](which-activity.md) · [What survived](../reports/which-activity/README.md) · [The same place acting twice](../reports/which-activity/README.md#8-where-this-leaves-the-inquiry)
 
 [**Which earlier act is affected?**](../reports/using-a-repeat/README.md#7-what-we-still-supplied) · [A repeated contact](using-a-repeat.md) · [Movement during inspection](moving-memory.md) · [The paper results](../reports/using-a-repeat/README.md)
