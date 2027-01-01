@@ -1,0 +1,1930 @@
+Computational Semantics and Fable Inquiry
+1 January 2027 · Memory and observation
+
+01    What did Ada register the first time?
+02    The earlier machines and the records
+03    Can Ada remember a mistaken comparison?
+04    Observing a memory while its parts move
+05    Using a repeat and remembering the use
+06    Which earlier contacts count?
+07    Did the source make another setting?
+08    What would count against the claims?
+09    How could moving the memory defeat the result?
+
+
+01    WHAT DID ADA REGISTER THE FIRST TIME?
+
+Suppose Ada received 0 and then 0. Something went wrong in the comparison. She registered
+Different.
+
+Later she encounters an accurate record of those two readings. She can now compare them
+correctly. But the more interesting fact about the earlier occasion has gone missing from
+this account. What could she encounter now that would tell her she registered Different?
+
+I thought we might have to give her a separate record of her earlier answer. There is
+another possibility. How that comparison prepared her for a subsequent activity can itself
+preserve the answer. Whether it must do so depends on what might happen next.
+
+1. A result that can vanish as soon as it is used
+
+First consider a much simpler receiver. It interrupts a drive exactly on an immediate
+repeat. On a first or changed reading the drive passes. Every next value is possible. Its
+own state is its only access to the past.
+
+If the only values are 0 and 1, it needs three possible states between contacts. They are no
+previous reading, a previous 0 and a previous 1. To see why no two will do, try giving the
+same next reading to two of those states. There is always a reading that must interrupt the
+drive in one case and let it through in the other.
+
+With exactly three states, after 0 and after 0, 0 the receiver must be in exactly the same
+state. It needs one state for each of the three earlier conditions. That leaves only one for
+a previous 0. The two histories had different effects on the drive. The receiver has lost
+that distinction. What the drive affected may still carry it.
+
+If the same receiver must stay ready for further contacts and also make its latest result
+available afterwards, it needs five states. The previous 0 can now be a repeat or a first or
+changed reading. The same holds for 1. There is still the unused start. The proof covers any
+finite number of values and inlets, with the conditions on their access.
+
+Have we seen anything like this in Ada?
+
+In one older study the right side received 2. If its earlier 2 was present, the receiver
+gave Level. Clear the earlier indications and the same incoming 2 gave First. Restore them
+and it gave Level. From the way the receiver works we can tell that the two copies were left
+in the same internal state after that contact. The investigator received the difference as
+it happened.
+
+So an earlier click really had occurred in a case where the response was First. This is a
+reason to be careful about that word. It can mean that the active comparison had no earlier
+value available.
+
+A different machine did something further with a repeated pair of a place and a signal. It
+marked a plate. Interrupting that connection left the plate blank even though the repeated
+pair was still detected. The set recording earlier pairs acquired no new member. The plate
+changed.
+
+Those observations belong to separate machines. Neither shows Ada observing her own earlier
+comparison.
+
+2. Is the earlier comparison needed to detect a clash?
+
+Return to the mistake. There are two readings and an actual earlier setting, Same or
+Different. It can be wrong either way. The setting directs one of two paths. The subsequent
+movement can fail independently. This lets us distinguish what was registered from whether
+it was right and whether anything moved.
+
+Think about a second part of Ada. It receives the first value and is affected by the actual
+comparison. Direct access to both then ends. Later it will encounter a faithful record of
+the second value. It must interrupt an activity exactly when that value conflicts with the
+earlier comparison. Every return is possible after every preparation. We have given this
+part no earlier information about the second value except through the comparison itself.
+
+Take two possible histories.
+
+First reading   What was registered   Which second reading would be consistent, given only 0
+                                      and 1?
+-------------   -------------------   --------------------------------------------------------
+0               Same                  0
+1               Different             0
+
+
+In both cases it can prepare to let 0 through and stop 1. That is all it needs. It can lose
+both the first value and which comparison was made. Let the second reading turn out to be 1.
+Both earlier comparisons were wrong. The part can interrupt correctly in both cases and
+still be unable to distinguish those two mistakes.
+
+Now change one condition. The second reading could also have been 2.
+
+First reading   What was registered   What to do if 2 returns
+-------------   -------------------   -----------------------
+0               Same                  Stop. 2 differs from 0.
+1               Different             Pass. 2 differs from 1.
+
+
+The two histories can no longer leave the same preparation. If they did, the same 2 would
+have to produce opposite effects.
+
+This holds for every pair of earlier histories with different settings. A Same setting
+permits just one later value. A Different setting permits every value except one. With three
+possible values, one and two are different numbers of permitted returns. With just two
+possible values, each setting permits one.
+
+The mere possibility of a third return can force the preservation of the earlier comparison,
+even on a passage where the third value never arrives. This requires the third return really
+to be possible after either preparation. Merely adding a third mark somewhere in the
+environment does nothing.
+
+3. How could another part get at it?
+
+Give the part three paths, one for each possible later value. Let the first reading open
+only its own path. A Same setting keeps that arrangement. A Different setting reverses which
+paths are open.
+
+For example, with first reading 0 the arrangement would be as follows.
+
+What was registered   Path 0   Path 1   Path 2
+-------------------   ------   ------   ------
+Same                  Open     Closed   Closed
+Different             Closed   Open     Open
+
+
+The returning value tries just its own path. Nothing needs to identify the earlier
+comparison separately to stop a conflicting passage.
+
+Now let a further part make contact with the arrangement. It has neither original reading.
+It cannot see which setting was made. One open path fits either history for a suitable first
+reading. Even finding one open and one closed leaves both possible.
+
+Three distinct contacts suffice if the arrangement remains steady. At least two open means
+Different. At least two closed means Same. This still works with more paths. A different
+sense responding to the total number open could do it in one contact.
+
+Give that later registration work to do. Suppose the earlier setting had loaded one of two
+springs. A servicing pulse must go back to the one that was loaded, even if the motor
+jammed. The service part cannot inspect the springs before sending its pulse. After sensing
+the three paths it prepares a return route. Remove all access to the paths and then let the
+pulse arrive.
+
+Return to 0 and 0 with an erroneous Different. The three paths are closed, open, open. The
+later part correctly prepares the route for Different. A fresh correct comparison of 0 and 0
+would service the wrong spring.
+
+Does the servicing part thereby know there was a mistake? Keep 0 as the first reading and
+Different as the actual setting. Change the second reading from 0 to 1. All three paths stay
+as they were. The servicing part routes the pulse exactly as before. The first passage
+contained a mistake and the second did not. Nothing this part can encounter tells them
+apart.
+
+So either ability can exist without the other. A part can detect a mistake having lost which
+comparison was made. A different part can recover the comparison having no way to tell
+whether it was a mistake.
+
+This is a proposed mechanism. We have supplied the link from setting to paths, the separate
+memory of the second reading, distinct contacts and the service requirement. The particular
+arrangement and the later return route would be formed before service. The explanation of
+which past act they concern is ours.
+
+4. What might we still be attributing to Ada?
+
+Keep the earlier mistaken setting fixed. Close one of those two open paths. The later part
+now encounters a perfectly ordinary arrangement with one open path. It can register that
+present condition accurately and send the pulse to the wrong spring.
+
+We have identified a failure of the service. Where was the error? A mistaken registration of
+the past and an accurate registration of the present put to an inappropriate use can
+describe the same events. The service result alone cannot decide between them.
+
+The full argument gives further conditions under which the construction fails, and how many
+contacts it would take if some paths could be damaged before inspection. Even one damaged
+path can defeat the clash test. Let the only open path close. Whether it was the path for 0
+or the path for 1, all are now closed. A return of 0 should pass in one case and stop in the
+other. It also explains why this particular turning point at three belongs to equality.
+Three possible inputs grouped into just two relevant classes can still behave like two.
+
+5. What this changes in our theory
+
+Sensing. A part can be affected by which path is open. Its range matters. Contact with one
+path, contact with three distinct paths and a response to the total are different means of
+access to the same arrangement.
+
+Perception. The arrangement prepared by the earlier contacts organises the uses of later
+ones. A fixed incoming 2 can pass or be stopped depending on what was previously registered.
+Which three paths belong to one continuing arrangement is given here. We have not explained
+how Ada could establish that relation herself.
+
+Observation. A further part could register a difference for this particular passage and use
+it after the original arrangement has gone. In the service construction there is a specific
+way in which a later registration could be accurate about an earlier mistake. The
+distinction between one reporting operation and another needs an account of their
+connection. Calling them both observations does not supply that connection.
+
+This gives us three separate questions to take into other constructions.
+
+1.  What information must the earlier activity preserve to do its job?
+2.  Which part can encounter that information through its actual senses?
+3.  Which difference does that part register and use before the subsequent outcome?
+
+The second can fail even when the first succeeds. The third can fail even when both earlier
+conditions hold.
+
+For a possible explainer, a new solution to the original problem can erase a distinction
+needed to criticise an earlier solution. The old activity may have left just what is needed
+in the way it prepared something else to work. An automatic interruption can occur without
+anything identifying which mistake was made, still less explaining it.
+
+Two other deductions about time and copies limit the reading. What counts as a repeat
+depends on which past contacts are still eligible. A fresh delivery can be a copy of an
+older observation. The source of a new contact needs its own account.
+
+6. Can Ada observe the memory while it changes?
+
+A single opening is first at A and then at B. If a part inspects A and then B, it finds two
+openings in succession. It could take this to mean Different even though there was only ever
+one opening.
+
+Suppose the paths can trade places. The connection from a returning value travels with its
+path. The inspecting part can sense only whether a path at a fixed place is open or closed.
+There are three places. The lone opening or lone closure can change place once. The same
+earlier setting continues to govern the arrangement.
+
+Temporarily suppress the last place where an opening was found. Do the same, separately, for
+a closure. At least one of the three places is always available. Each new reply replaces the
+temporary suppression for its own kind. There is no need to detect a move.
+
+Now suppose a single opening is encountered a second time. It has to be somewhere else, so
+it has moved. It cannot be encountered a third time because that would require another move.
+Conversely, a single closure cannot be encountered three times either.
+
+After five contacts one reply must have occurred at least three times. If it is open, the
+earlier setting was Different. If closed, it was Same.
+
+Could any order have done this? No fixed order of five or even six contacts suffices on
+these three sites. Seven suffice. The proof covers any known maximum number of moves.
+Feedback changes which distinctions can be reached with the same means of contact. One more
+place already removes that advantage here. With a single move allowed, the fixed order A B C
+D A suffices. More generally, if at most m moves are possible, the least number of contacts
+with feedback is 2m + 3. A fixed order on three places needs 4m + 3. It can match the
+shorter count exactly when at least m + 3 places are available.
+
+Allow any finite succession of positions followed by rest. Now there is no procedure
+guaranteed to decide correctly and stop. At any finite commitment, two opposite earlier
+settings could have given all the same replies and then held still. Yet a part that keeps
+revising its service route can eventually be right for good. It may never receive anything
+announcing that this has happened. A regular pattern of movement can restore the possibility
+of a definite answer even if Ada has no idea how many moves there will be.
+
+7. What we still supplied
+
+The earlier question was whether another delivery that leaves a value unchanged can matter.
+The old records already establish that it can. A new experiment simply showing another
+response would cover ground we have crossed.
+
+A more exact question has taken its place. Suppose one part can recover that a comparison
+was Different. Another detects a mistake. What connects those results to the same
+comparison?
+
+Consider two comparisons, one Same and one Different. Exactly one was wrong. A list of
+settings and a separate report that one was wrong leave it open which comparison was wrong.
+We could hand Ada matching positions on two lists. That would give her the connection we
+mean to investigate.
+
+That example has a weakness. With exactly one error, the two correct answers must be alike.
+Finding that either pair of readings agreed would settle that Different was wrong, even if
+Ada could not say which pair she had encountered.
+
+Take two separate acts of Same instead. Both first readings are 0. In one history the second
+readings are 0 and 1. In the other, 1 and 0. Each history has the same list of actual
+settings, the same unpaired readings and exactly one mistake. The earlier acts prepared
+separate activities. Which activity should be interrupted changes.
+
+This is where I would resume. Look for some ongoing effect of the earlier operation that
+could constrain both later activities. Keep the investigator’s labels and any report of
+success out of the recipient’s reach. For each proposed way of inspecting the memory, try to
+exchange the affected activity while preserving all the replies obtainable that way. The
+defeating histories can be different for different procedures.
+
+Finding a separate useful inspection for each pair of histories would still leave a gap.
+Suppose Ada can inspect only one of two switches and must register whether they agree. Every
+pair requiring opposite answers differs at a switch. Whichever one she inspects, the other
+could be either way. We need a single procedure that works across the admitted histories.
+Then we need to find out what the recipient actually uses.
+
+This inquiry used existing records and deductions on paper. No new Ada experiment ran.
+
+
+02    WHAT THE EARLIER MACHINES ACTUALLY DID
+
+These are different constructions. All records below predate this inquiry and were inspected
+in the local edition 6db32fc. The selections are retrospective. No experiment was run.
+
+1. A second zero can change what is counted
+
+The occasion apparatus can sample and clear a detector. It can separately deliver the
+answer, deliver an earlier answer or deliver nothing. The apparatus supplies the
+opportunities. Only a delivery advances the recorder.
+
+In messages.csv, rows 9–15 counting the header, the first reading is zero. A flash comes
+after the middle opportunity. The last reading is one.
+
+Middle opportunity              What the recorder received      Old low count used at the rise
+                                over the whole passage
+-----------------------------   -----------------------------   ------------------------------
+A sample taken and lost         0, 1                            1
+A further sample delivered      0, 0, 1                         2
+A copy delivered without a      0, 0, 1                         2
+new sample
+
+
+The count at the second zero increases although no change row is written then. The rise uses
+it. Neither this count nor these input values determine whether a new source sample was
+taken. The column called mark_after_8 concerns the detector. The count age_after_8 belongs
+to the recorder.
+
+Each level starts at zero with age zero. The first zero already agrees with the level. The
+age could separate a never-used recorder from one with a delivered zero. The level
+comparison alone cannot. The routine increments the age on either zero. This does not show
+that it classifies one as first and the other as a repeat. See the original plan and prior
+analysis.
+
+2. The same zero can do different work because it arrives elsewhere
+
+Read the four-inlet circuit with the sequence 0011. Initially the four bits are 0000. The
+first zero agrees with the initial first bit. The first inlet selects storing that zero,
+leaving 0000. The next zero also meets 0000. This time the second inlet selects storing the
+agreement between positions 1 and 2. The resulting comparison survives. In circuit.json,
+records.0011.links is 100.
+
+The intermediate steps are deductions from the wiring. The record gives the final links. The
+inlet activated on each step was supplied by the apparatus. These four bits alone did not
+distinguish receiving a first zero from the beginning. A rule with the same old bits and a
+genuinely identical contact could not do both jobs.
+
+A slot consumes a store instruction and can return to ready with exactly its old value and
+no outgoing message. The host consumes the message from the inbox. This is an example read
+from a table. It does not establish a comparison in the slot. The slot is initially set to
+zero and then populated during installation. Do not infer that a particular published
+journey started by storing zero.
+
+3. A current comparison can vanish from the comparing part
+
+The first series of What got stronger? used two sides. The original plan separates place
+from individual. Here the subject is the right side. Zero means quiet in this construction.
+There is a distinct empty setting. A preceding positive indication can survive quiet.
+
+Take use.json, short.examples.A. The right side gave 2 at step 25, 2 at 27 and 2 at 35.
+Before 35 the retained indications were 1 on the left and 2 on the right. Both versions also
+held a recording of the original input. The examiner made changes on copies after the
+earlier activity. The right side of the incoming pair at 35 was always 2.
+
+Earlier indications   Earlier recording   Receiver using saved       Receiver reconstructing
+                                          indications                them
+-------------------   -----------------   ------------------------   -------------------------
+Kept                  Kept                Level                      Level
+Cleared               Kept                First                      Level
+Kept                  Cleared             Level                      First
+Cleared               Cleared             First                      First
+
+
+Restoration gives Level on the right throughout. See saved.cross and replay.cross, fields
+now and restored, or the compact transcription. Clearing affected both sides. Isolation of
+the right argument follows from the operation at each side. The examiner preserved the
+length of the recording by replacing its contents with quiet pairs when clearing it.
+
+What follows from the operation. Compare the first two rows in the saved version. The
+earlier raw record and the preparation that separates the signals are identical. The
+comparison reads the old indication before replacing it. The arriving pair is 2, 2. Both
+sides therefore finish with 2, 2 in the two copies. Both append the same input to the same
+recording. The receiving part’s entire retained state now agrees, although the responses
+just issued differ. This equality after the step is a deduction from the code. The saved
+table reports the responses.
+
+What reached the investigator here was a different response. No further user of that
+response inside this recipient is demonstrated. In particular, a historically earlier 2
+existed in the cleared case as well. “First” follows the absence of a usable reference in
+that route. Treating it as a report that no earlier click occurred would make it false in
+that case.
+
+There is also an ordinary pair with no edits. In the compressed table, the first line gives
+three quiet pairs and the second ends with a right 1. In both, take the second probe, a
+quiet left with a right 1. The responses are First and Level. The probe order and generation
+of earlier readings matter. The two earlier recordings differ in this ordinary pair, so it
+cannot establish equality of the whole retained state.
+
+4. An internal recipient can use the result
+
+In A second use a later mechanism admits certain pairs of a place and a signal. One check
+follows a moving continuation and can refuse another visit to a place on it. A different
+check tests whether this pair has already been admitted anywhere in the common record. The
+operation tests membership before inserting the pair. A duplicate can mark a plate. Both the
+tests and their order are supplied. See the plan.
+
+In three.json, examples.++.normal.log, places are numbered from 0.
+
+Step   Admitted pairs    Previously admitted pairs among them   Plate
+----   ---------------   ------------------------------------   --------
+1      (1,r) and (4,s)   Neither                                `......`
+2      (2,s) and (5,s)   Neither                                `......`
+3      (0,s) and (3,s)   Neither                                `......`
+4      (1,r) and (4,s)   Both                                   `.r..s.`
+
+
+Compare the second part of added_state at steps 3 and 4. The six pairs in the common set are
+identical. In the corresponding no_delivery row, step 4 still reports both duplicates and
+the plate remains blank. In the first entry of edits, replacing r with s at place 1 on step
+1 changes the ultimate plate from .r..s. to ....s.. The second edit gives the same loss and
+restoration by altering the arrival at step 4 instead. Restoring r restores the original
+plate. The procedure puts that change after the earlier producer and before this recipient.
+
+Here the earlier registration of a particular pair matters, the current pair matters and the
+transfer to a further operation matters. The common record need acquire no new member. The
+moving histories and plate are other parts of this machine. Their states can change. There
+is no basis for saying that nothing changed anywhere, that the plate remembers every
+occasion, or that both visits belonged to a single individual.
+
+This is recognition of any earlier admission. Treating it as a comparison only with the
+immediately preceding admission would miss the two intervening steps. There is a stronger
+rival. Remember the last admitted signal at each place. Two moving histories each admit that
+place at most once under the gate, so on those admissions the last local signal suffices. We
+know which operation was installed by reading it. The ordinary gated behaviour alone would
+leave this rival intact.
+
+The earlier archive already provides a separating example. In the same file, inspect
+examples.++.no_gate.log. At place 4, steps 1, 2, 3 and 6 admit s, r, r and s. Step 3 prints
+r there. Step 6 reports (4,s) as repeated and replaces r with s. The last admitted signal
+there was r. A rule comparing only with that r would leave the plate unchanged. This is a
+different continuation with the admission restriction removed. The inference concerns the
+common comparison on that stream. It does not attribute additional visits to the restricted
+case.
+
+Treating the plate and click studies as one demonstration would give each machine an
+operation established only in the other.
+
+
+03    CAN ADA REMEMBER A MISTAKEN COMPARISON?
+
+Two readings were 0 and 0. An earlier part registered Different. Its movement was blocked. A
+later part encounters the same two readings.
+
+It can now apply a correct comparison and get Same. What would let it register that the
+earlier part had registered Different? What if all we require is that a subsequent operation
+stop when there is a clash?
+
+These are different requirements. Whether the second forces the information needed for the
+first can depend on whether there is a third possible reading.
+
+This is a deduction about designed alternatives. We have no new observation of a machine
+making or noticing this mistake.
+
+1. Locate the earlier act independently
+
+A passage through the device produces two registered readings x and y from the same finite
+set V of q ≥ 2 values. They may be inaccurate about the external source. We judge agreement
+only against those registered readings.
+
+An early comparator normally enters one of two settings, Same or Different. The two settings
+enable distinct paths. An error before the setting takes effect can reverse which one is
+entered. Define the actual result by this setting, independently of what the later part will
+do. With an unobstructed movement, changing the setting changes the path taken. Blocking
+both motors can leave that setting intact. Sending a command that fails to set either path
+is a third case, taken up in section 7.
+
+Here are the grants for the main argument.
+
+1.  Either setting can be made for every pair of readings. Ordinary and reversed comparisons
+    are both possible. Neither setting is exempt from error.
+2.  A later part is prepared by the first reading x and the effect of the actual setting.
+    Its entire preparation P is a deterministic function of only those two things. Changing
+    y while holding x and the actual setting fixed leaves P unchanged. No change of timing,
+    movement or further input reveals y or the fault earlier.
+3.  After that preparation is complete it receives a faithful return of y from a separate
+    memory. This is the second old reading, encountered later. The comparator had both
+    readings when it operated. This part has never received y on its own before this return.
+    There is no other way to consult the past.
+4.  The later part is to prevent a passage exactly when the setting actually entered
+    conflicts with x and y. No question or justification is requested of it.
+
+We give the designer access to a consequence of the setting. It would be circular to claim
+on this basis that the machine discovered which past comparison mattered or invented an
+error test. We ask whether the later preparation has to keep the identity of that setting
+after its direct effect has ended. The wiring below has no separate report of the setting at
+that point.
+
+A procedure supplied only with x, y and motor success fails at once. Let the earlier
+readings be 0 and 0 and block both motors. The recorded setting can still be right or wrong.
+The required later effects are opposite.
+
+2. The smallest case where the comparison can disappear
+
+Use only 0 and 1. The following are all possible earlier preparations as described by us.
+
+Earlier x   What was actually entered   Later reading allowed to pass
+---------   -------------------------   -----------------------------
+0           Same                        0
+1           Different                   0
+1           Same                        1
+0           Different                   1
+
+
+A part with one bit can meet the requirement. Set it to x. The actual Different path
+reverses it. The actual Same path leaves it alone. When y reaches the part, allow it to pass
+just when it agrees with the bit. To see that both bit states are needed, hold x at 0 and
+present y = 0 after each possible setting.
+
+After the first two histories the bit is 0. Which comparison did the machine make? Either is
+possible. Even the pair consisting of that bit and the returned y cannot settle it. Give
+both histories y = 1. In the first, Same was wrong about 0 and 1. In the second, Different
+was wrong about 1 and 1. Both result in an interruption.
+
+The receiver can therefore respond exactly to every clash while being unable to say which of
+the two earlier settings was made. There is no need for the original value x to survive
+separately either. The bit preserves which further reading would be consistent with the
+earlier act. A larger machine could preserve more.
+
+3. What a third value changes
+
+Now let y also have the value 2. Compare precisely the two histories just merged.
+
+Earlier x   Actual setting   y = 0   y = 1   y = 2
+---------   --------------   -----   -----   -----
+0           Same             Pass    Stop    Stop
+1           Different        Pass    Stop    Pass
+
+
+A return of 2 separates them. It differs from 0 and from 1. It cannot be consistent both
+with having entered Same about the first pair and with having entered Different about the
+second.
+
+For q ≥ 3, every exact preparation under section 1 must distinguish all 2q combinations of
+the first value and the actual setting.
+
+For Same at x the allowed returns form the one-element set {x}. For Different at x they are
+all of V except x. The one-element sets are different from each other. So are the sets with
+one missing element. For q ≥ 3 they are also of different sizes across the two kinds. Hence
+any two distinct combinations disagree about at least one permitted later y.
+
+If both combinations left exactly the same preparation, give that same y to both. A fixed
+operation would have to both permit and stop its passage. Conversely retaining the allowed
+set suffices. With q = 3 exactly six preparations are needed. No knowledge of a label
+attached to a particular state was assumed.
+
+There is no change in the number of possible earlier comparisons. There is no change in the
+binary demand on the later part. The additional possible use of its preparation has made a
+distinction between earlier acts compulsory. Even on an occasion when 2 never arrives,
+merging those two histories in advance would fail the job.
+
+This is an informational statement. A fixed assignment of meanings to whole states is
+possible under the stated rule. It does not follow that a subsequent part can get at the
+whole state, that it actually reads the earlier result or that this is what it takes the
+state to concern.
+
+4. The general condition behind the three-value example
+
+Suppose the correct earlier classification is any fixed two-way rule of x and y. Write down
+the list of correct outcomes for each x as y ranges over all its possible returns. If the
+actual setting is the first class, the permitted returns are just the places in the list
+marked with that class. If it is the second, they are exactly the complementary set.
+
+Group earlier cases together whenever they permit exactly the same set of returns. One
+preparation per different set suffices. Any difference between two sets provides a common
+later input requiring opposite responses. This proves the minimum and says precisely which
+distinction a minimum device can lose.
+
+In particular an earlier difference of setting can disappear in an exact device if and only
+if two rows of correct outcomes are opposite at every position. For a particular pair of
+earlier cases with opposite settings, the corresponding rows have to be complementary for
+that pair to merge. This concerns the preparation before the later reading. It assumes the
+same full range of later returns after every case.
+
+The turning point at three belongs to equality. It does not hold for every classification
+with three values. For example, divide the three values into two nonempty classes and
+compare only their classes. Opposite classes give complementary rows again. This explains
+why counting the number of distinct signals alone cannot settle how much of the past becomes
+available.
+
+5. How a further part could observe the earlier result
+
+Build the allowed set from q paths. The first reading prepares just its corresponding path.
+The Same branch preserves the preparations. The Different branch exchanges open and closed
+at every path. Both effects are driven by the actual settings before either motor succeeds.
+The separate return of y tries only the path for y. Give each contact a definite open or
+closed response. The successful passage of y need not involve identifying which of the two
+settings was originally made.
+
+There is now an arrangement a different activity could encounter. Remove access to the
+original readings and the comparison. Consider a short interval before the paths are reset
+or used up.
+
+-   One path. Choose any one path independently of the history. Finding it open fits Same at
+    its own value and Different at another value. Finding it closed fits the converse. No
+    exact recovery from that contact is possible.
+-   Two paths. Both open would settle Different. Both closed would settle Same. But open
+    then closed fits Same at the first place and Different at the second. This also defeats
+    any adaptive two-contact procedure. After the first open, take the path that procedure
+    would try next. If it is different, the pair just given applies. Repeating the first
+    contact supplies no further distinction.
+-   Three distinct paths, when q ≥ 3. At most one can be open after Same. At most one can be
+    closed after Different. A majority of open contacts therefore identifies Different. A
+    majority of closed contacts identifies Same. The reader need know only that the three
+    paths are distinct and their settings have held still. It need not know the earlier x
+    or y. This is exact in the worst case among procedures that can inspect one path per
+    contact.
+-   One different kind of sense. If each open path contributes one unit to an otherwise
+    unloaded bar, a detector responding to at least two units distinguishes the two settings
+    at once for q ≥ 3. This changes what can be sensed. Give it an unknown extra load or
+    unequal contributions and the threshold needs a new argument.
+
+For q = 2 even complete access to this arrangement leaves both possible settings for each
+reachable pattern. For q ≥ 3 a single selected path can still be insufficient even when the
+whole arrangement uniquely identifies the earlier setting. If trying one path destroys the
+entire arrangement before another contact, the three-contact operation has lost its means.
+
+Give the result an independent use
+
+Suppose each earlier setting loads its own return spring. Even a jammed motor leaves that
+load. A later service pulse must be directed to the spring of the setting that occurred. The
+service part has no contact with the springs before directing the pulse. For this comparison
+we also assume the spring load has no effect on the probes.
+
+Use the three encounters to prepare one of two return routes. Close access to the paths. Now
+supply the same service pulse in either case. This gives a separate operation using the
+proposed new registration. A correct classification of the original readings would sometimes
+service the wrong spring. A response to whichever motor moved would fail on a jam.
+
+The springs give an independent consequence by which an investigator can check the later
+route. They are extra storage outside the access of the component being counted. Let the
+service part feel the springs themselves and a simpler route might suffice.
+
+The probes also give a way of registering an earlier mistake accurately. Let x and y both be
+0 but enter Different. For three paths ordered 0, 1, 2, the pattern is closed, open, open.
+The later registration selects Different, accurately. The earlier one was wrong. A separate
+test of y = 0 would interrupt the passage.
+
+Recovering the setting and detecting a mistake can fail separately. Keep x = 0 and the
+actual setting Different. Whether y was 0 or 1, the same three paths are closed, open, open
+and the same spring needs service. Only for y = 0 was the earlier registration wrong. No
+number of contacts with this arrangement alone can detect that difference. In section 2 the
+converse was possible. The part could detect every clash while the earlier setting was lost.
+
+If a further activity needs both distinctions, joining the two results for this same passage
+would give it the actual setting and whether that setting conflicted with the earlier
+readings. All four combinations occur. Neither answer alone can substitute for the other. If
+they concern different passages the inference fails.
+
+This would be a genuine advance over merely repeating the correct calculation. The
+distinction controlling service can survive when the first readings, the setting and the
+probes have ceased to be available to the service part. The comparison, paths, three-contact
+access and reason for service were supplied. No claim that this organisation has emerged
+follows.
+
+6. Where could the account be wrong?
+
+Keep the earlier setting fixed and change one path from open to closed in the last example.
+The pattern becomes closed, closed, open. That is an ordinary pattern for Same at 2. All
+three contacts may report their current paths perfectly. The service part will now select
+Same and fail the earlier setting. Another inspection of the two original zeros could agree
+with its answer and still misreport what happened.
+
+Three different accounts are at stake.
+
+1.  The later registration follows whether the original readings agreed. Vary the actual
+    branch alone with the same two readings. The proposed mechanism changes its service
+    route. A correct recalculation does not.
+2.  The later registration follows whichever motor moved. Keep both blocked and vary the
+    branch. The proposed mechanism still changes its service route.
+3.  The later registration follows which way the majority of the inspected paths currently
+    stand. The proposed mechanism does this. A device that we describe exclusively in those
+    terms and that uses the same service wiring agrees even on the damaged case.
+
+The third account remains live. We have located a failure relative to a separately specified
+service requirement. The alternatives “wrong about the earlier act” and “right about the
+current paths, followed by inappropriate use” can describe the same physical history. No
+further output of that unchanged mechanism will choose between them just because we have
+given them different names.
+
+We can ask a narrower causal question. Interrupt the proposed later registration after
+probing and before service. If there is no further route and the service pulse is fixed,
+switching that registration alone should switch the service destination. A direct connection
+from the earlier setting, a surviving second copy or a new poll of the paths could defeat
+the inference. No such intervention has been run.
+
+Stable damage
+
+Suppose at most e paths have changed since preparation, each remaining in its altered state
+during inspection. Any such set of changes is allowed, e ≥ 0. No path identifier or other
+information about the damaged set is supplied except that the receiver can visit distinct
+positions. For q ≥ 2, exact recovery of which setting occurred from the paths alone is
+possible precisely when q ≥ 2e + 3. At that threshold or above, 2e + 3 is also the least
+number of separate path inspections that can guarantee recovery in the worst case. The
+earlier requirement of fault-free comparison with y was a different job.
+
+In that many distinct inspections, Same can give at most e + 1 open paths and Different at
+most e + 1 closed ones. Majority works.
+
+For the limit on q, take Same at one position and Different at a second position. The
+ordinary patterns agree at those two positions and differ at all q − 2 others. If q − 2 ≤
+2e, divide the differing positions into two sets with at most e members each. Change the
+first set in one history and the second in the other. The resulting patterns are identical.
+
+For the limit on inspections with sufficiently many paths, answer the first 2e + 2 distinct
+probes alternately open and closed, consistently on revisits. Any resulting set of e + 1
+open and e + 1 closed answers fits Same with its one open path at the first open position
+and at most e other openings caused by damage. It also fits Different with its one closed
+path at the first closed position and at most e other closures caused by damage. Any shorter
+prefix can be extended to such a list. Thus choosing a later probe according to earlier
+replies cannot guarantee fewer. The two completed patterns could have been fixed before
+inspection.
+
+Even one damaged path can defeat the other job however many values there are. Compare Same
+at 0 with Same at 1. Close the sole open path in each case. Both arrangements now have every
+path closed. The actual branch is still Same in both histories. A return of 0 should pass in
+the first and stop in the second. No inspection of the whole damaged arrangement and that
+return can settle which response is required.
+
+A single wrong drive of all the paths by the comparison can exceed this damage allowance.
+More contacts of the same damaged pattern need not help.
+
+7. Remove the grants one at a time
+
+-   No error possible. A constant pass suffices. Observing no interrupts in such cases is
+    silent about the proposed capability.
+-   A third value exists but cannot return. If only 0 and 1 can return after the two cases
+    of section 3, they can still merge for this job. If different cases permit different
+    returns, a common distinguishing return needs to be demonstrated.
+-   The earlier preparation gets information about y by another route. It could store a
+    single precomputed clash and deliver it later. Knowing only the time at which the final
+    action occurred does not locate the comparison.
+-   A missing setting. A default open path that remains unchanged on Same can remain
+    unchanged on failure to set either way. In that case there is no distinction in the
+    paths. If a missing setting must always interrupt and failures are possible for every x
+    and y, the permitted set for failure is empty. That adds exactly one required
+    preparation to the section 2 or 3 count. It needs an independent physical consequence of
+    completion. A simple design keeps every path blocked until a setting actually completes,
+    retaining x upstream until then. This grants the coupling. It does not explain it away.
+-   A different result is being sought. A discrepancy between two historical readings and
+    the earlier comparison says nothing by itself about the external marks. If both readings
+    were mistaken, a correct agreement test can still be useless for the external task.
+
+We have a reason for distinguishing three things. A prior act can constrain what a part
+could do. A further part can have access to a difference left by that act. A further part
+can actually register and use that difference. What the registration is about, and whether
+an activity can identify an earlier act as its own, require more. Nothing in this argument
+gives Ada a conjecture, a criticism of an explanation, or grounds for deciding which
+component to blame.
+
+
+04    OBSERVING A MEMORY WHILE ITS PARTS MOVE
+
+Suppose a part of Ada can find out how an earlier comparison went by touching three paths.
+One open path means Same. Two open paths mean Different. Let the paths exchange places
+between contacts.
+
+Here is the difficulty. The part finds an opening at A. It then finds an opening at B. Were
+there two openings? The one at A could have moved to B. All the information about the
+earlier act can still be present at every instant and yet be inaccessible to this part.
+
+There is a case in which temporarily suppressing a response to a place after touching it
+makes an exact difference. On three sites with at most one relocation of the exceptional
+path, a fixed order requires seven contacts in the worst case. A part that lets each reply
+affect where it can go next needs five. Both inspect the same property at the same sites.
+
+These are deductions. No trial of an Ada was made.
+
+1. What is held fixed
+
+The earlier operation entered one of two settings. It could have been wrong about its own
+inputs. There are q ≥ 3 fixed sites to touch. The paths occupying them may change places.
+
+-   After Same, exactly one path is open. After Different, exactly one is closed. Call the
+    lone opening or closure the exception. This one setting continues to have its effect
+    throughout the inspection.
+-   Between contacts the paths may be rearranged. Count a change whenever the exceptional
+    position differs from the one at the preceding contact. Unseen excursions back to the
+    same site are immaterial. For the bounded problem allow any succession with at most m
+    such changes, for a given nonnegative integer m. This is an allowance in each possible
+    history separately.
+-   The later part can touch a single chosen site at a time. It receives just open or
+    closed. It can retain past replies and the sites it touched. It gets no signal about
+    movement, no identity for a travelling path and no other access to the past. Contact
+    itself leaves the paths intact. There is no simultaneous view.
+-   The part must eventually route a service pulse according to the actual earlier setting.
+    There is no way to try one route and learn from the result before committing. We count
+    contacts to an always correct decision for a deterministic procedure. A fixed order may
+    still use the replies to stop early or set the route. Only its order of inspection is
+    fixed in advance.
+
+If the earlier paths still receive returning values for the original clash test, those
+connections must travel with their paths. Otherwise moving the path for 0 from A to B while
+a 0 still enters at A can already break that test. The inspector cannot observe the
+travelling connections. Alternatively inspect after the original use has finished.
+
+Which act prepared this entire arrangement is granted. We have supplied the sites and their
+continuing identity, a distinction between successive contacts, a law of rearrangement and a
+reason to service one of two routes. These results do not explain how a machine first
+acquires any of them.
+
+2. How a reply can govern the next contact
+
+Use only three fixed sites even if there are more. Keep a temporary inhibition at the last
+site that gave open, and another at the last site that gave closed. Initially there is
+neither.
+
+1.  Let a pulse reach the first available site in a fixed order. The two inhibited sites, if
+    present, are unavailable.
+2.  On receiving open, release the previous inhibition for open and place it at the site
+    just used. Leave the one for closed as it was. On receiving closed, do the converse.
+
+At least one site is always available. No look ahead at any path is needed. The inhibitions
+belong to sites. Let them move with the paths and the device would have a different means of
+access.
+
+Consider Same. Every time an opening is encountered after the first, it must be somewhere
+other than the last place an opening was encountered. So the opening has moved at least once
+between those two sightings. The intervals between successive sightings use disjoint gaps
+between contacts.
+
+With at most m changes, open can therefore occur at most m + 1 times after Same. By the same
+argument closed can occur at most m + 1 times after Different.
+
+As soon as one reply has occurred m + 2 times, it tells us the ordinary condition. Enough
+openings mean Different. Enough closures mean Same. By 2m + 3 contacts one reply must have
+reached that count. Two counters that stop at the threshold suffice. The device never counts
+moves.
+
+For m = 1, consider the following passage. A single opening moves from A to B straight after
+the first contact. The priority order is A, B, C.
+
+Contact   Site   Reply    Sites temporarily unavailable afterwards
+-------   ----   ------   ----------------------------------------
+1         A      Open     A
+2         B      Open     B
+3         A      Closed   B and A
+4         C      Closed   B and C
+5         A      Closed   B and A
+
+
+The first two sightings are of the same opening. The third closure is when this counter
+gives Same. A more attentive use of the site order could already settle this example after
+contact four. A single closure would have had to move from A to C between contacts three and
+four. That leaves it at A from the outset, incompatible with the first opening.
+
+Here is a passage where all five are really needed with this choice of sites. The sites A B
+C A give open, closed, open, closed. The single opening could have occupied A A C C. Or the
+single closure could have occupied B B B A. Each has already moved once. The next site B
+gives closed in the first history and open in the second.
+
+A rule that merely avoids the last site could keep visiting A, B, A on a steady arrangement
+with its opening at A. It would see two openings in three contacts. The distinction between
+the two kinds of inhibition matters to this construction. We have no proof that these
+particular inhibitions are necessary.
+
+3. No procedure with these senses can guarantee fewer contacts
+
+Construct two complete histories that give the same replies. In the first use a marker for
+the sole opening after Same. In the second use a marker for the sole closure after
+Different. Keep the markers at distinct sites.
+
+A contact at the first marker gives open in both histories. One at the second gives closed
+in both. Anywhere else the replies disagree. Thus keeping every requested site under one of
+the two markers is exactly what is needed for the histories to agree. Each marker has m
+moves of its own.
+
+For any proposed procedure, put the first marker at its first requested site. The reply is
+open. Now the second site is determined. Put the second marker there from the outset if it
+is distinct, otherwise choose any other site. The first two replies agree with no moves. If
+the procedure ends earlier, it already fails in one of the two cases.
+
+At each further contact that would miss both markers, move a marker with an unused move to
+that site. This costs at most one move per additional contact. Up to a total of 2m + 2
+contacts, the combined allowance suffices. The two histories may use different
+rearrangements. For a fixed deterministic procedure the entire pair can be written down
+before any contact occurs. Neither world needs access to a future choice.
+
+The histories require opposite service routes. Together with section 2 this proves the exact
+worst case for every q ≥ 3. The result assumes that both histories are allowed. A common
+known motion or a further observation of that motion changes the problem.
+
+4. Is it just the number of contacts?
+
+At three sites and m = 1 a simple fixed order that works is A B C A B C A. Take the majority
+within contacts 1–3, 3–5 and 5–7. A wrong majority requires a move inside its triple. They
+share endpoints but have no gaps in common. At least two triples must have the correct
+majority.
+
+There is a subtlety in arguing that six contacts could fail. Try A B C A B A. One might put
+the markers initially on A and B, then find it impossible to finish. But start them on A and
+C instead. Move the one on A to B immediately after contact one. Move the one on C to A
+immediately after contact three. The two histories now agree through all six contacts.
+Anticipating the order matters.
+
+In general, for exactly three sites a fixed order needs 4m + 3 contacts in the worst case.
+Repeat A B C, taking the first 4m + 3 contacts. The 2m + 1 triples beginning at odd
+positions have disjoint gaps. At most m of their majorities can be wrong. This proves
+sufficiency. Section 7 proves necessity for every fixed order.
+
+Allowed moves   Order may depend on replies   Fixed order on three sites
+-------------   ---------------------------   --------------------------
+0               3                             3
+1               5                             7
+2               7                             11
+m               2m + 3                        4m + 3
+
+
+How many sites remove the advantage of feedback?
+
+A fixed order can match 2m + 3 contacts exactly when there are at least m + 3 sites. For
+example, one allowed move and four sites suffice with A B C D A. This uses a repeated site.
+
+For sufficiency, cycle through m + 3 sites. If the two histories agree, every request must
+be covered by one of the markers of section 3. Each has at most m + 1 stretches on which it
+stays put. No such stretch can cover two requests. Between two visits to its site there are
+at least m + 2 distinct other sites to cover. The other marker can occupy at most m + 1
+sites throughout the history. Hence the markers can cover at most 2m + 2 contacts. After the
+prescribed 2m + 3 contacts only one setting can fit. A deterministic recipient can map the
+finite reply lists to their unique settings. This is a sufficiency proof. It gives no small
+bound on the memory needed for that mapping.
+
+For necessity let q ≤ m + 2. Take any fixed list of 2m + 3 contacts. Among the first m + 3
+requests there is a repeated site. Take a closest such pair, d steps apart. If adjacent,
+remove one and apply section 3, inserting the omitted contact with both markers still.
+Otherwise, hold one marker at that site across the interval. The d − 1 interior sites are
+distinct from it. The other marker can cover them using d − 2 moves, at most m. Hold this
+other marker still at the two ends of the interval relative to its nearest interior
+position.
+
+Extend that pair of histories outwards, to the left and to the right. Whenever a request is
+uncovered, move a marker with a spare move onto it. There are 2m + 2 − d requests left and
+exactly that many combined moves left. The construction can be read in ordinary time order
+after it is complete. Opposite settings can therefore still agree on the entire list.
+
+The advantage is relative to a fixed allowance of contacts. We have shown one way that a
+change in which sites can be contacted compensates for fewer sites. We have not counted the
+cost of implementing either controller.
+
+5. What if Ada has no bound on the changes?
+
+If every finite sequence of exceptional positions can occur and then hold still, no
+deterministic procedure can guarantee a final correct commitment in finite time. Take any
+finite sequence of replies on which it would commit. At every contact we can put the single
+opening under the chosen site when the reply is open and elsewhere when it is closed. Or put
+the single closure there when the reply is closed and elsewhere when it is open. In both
+histories stop all movement immediately afterwards. Even a promise that motion eventually
+stops leaves both histories possible at the moment of commitment.
+
+There is still a useful difference between making a final commitment and keeping a
+provisional route in use.
+
+For the next two claims contacts continue. A provisional route is required after every
+contact. The route produces no feedback about whether it was right and does not alter the
+allowable motion.
+
+A revisable route. Keep the two inhibitions. After each contact prepare Different on open
+and Same on closed. If there were m moves in the whole history, at most m + 1 contacts ever
+prepare the wrong route. This follows directly from counting exceptional sightings. The
+mechanism does not need the number m. For instance with one move allowed and priority A, B,
+C, leave the only opening at C while the contacts alternate A and B. Move it to the next
+requested site on the last contact of an arbitrarily long finite record. The provisional
+route will be wrong there.
+
+This limit is exact for a route required after every contact. Consider m + 1 pairs of
+successive contacts. Within each pair give open first. If the part goes back to that site,
+give open again. If it goes to another site, give closed. Both settings can give those
+replies with the exception held still during the pair. The first of the two markers can
+occupy the first site. The second can occupy the other requested site, or any other site on
+a revisit. Only the m gaps between pairs require any changes. The procedure makes the same
+sequence of provisional routings in both histories. At each contact one history makes that
+routing wrong. At least one history has m + 1 or more wrong routings. This argument allows
+any deterministic order, including dependence on earlier replies.
+
+Settling after the last move. With continued contacts, the majority of the most recent three
+replies under the two inhibitions is correct as soon as all three occur in the final steady
+period. Two exceptional sightings in those three would require another change. This is a
+separate rule. It gives no signal that the final period has begun.
+
+An irrevocable act cannot rely on the promise that a provisional setting will eventually be
+right. This distinction concerns the kind of use for the result. None of the counts is a
+learning objective.
+
+Movement with a regularity
+
+If exactly the same unknown permutation is applied between every pair of contacts, its
+repeated application returns all paths to their original sites after q factorial steps. Each
+cycle length is at most q and divides that number. Inspect three different sites that far
+apart, ignoring intervening contacts. The three answers now refer to the same layout. At
+three sites, contacts 1, 7 and 13 suffice. This uses the supplied regularity and the ability
+to count intervening steps. Arbitrarily many moves need not defeat observation.
+
+Even with eventual rest, the number of possible moves alone is insufficient to tell the
+cases apart. Suppose a fixed unknown permutation repeats for any finite number of steps and
+then stops. At three sites use three disjoint blocks of thirteen contacts. In each block
+inspect A, B, C at positions 1, 7 and 13 within that block. At most one block mixes the two
+regimes. Take the majority of the three block majorities. The result is exact. A cycle
+through three sites before stopping allows every finite move count. It excludes many
+sequences of positions.
+
+6. Which conclusion survives?
+
+A response to the total number of open paths at once would settle the setting immediately.
+The lower bounds concern a part with sequential access only. There is no contradiction
+between a memory containing the answer continuously and an inspector never being able to
+settle it.
+
+What can happen with three paths?               Can this part always recover the earlier
+                                                setting?
+---------------------------------------------   ----------------------------------------------
+Zero or one unknown stable reversal of a path   No. Two opposite earlier settings can leave
+                                                the very same present pattern.
+
+One unknown relocation of the exception is      Yes. Five contacts with feedback suffice and
+allowed                                         are necessary.
+
+Any finite sequence of positions, then rest     No guaranteed final decision. A revisable
+                                                route can settle.
+
+One fixed permutation applied on every step     Yes, given the step count.
+
+
+The stable damage argument makes the first case precise. If exactly one path is known to
+have reversed, there is a different result for three sites. Same leaves zero or two
+openings. Different leaves one or three. A relocation preserves how many paths are open. A
+reversal can destroy that distinction. Treating them as the same amount of disturbance would
+obscure the difference.
+
+The earlier setting, the rule for service, and the ability to address stable sites are
+supplied. In the proposed mechanism it is the particular dispositions to omit sites that are
+formed in response to contacts. They alter which contact can occur next. Only the later
+pattern of replies sets the final service route. The markers in the impossibility proof
+belong entirely to our argument.
+
+What has been observed? A fixed device that reacts to the changing pattern and routes
+service by that rule still fits. We have supplied that the pattern continues to be an effect
+of one earlier act. Neither this proof nor a successful service would show that Ada
+identifies the act as her own, that she judges its correctness, or that she could
+distinguish it from another act with the same consequences.
+
+7. Why a shorter fixed order cannot suffice on three sites
+
+This proof can be skipped on a first reading. It covers every fixed word of 4m + 2 site
+requests. Shorter words can be extended arbitrarily. Even an early commitment on a common
+prefix would fail for one of the two histories.
+
+We need the two markers of section 3 to cover the entire word, keeping their sites distinct
+and moving each at most m times. We can plan the movements knowing the word. Collapse
+consecutive repeats for the construction and restore them with still markers afterwards. A
+word using only one or two sites is immediate.
+
+Cover the word first
+
+Place markers on the first two sites. Whenever a request is uncovered, move a marker onto
+it. Choose the marker so that the next request, if any, is already covered after the move.
+This is possible on three sites because after collapsing repeats that next site differs from
+the current one.
+
+Each miss occurs at the end of a triple of different sites. The preceding two requests were
+covered without a move between them, and the new request is outside their pair. Misses are
+at least two steps apart. The triples can share endpoints but cannot share gaps. Hence the
+number k of moves is at most 2m.
+
+If a move is left over
+
+The k moves may be unevenly distributed between the two markers. If the difference is at
+most one, we are finished. Otherwise name the more frequently moved marker first. Let D ≥ 2
+be the final difference between its move count and the other’s. The running difference
+changes by one at each move.
+
+Find the first step that reaches half of D rounded up. Write d for the difference just
+before that move. Then d + 1 is the difference just after it. Instead of moving the first
+marker from A to an empty C while the second remains at B, move the first from A to B and
+the second from B to C in the same gap. Thereafter exchange their roles. The covered sites
+at all contacts are unchanged. This is allowed because the two moves take place in different
+possible histories.
+
+The new final difference is d − (D − (d + 1)), which has magnitude at most one. The total is
+k + 1. If k < 2m each marker now moves at most m times.
+
+If all 2m moves seemed necessary
+
+Use the triples identified above, setting aside the earlier choices of markers. Those
+triples occupy 4m gaps. The word has at most 4m + 1 gaps. There can be at most one spare
+gap. With no spare gap there is a single run of 2m consecutive triples sharing endpoints.
+Otherwise split at the spare gap and work outwards from it on both sides. One side may have
+no triple. Put the two markers on the two sites adjacent to the gap and hold them there
+across the gap. Those sites differ in the collapsed word.
+
+Here are two facts for a run taken in its direction of construction.
+
+-   Two consecutive triples can always be covered using one move of each marker. Write the
+    first triple as A B C. The five sites are A B C A B or A B C B A. If the initial sites
+    are A and C, move A’s marker to B at contact two and C’s marker to A at contact four. If
+    the initial sites are A and B, at contact three move the marker of the fifth requested
+    site to C. Keep the fourth site covered. At contact five move the other marker to that
+    fifth site. Both constructions end covering the last request.
+-   One triple can always be covered by moving just the marker at its starting site. If the
+    other marker is at B, move the starting marker from A to C at the third request. If it
+    is at C, move the starting marker from A to B at the second request.
+
+With one run, start with any pair covering its first site and apply the first fact to
+successive pairs of triples. With two runs, their lengths in triples sum to 2m. If even,
+pair them within each run. If odd, first cover one triple on each side using the second
+fact. Those starting sites belong to opposite markers. The remaining triples pair as before.
+Reverse the construction of the left run to read it in the original order. Each marker has
+used at most m moves.
+
+Thus the two opposite settings can agree on every reply to any fixed order of length 4m + 2.
+The upper bound of section 4 is sharp.
+
+
+05    USING A REPEAT AND REMEMBERING THE USE
+
+Suppose a part of Ada has received a 0. Another 0 arrives. It can do something with this
+second 0 that it could never have done with the first. Immediately afterwards it can be
+impossible, even for that part, to tell which of the two occasions has just ended.
+
+There is a precise sense in which this forgetting can be forced.
+
+1. Give the act a consequence
+
+Take two possible settings, low and high. Each completed contact supplies one brief stroke
+on the corresponding path. Initially neither path is prepared. One part of the stroke can
+operate through the previously prepared path. If it passes, it momentarily inhibits a second
+process. The final part of the stroke leaves just its own path prepared. There is no
+continuing pressure on the inhibitor. A held level cannot produce another stroke here.
+
+Take a simultaneous short drive to that second process. The drive passes unless inhibited.
+Its passage has no return path into the comparing part. Thus the comparison makes a
+difference to an ongoing activity. One can specify this mechanism without storing an answer
+labelled “repeat”.
+
+Earlier preparation   Present stroke   What happens to the drive   Preparation afterwards
+-------------------   --------------   -------------------------   ----------------------
+Neither               Low              Passes                      Low
+Low                   Low              Blocked                     Low
+High                  Low              Passes                      Low
+Neither               High             Passes                      High
+High                  High             Blocked                     High
+Low                   High             Passes                      High
+
+
+The second row separates two contributions. Replace the older low with high while keeping
+the incoming low. The inhibition disappears. Keep the older low and change the stroke to
+high. It disappears again. With the old low and no stroke, a drive would pass. The mere
+presence of the old low cannot do this work.
+
+To test whether a particular device uses the proposed route, interrupt the inhibition after
+it forms, leave the final preparation untouched and check the drive. It should pass.
+Restoring that route should block it again. This test assumes independent access and no
+compensating route. It is a prediction about a proposed construction. The archived plate is
+a different, already recorded instance of a further use.
+
+The designer supplies separate strokes, response order, possible preparations, the route
+through a match and the second drive. The particular path left prepared and whether
+inhibition occurs depend on what arrives. The investigator supplies the description of those
+consequences. This construction does not explain how successive contacts were first
+distinguished or how a machine came to use this rule.
+
+2. The exact requirement at one inlet
+
+Allow any finite sequence over q possible readings, q ≥ 1, including the empty sequence.
+Each contact counts as a completed setting. The required immediate effect occurs just when
+there is a previous setting and its value equals the present one. Count the distinct
+reachable states between contacts of the deterministic part responsible. Count all
+past-dependent preparation it can use, including any return from another part, clock,
+changed rule or external record. Do not give it the event number, a special first contact or
+any other clue. A gap by itself supplies no information and requires no response.
+
+The count concerns the available alternatives once a contact has finished. It excludes
+intermediate activity and a consequence sent out on a path that never comes back. A state
+count measures the distinctions required by the task. It is not a measure of effort or a
+design objective.
+
+Exactly q + 1 states are necessary and sufficient.
+
+Take the empty history and the q histories consisting of one reading each. Any two must
+allow different immediate effects on some common next contact. For example, a next x must
+act after x and remain inactive after any different value or after no reading. A single
+state receiving the very same next contact cannot supply both. The construction above
+extends to one preparation per value and the unprepared start.
+
+At exactly this size every correct realisation loses whether the latest contact was a
+repeat.
+
+All histories belonging to different last-value conditions, including empty, have disjoint
+sets of possible states by the very same test. There are q + 1 nonempty sets and just q + 1
+states. Each set therefore has exactly one member. The first x, a change to x and a further
+x must end in that same state whenever the described histories exist. In particular x and xx
+end alike, although only the second history required inhibition on its last contact.
+
+Every permitted common continuation now gives the same future behaviour. A new source or an
+outside observer returning the interrupted drive would change the premise. The statement is
+about this part and these routes. It says nothing about what the rest of the world could
+tell it later.
+
+Exactly 2q + 1 states are needed if the latest result must remain available as well.
+
+After any contact, a further operation may need the previous repeat result before the next
+contact, and further contacts must remain possible. The empty state can answer no. Histories
+x and xx now have to remain distinct for every x. Histories with different last readings
+still have to remain distinct because of the next contact. Store the last reading and one of
+two results whenever a reading exists. This meets the bound.
+
+For two readings these counts are three and five. If the part is told in advance that a
+particular contact ends the entire activity and need keep only a yes or no, two alternatives
+suffice after that contact. It is the continued availability of both uses that costs five.
+The familiar first-low case also fails if an initial 0 is treated as already being a real
+observation. That changes the question.
+
+3. What must the present contact contribute?
+
+Suppose the path delivering the present reading is fixed independently of the earlier
+preparation. Include doing nothing among its possible physical effects. The q contacts and
+the absence of a contact must be able to affect the comparison in q + 1 distinguishable ways
+across all preparations. For any two candidate strokes, prepare the value of one of them.
+Only that one should inhibit. The same preparation separates it from no stroke.
+
+One stroke can carry both the value and the occasion for action. No separate wire reporting
+an arrival and no report of silence are required. Conversely if presenting another low has
+the same whole effect as simply holding low, there is no way for that recipient to do
+different work in those two cases with the same preparation. An internal movement could make
+a second contact with a steady source. The movement then accounts for the additional
+encounter. The source need not have sampled anything afresh.
+
+Remove the independence premise. A preparation can already select which physical property of
+the incoming signal affects the next part. A single inhibition pulse suffices at that later
+point. The earlier separation has moved to the apparatus producing the pulse. A change of
+path can also matter when a copy is possible.
+
+4. One, two or any finite number of inlets
+
+Give each inlet i its own qᵢ values. One contact arrives at a time. A repeat is relative to
+the last completed setting at that inlet. Intervening contacts elsewhere neither replace
+that setting nor advance a local count. Inlet identity is supplied by distinct paths. All
+interleavings and values are allowed.
+
+For immediate action alone the exact number of joint states is
+
+the product of (qᵢ + 1) over the inlets.
+
+Keep one of the earlier preparations at each inlet. Conversely every combination can be
+reached by delivering just one reading to each of the nonempty inlets. Two combinations
+differ somewhere. Deliver a value that distinguishes the two local preparations there. When
+the last result for each inlet must also remain usable independently, the same proof with x
+and xx gives the product of (2qᵢ + 1).
+
+For two binary inlets there are nine possible preparations for immediate action. A single
+shared indication that “something once arrived” cannot in general distinguish just the left
+from just the right when their displays are both preset to 0. But which contacts are
+possible next matters.
+
+A constraint on the order of first arrivals
+
+Permit an inlet to open only after the first contacts at its specified predecessors. The
+precedence relation has no cycle. Once open, a first contact can occur at any time, and once
+used the inlet can always be used again. All values remain free. There is no report of the
+open inlets.
+
+Let I be a possible set of already used inlets. It contains every predecessor of each
+member. Conversely every such set can occur by taking its members once in an allowed order.
+The exact count is now
+
+Σ over these I of the product of qᵢ for i in I, with the empty product equal to 1.
+
+The construction remembers I and the last value at its members. Two different valuations of
+the same I are distinguished by a common next contact at a differing member. For two
+different sets choose an inlet in their difference in either direction with no earlier
+differing predecessor. All its predecessors are already used in both. The inlet is therefore
+available for a common next contact. Supply its remembered value in the history where it was
+used. The response there must be a repeat. Elsewhere the very same contact will be the
+first.
+
+Two binary inlets with left required before right therefore need 1 + 2 + 4 = 7 states.
+Without that ordering they need nine. If the first contact is always a joint pair and every
+subsequent contact is also a joint pair, with separate repeat effects required at the two
+places, 1 + 4 = 5 states suffice and are necessary. The earlier histories that needed the
+other states are now forbidden. These counts concern a freely designed joint recipient. A
+network whose parts have limited communication might require more or be unable to implement
+that recipient.
+
+The finiteness qualification matters. For countably many one-value inlets and finite
+histories, exactly the finite subsets can be visited. There are countably many. Multiplying
+over all the inlets without restricting the support would count uncountably many patterns,
+including unreachable ones.
+
+These results rely on the particular next contacts we allowed. Label the first contact
+differently, supply the phase by its wire as in the four-position circuit, or forbid a
+decisive next contact, and the argument needs to be made again.
+
+5. What the result leaves out
+
+This is an application of the earlier principle about common continuations. It concerns the
+state needed to do the specified job. It cannot identify the physical route from the counts
+alone.
+
+A repeated delivery need not follow a new observation at the source. An accurately performed
+comparison also leaves open how to recover an actual mistake in that comparison. And there
+is no general rule that using a distinction requires storing its result, or that the
+smallest possible device always forgets it. Letting earlier readings expire gives an
+instructive exception.
+
+
+06    WHICH EARLIER CONTACTS COUNT?
+
+A receiver can be sensitive to an occurrence anywhere in its past, or just the last two
+contacts. Which requires it to remember more?
+
+For two possible values the answer is four states for the entire past and five for the last
+two. To recognise anything seen before, retain the set of values seen so far. The
+possibilities are neither, only 0, only 1 and both. To recognise a match among the last two,
+there is a further distinction. After 01 or 10 either next value would be a repeat. Deliver
+0, then 1. The last 1 still counts as a repeat after 01. It comes too late after 10.
+
+Being able to discard older information can require keeping track of which information is
+about to expire.
+
+1. One argument for many forms of repetition
+
+Use one inlet, q ≥ 2 different readings, any finite sequence and a deterministic recipient
+with no independent record, position number or clock. Each effective arrival supplies a
+single setting. Fix a set D of positive distances. On a new contact, act exactly when an
+equal earlier value exists at one of those distances. The immediately preceding contact is
+at distance one. The set of distances states the job we have given the recipient. A
+researcher specified it.
+
+Here are some choices.
+
+Which contacts count?                   D
+-------------------------------------   ----------------------
+Just the previous one                   1
+The last three                          1, 2, 3
+Any earlier one                         All positive distances
+The same position on a cycle of three   3, 6, 9, …
+Just the third one back                 3
+
+
+Stop after a particular history. For each possible value x, list the future contact numbers
+at which some x already in that history would qualify. Future contact 1 is the very next
+one. The lists may be infinite. They describe a mathematical distinction, independently of
+how it is implemented.
+
+If D is arbitrary, these lists give an abstract state description. To make the exact rule
+effective on all finite inputs, membership in D must be decidable. Otherwise one could
+decide whether n belongs to D by supplying x, then n−1 copies of another value, then x
+again. Conversely, a membership procedure and an unbounded record of past contacts suffice
+for finite histories. The finite machines below use only fixed finite information.
+
+For example, if the last three count, after 100 the old 1 qualifies only at the next
+contact. The most recent 0 qualifies at each of the next three. The less recent 0 adds
+nothing to this list.
+
+The minimum number of states is exactly the number of different reachable collections of
+lists.
+
+-   A collection suffices. When x arrives, act if 1 is in its old list. Delete 1 and reduce
+    every larger number by one in all lists. Add all members of D to the list for x. The old
+    occurrences have advanced one step and a new x has entered.
+-   Each difference matters. If two lists for x differ at future number t, give t−1 copies
+    of any other value, then x. No intervening x can account for a match. Exactly one of the
+    two histories now requires the act. No common state can serve both histories.
+
+This gives two consequences. First, the entire history can be replaced by a much smaller
+description for some uses. Second, knowing the effect of every possible next contact can
+still be insufficient to keep acting correctly. The opening 01 and 10 have the same answers
+tomorrow but different ones the following day.
+
+For any finite number of independently addressed inlets that advance only on their own
+contacts, take the product of the respective counts. Every tuple of reachable local
+histories can be formed by interleaving the histories. A separating continuation can be sent
+entirely to one inlet. This argument presumes those addresses and that freedom. It does not
+infer them.
+
+2. When is a finite receiver possible?
+
+Exactly when membership in D eventually repeats with a finite period. This includes finite
+D, which is eventually always absent. The claim holds for q ≥ 2.
+
+Necessity. Give one x and then k copies of some other value y. In a finite machine,
+repeating the same y eventually cycles through the same states. At each such state consider
+the effect a new x would have. It must occur exactly when k + 1 belongs to D. Those answers
+must eventually cycle as well.
+
+Sufficiency. An old occurrence of x with a contacts after it contributes precisely those
+positive future numbers t for which a + t belongs to D. An eventual period leaves only
+finitely many distinct lists from individual occurrences. Before the period starts, there
+are finitely many possibilities for a. After it starts only the remainder of a in the period
+matters. Unions of a finite collection have finitely many possibilities. Section 1 now gives
+a finite receiver.
+
+Consequently recognising a match at distances 1, 2, 4, 8, 16 and so on, over arbitrary
+lengths, cannot be done exactly by any fixed finite-state recipient with these inputs. The
+gaps grow without bound while qualifying distances never end. This restriction belongs to
+the proposed job. It does not prevent studying any bounded history.
+
+With only one possible reading the proof breaks. If D is nonempty with least member d, a
+match occurs on every contact after the first d. Count up to d and hold there. The d + 1
+counts can be separated by how soon the act starts. Empty D needs one state.
+
+3. Exact cost when contacts expire
+
+Let the last w contacts count, w ≥ 1. For each value in that interval, retain only the age
+of its most recent occurrence. The latest contact has age 1. On a new contact, older ages
+advance by one, values beyond w disappear, and the new value takes age 1.
+
+This is exactly the description from section 1. A present value of age a qualifies at the
+next w − a + 1 positions if no new occurrence intervenes. An absent value has an empty list.
+
+Every nonempty record of distinct values at distinct ages including age 1 occurs. Fill any
+gaps with copies of the value at age 1. These copies cannot change its latest occurrence.
+With k present values, choose k−1 other ages from 2 through w. Assign k different values to
+the chosen ages in order. Include one empty state. The exact number is
+
+N(q,w) = 1 + Σ (q)ₖ C(w−1,k−1)
+
+where k runs from 1 to the smaller of q and w, C counts subsets and (q)ₖ is q × (q−1) × … ×
+(q−k+1). For q = 2 this gives 2w + 1. With all earlier contacts allowed the exact count is
+instead 2^q, since every subset of the values can occur, and a next value in the difference
+separates any two.
+
+Can the retained ages tell us whether the last act occurred?
+
+Sometimes they must, even in the smallest machine.
+
+Take w = 3. After 100, the newest 0 has age 1 and the newest 1 has age 3. Which value was at
+age 2? A 1 would have given it age 2. Any third value would also have a latest age in the
+record. It had to be 0. The final 0 therefore repeated. A part with access to this
+preparation could recover that result even though there was no separate provision to retain
+it.
+
+Now give one further 1.
+
+History   Latest 0   Latest 1   Did contact 3 repeat?   Did contact 4 repeat?
+-------   --------   --------   ---------------------   ---------------------
+1001      Age 2      Age 1      Yes                     Yes
+1101      Age 2      Age 1      No                      Yes
+0001      Age 2      Age 1      Yes                     No
+
+
+The first two histories now end in the same state in every minimum device for this job, even
+with the same number of contacts and the same final response. The earlier result about
+contact 3 is no longer recoverable from that state. The last line shows that even the
+current result can fail to survive.
+
+Exactly which states force the latest result?
+
+In any minimum device each collection of lists must have just one state. For w ≥ 2, a
+nonempty state forces a repeat exactly when age 2 is missing and some age at least 3 is
+present.
+
+In that case there was a previous reading and it could only be a copy of the newest value,
+by the argument for 100. A record with just age 1 can come from a single contact. If age 2
+is present, fill every older gap with its value and start the history at the oldest recorded
+age. This gives a history in which the latest value is new. Conversely every nonempty record
+can come from a repeat. Realise a full w positions by filling gaps with the newest value and
+put one more copy of that value immediately before the w positions. It counted at the final
+comparison but has just expired. No nonempty state forces a negative result. For w = 1 every
+nonempty state permits both.
+
+For a receiver that must also make the latest repeat result available after each contact,
+split each ambiguous state in two and leave the other states alone. The split is necessary
+because the extra result can be requested immediately. It suffices because the next ordinary
+result and next age record are already determined. The total is 2N − 1 − F, where F counts
+the nonempty states forcing a repeat. For w ≥ 2,
+
+F = Σ (q)ₖ C(w−2,k−1)
+
+for k from 2 to the smaller of q and w−1. These are just the earlier choices of ages
+avoiding 2 with at least two occupied ages. Empty sums are zero. For w = 1 use F = 0.
+
+For two values and w = 3 the counts are seven to act and eleven to retain the latest result
+while continuing. Requiring the initial preparation to carry a third answer, “no contact
+yet”, would not change them. The empty state is already distinct.
+
+All this is about a correct mechanism. Recovering the result the rule required and
+recovering what the actual comparison registered can come apart. Suppose that comparison
+went wrong.
+
+4. A rhythm in what could happen next
+
+Consider a position on a three-place cycle. A contact advances the position by one without
+supplying a position label. An earlier value counts if it occurred on any previous visit to
+this position. Thus D consists of 3, 6, 9 and so on. The designer supplies the fact about
+distances. The receiver still has to produce the required acts from the stream.
+
+Start with just one x, then repeat y indefinitely. After each of the three positions has
+received y once, every further y triggers the act. The output settles. But if instead the
+next contact were x, the act would occur just when the distance from the first x was
+divisible by three. The ability to respond has a rhythm of three even when the observed acts
+on that continuation have stopped varying.
+
+For q values and a cycle of p positions the minimum number of states is
+
+(2^q − 1)^p + Σ q^j, with j from 0 to p−1.
+
+Order the positions relative to the next contact and keep the set of values already seen at
+each. After the first p contacts all sets are nonempty. Every such ordered collection
+occurs. Give each position as many visits as the largest set needs, repeating one of its own
+values for padding. Before a full cycle only j positions have been visited, in a fixed
+relative order, each with one value. This gives the sum. To expose a differing membership at
+a position, wait for it by supplying a value different from the one in question, then give
+the disputed value. This is precisely the separating continuation in section 1. For q = 2
+and p = 3 the answer is 27 + 1 + 2 + 4 = 34.
+
+The earlier three-place construction kept the position of the latest high. Here a later
+occurrence at a different position must leave an earlier one available. The cited machine
+did not already do this job.
+
+Which connections could make that possible?
+
+Suppose there are finitely many retained binary parts. Each sees the current contact and may
+consult its own old bit and any earlier bits in a fixed ordering. No later bit can influence
+an earlier one. An output can read the current contact and all the old bits. Every bit
+updates once per contact. All rules are fixed, with no external phase or hidden memory.
+
+With these grants and q ≥ 2, an exact detector for D can be constructed if and only if
+membership in D eventually repeats with a period that is a power of two, including one.
+
+For necessity consider again x followed by k copies of y. Under fixed y the first bit
+eventually settles or alternates. If the earlier bits eventually repeat every P steps, then
+at that phase a block of P steps acts on the next bit by one fixed map of two states. Its
+eventual period divides 2P in steps. Induct over every bit. The entire preparation, hence
+the act a hypothetical x could elicit, must have some eventual period that is a power of
+two. This is the network period argument applied to a possible next contact. Observing the
+steady response to y alone would never expose it.
+
+For sufficiency take a period P = 2^r and a positive L such that from distance L onwards
+membership depends just on distance modulo P. Use an ordinary binary counter with the lowest
+bit first. Count contacts modulo P. A bit changes when all the lower old bits are 1. Keep
+the latest L−1 readings, with an unused mark for each empty place, in a chain that shifts by
+one per contact. Use later bits to keep, for each value and each position modulo P, whether
+it has appeared there far enough back to count under the periodic rule. At a contact
+numbered j by us, just before updating, these bits cover occurrences at indices up to j−L.
+The shorter chain covers indices j−L+1 through j−1 when present.
+
+When updating, add the occurrence leaving the chain to the older record, using its position
+j−L+1 modulo P. For L = 1 add the current reading directly. Each older bit can retain itself
+or be set from earlier parts and the input. The output uses the old record, checking the
+short distances individually and the older ones by their remainder. No bit has to send
+information backwards.
+
+For a cycle of three this construction with one-way binary parts is impossible. Two
+reciprocally connected bits with the earlier low-input rule applied on every contact can
+supply the sequence 00, 11, 10, 00. With access to both old bits, three banks can keep sets
+for the corresponding positions. Consult the selected bank before inserting the current
+value. This construction supplies a reader of both bits and the banks. It establishes
+sufficiency for that larger access, with no claim of minimal storage for these particular
+wires.
+
+The requirement applies to a whole family of possible contacts. Finding identical outputs
+during a single repeated input would give no such proof about the wiring. An outside source
+that already indicated the position, or one part with three retained states, could change
+the conclusion.
+
+
+07    DID THE SOURCE MAKE ANOTHER SETTING?
+
+A detector has made a setting of 0. It can make another setting of 0, or a copy can be made
+of its earlier output. In either case a fresh 0 reaches the recipient. How could the
+recipient respond to a repeat at the detector while ignoring the extra copy?
+
+This is a problem about the source of the new contact. The earlier exact repeat rule
+responds to both contacts.
+
+1. What a recipient cannot make up
+
+Suppose every setting emits its value with no other effect available to the recipient. A
+copier can repeat the last delivery unchanged. Let all other conditions at the recipient
+agree. After the first 0, a copy and a new 0 give exactly the same two deliveries. One calls
+for no response, the other for a response. No further work on what has already reached this
+recipient can guarantee the required distinction.
+
+This is a limit on that access. A later contact that depends on the intervening source
+operation could distinguish the histories. A different act taken by the recipient could
+sometimes obtain such a contact. Neither is granted here.
+
+2. Let the setting change a connection
+
+Give the detector two exits, L and R. On each completed setting it emits its current value
+and alternates the exit for the next one. Start at L. A downstream copier can only repeat
+the entire last delivery on its old exit. Allow any number of copies. Every real setting is
+delivered once in order, with copies only between completions or after the last one. A copy
+cannot occur initially. There are no losses, late copies from older settings or other
+changes. All new values are possible.
+
+The diagram in symbols is
+
+    completed setting → one of two alternating exits → possible copy → recipient
+
+The detector has no input saying that the new value agrees with the last one. The exit
+alternates on every completion. The copier preserves the exit. Thus a contact on the same
+exit as the previous delivery is a copy. A contact on the opposite exit is a new setting. On
+that contact the values can be compared.
+
+We supplied a source effect tied to completion, and a restriction on copying. This is real
+extra information. The construction cannot explain how an arbitrary sensor acquired such a
+connection. It does show why adding a new kind of access can do something that increasing
+the recipient’s memory could never do by itself.
+
+The arrangements in the occasion records did not use this construction. They are the reason
+for distinguishing a completed operation from the delivery of a value.
+
+3. An unexpected saving if only one act matters
+
+Take two values. Require just one act, triggered by a new source setting of the same value
+as its immediate predecessor. The recipient can do this with three states in all. One is the
+unused start. Call the other two A and B.
+
+Incoming contact   State to leave afterwards   Act if previously in
+----------------   -------------------------   --------------------
+0 on L             A                           B
+1 on R             A                           B
+1 on L             B                           A
+0 on R             B                           A
+
+
+For the first delivery there is no act. A copy keeps both value and exit and therefore
+leaves the same state. A real repetition changes the exit alone, changing the state. A
+changed value on a new setting changes both value and exit, leaving the same state. Thus the
+old state and the new signal together can make exactly the desired difference.
+
+After 0 on L and after a sequence ending in 1 on R, A alone says neither what the last value
+was nor which exit carried it. The reason this can work is that the same future contacts are
+not all possible after these two pasts.
+
+For q ≥ 2 possible values the exact number remains q + 1. Choose any cyclic ordering of the
+values. Write next(v) for the successor of v, always different from v. In addition to an
+unused start have one state A(v) for each value. Enter A(v) after v on L or next(v) on R,
+whatever the old state. From A(v) act only on v on R or next(v) on L.
+
+-   If the earlier form was v on L, the only possible L contact is a copy of v. The rule for
+    next(v) on L cannot fire. Among the R contacts only v is a genuine repeat.
+-   If the earlier form was next(v) on R, the same argument interchanges the sides. A copy
+    on R cannot be v.
+
+To see why fewer states fail, take the empty history and histories ending on R in each of
+the q values. A contact of v on L is possible after every one of these histories. It should
+trigger only after v on R. The q + 1 histories must therefore have distinct preparations.
+
+A larger device that also retains each exit and value could issue the same act. This
+construction shows what can suffice. A successful output alone does not show the recipient
+used the smaller arrangement.
+
+4. What if a copy must also do something distinct?
+
+Give the receiver three required effects, one for a copy, one for a new repetition, and a
+third for a first or changed setting. Keep the alternating exits and all other conditions
+fixed.
+
+Now 2q + 1 states are necessary and sufficient, for q ≥ 1. Remember the last value and its
+exit, or empty. All these possibilities are reachable.
+
+For two histories ending in different exits offer a copy of one terminal contact. That form
+is also possible as a new delivery after the other exit. The copy therefore requires a
+distinct response. For histories ending at the same exit with different values, offer one of
+those values on the opposite exit. Only one is a repetition. Empty is separated from a
+history ending on L by offering a copy of the L contact, which could be first. It is
+separated from one ending on R by repeating its value on L.
+
+This claim is specific to three required effects. In section 3 the response to a changed
+value and to a copy was the same. Making that difference matter doubles the number of
+occupied states required for q ≥ 2.
+
+At the 2q + 1 minimum each last form has a single retained state. Compare
+
+    0L, 0R, 0R
+    0L, 0L, 0R
+
+There are two source settings of 0 in each history. Both end in the same state. Only the
+second history ends with a new source repetition. Again the act need not remain recoverable
+even though the recipient just performed it.
+
+5. Break the source assumption
+
+Allow one setting to go missing. A delivered 0 on L followed by a copy of it now looks
+exactly like 0 on L, a lost setting on R and another 0 on L. Even if we somehow knew the
+last delivery was new, consider these source histories.
+
+Settings made   What was delivered   Does the final source value repeat the previous source
+                                     value?
+-------------   ------------------   ---------------------------------------------------------
+0, 0, 0         0 on L, 0 on L       Yes
+0, 1, 0         0 on L, 0 on L       No
+
+
+In both cases the middle delivery is lost. The complete available record agrees. No receiver
+with just this access can guarantee the answer.
+
+A copy before the apparatus that alternates the exits can also produce a new setting. That
+is a real new setting there, even if there was no new exposure further upstream. A switch
+connected to a mere request can alternate on an unsuccessful request. What it tells us
+depends on the operation that actually moves it.
+
+The construction makes no claim that a physical detector in the earlier studies acquired an
+extra sense. It answers the narrower question of where a difference between a copy and a
+fresh setting could enter, and exactly which distinctions the recipient must keep for these
+uses.
+
+
+08    CAN A REPEATED VALUE MATTER AS IT ARRIVES?
+
+The proposed question
+
+A part of Ada is already set to 0. It receives 0 again. What would allow us to distinguish
+its using this particular incoming value in an ongoing operation from its merely using the
+earlier setting again, even if the setting afterwards is identical? Specify which
+distinction, if any, could reach a later operation. Would establishing this much justify
+describing a further observation?
+
+This is a question about the automatic activity of a specified recipient. The investigator
+supplies the alternatives. The word “again” here describes the value at the inlet as
+compared with the setting. It leaves open whether a source took a fresh sample, a previous
+report was copied, or the recipient compared them. An external clock, a labelled call in a
+program and a record kept for the investigator are not automatically available inside Ada.
+
+Why put it first?
+
+The last argument separates a transfer, a new inscription of the same value and the effect
+of such a transfer on later availability. A rival can receive and compare the value even if
+it omits an unnecessary assignment. Before attributing a later observation of that earlier
+act, we have to specify which earlier act is at stake. The account of memory and one
+registration or two distinguish access to a record from sensitivity to what produced it.
+
+Two older cases are especially close. In the occasion records, a second zero and a copy can
+both change a count. In the cell table, a matching store instruction could leave the
+isolated cell unchanged. The host also has an inbox. The investigator can see a delivery.
+What does the recipient get to use?
+
+When the direction would fail
+
+If this is settled already, identify the identical claim and its limits. If the terms
+presuppose the use, or if there is no possible difference for the proposed recipient under
+the stated access, narrow the question. A counter changing on every arrival could track a
+delivery independently of its content. Changing a source or suppressing a delivery may also
+change the situation in which a rival uses an old setting. Neither comparison alone should
+be assumed decisive.
+
+The first pass is confined to deductions and earlier records. No new run of Ada and no
+attribution of explanation, criticism or a question to her.
+
+Revision 2 · What survives a match?
+
+The first formulation made two errors. A device can use both values. Take the earlier one on
+agreement and the incoming one otherwise. The incoming one controls the comparison even when
+the earlier one supplies the result. Every answer equals the incoming value, just as on a
+wire carrying it directly. This old counterexample rules out the proposed either-or test.
+Also a recorder starts with level 0 and age 0. Its first zero already agrees with its
+setting. Calling every agreement a repeat would invent a past for that zero.
+
+What must survive from an earlier registration for a new contact to have an immediate effect
+specifically when the value repeats? What, if anything, must survive from that effect once
+it has done its work? A further issue is whether another process can encounter what was
+actually registered, including a misregistration.
+
+Use a finite set of possible values. A repeat at one inlet means an actual contact of the
+same value as the preceding completed setting there. No earlier setting and a held level
+without another contact each fail the condition. Give the recipient separately effective
+contacts. In the basic case each contact completes a setting. Allow every next value after
+every history. Count every difference still available to the recipient between contacts. Do
+not grant an external position, a restart sign, a clock, the source history or a report of
+agreement. Compare this with recognition of any earlier occurrence, several inlets and a
+source that can send copies.
+
+What was already visible
+
+The earlier click study separates a saved indication from reconstructing it. The later plate
+study uses membership before insertion. The circuit gives distinct inlets to successive
+arrivals. These are known examples. The deductions here are retrospective. They are not
+advance predictions of those records.
+
+Conjectures and ways to defeat them
+
+1.  Repetition needs an effective present contact and sufficient earlier preparation for the
+    comparisons still possible. Try to merge an unprepared start with a prior value or hold
+    the preparation fixed and offer two indistinguishable contacts needing different
+    effects. Check especially whether the inlet, admissible next values or timing already
+    reveal which is first.
+2.  It can be necessary to retain a distinction between all possible previous values even
+    though the whole comparison has just two outcomes. At the smallest sufficient number of
+    accessible states the comparison itself may be irrecoverable immediately afterwards.
+    Look for a smaller realisation, a minimum realisation with different surviving states
+    for one and two identical readings, or a difference accessible on a later common
+    continuation.
+3.  A consequence of the act might let a later recipient meet the earlier registration even
+    after the comparing part has lost it. Try bypassing the comparison while preserving the
+    request, independently changing what is registered, and obstructing what the
+    registration usually drives. A report available only to us, another calculation from the
+    inputs, or an unchanged condition of a present record could defeat a stronger
+    interpretation.
+4.  A copied value may provide exactly the contact a repeat detector needs. Vary the point
+    where copying is allowed. Seek a history where the recipient’s entire access agrees yet
+    the claims about the source differ. If a new consequence is proposed, identify what
+    generates it and what a copy could also reproduce.
+
+Only earlier public records, inspection of the stated operations and deductions on paper. An
+intervention mentioned as a way of telling two accounts apart is a proposal unless the
+earlier record is cited for it. No new experiment.
+
+Extension · Could the part detect a past mistake?
+
+Developed after the two earlier records and the distinction between acting and retaining. No
+new machine has been tried. The calculations below are predictions of a theory about
+permitted access.
+
+Give an earlier automatic comparison two readings x and y. Let its actual setting be Same or
+Different. It can set either way on the same readings. Let the setting matter before any
+motor success. The later process is prepared only by x and the effect of the setting. It has
+no earlier access to y by any other route. A faithful record of y alone reaches it
+afterwards. Require it to interrupt precisely on a clash between the actual setting and the
+two registered values.
+
+I expect two readings in the vocabulary to allow the process to lose the actual setting and
+still flag every clash. With three or more I expect the preparation to distinguish the
+actual setting even if it never reports that setting separately. Try to defeat this by
+finding one early state that serves opposite earlier results for every later reading. Expose
+which cases relied on a third available reading. Test the limits by varying the order of
+access and allowing an extra route. If a later operation is claimed, it must use something
+available in the mechanism, rather than an interpretation of a table.
+
+Consider one construction in which each possible incoming value has a prepared path. The
+first registered value selects one. Completion on one branch reverses which paths are open.
+Can a later part recover the earlier branch even when it never encounters either old value?
+Vary which paths it can encounter, whether they hold still, whether one can be disturbed,
+and whether the movement succeeds. Ask what would change if the earlier setting were wrong
+or never made. A construction that gives the later part a labelled answer or credits it with
+seeing the examiner’s list would miss the point.
+
+Other deductions about timing and copies will describe conditions under which a purported
+fresh observation can be lost, supplied by the apparatus or confused with another. They do
+not authorise a run.
+
+
+09    IS IT THE SAME EARLIER COMPARISON THAT EACH CONTACT REACHES?
+
+What was already known
+
+For q ≥ 3 paths a Same setting prepares one opening, a Different setting one closure. A
+later activity with access to three distinct paths of a steady arrangement can recover the
+setting. Two contacts can leave it open. A response to total load is a different sense. A
+report of the earlier setting would not by itself settle whether the earlier comparison was
+correct.
+
+A first proposal simply moved the opening during inspection. If a returning 0 still tries
+position 0, moving its open path to 1 can break the original use. Preserve that use by
+moving the incoming correspondences along with the paths. The inspecting activity gets no
+access to those correspondences. Alternatively let this inspection happen after the original
+use has ended. Do not give the inspector new access to the original readings.
+
+What could the result mean?
+
+A single earlier setting persists in its effects. There are q fixed sites where a later part
+can make contact. At each moment the earlier paths occupy them in some order. Their
+correspondence with later values can change. A physical site address is available. The
+identity of the original path now at that site is unavailable. There is no new setting, no
+damage or mixing with a different passage. A contact with one chosen site reports open or
+closed. The next site may depend on earlier replies. A move occurs between contacts. A
+schedule may be any of the allowed sequences. No opportunities to observe a move for free.
+
+This question asks how far continuity of one earlier result can survive rearrangement. It
+does not ask how to identify the same earlier act in a mixture of several entirely unmarked
+episodes. That is a further problem.
+
+Predictions and objections before the full argument
+
+Arbitrary unreported permutations appear to defeat every deterministic plan. A fixed unknown
+permutation repeated on each step need not. The three-path cases and six-step return are
+already visible. Keep that earlier objection separate from the next conjecture.
+
+Suppose the exceptional path, the one opening or the one closure, changes position at most m
+times. I expect it to suffice to leave the most recent open position and the most recent
+closed position temporarily unavailable when making the next contact. A reply of the
+exceptional kind at another position must then spend one of the permitted changes. The
+candidate worst-case requirement is 2m + 3 contacts even at just three sites. Try to obtain
+certainty earlier by repeating sights, varying the next contact adaptively or preparing a
+particularly favourable first choice. An impossibility proof must produce two complete
+admissible histories for the same plan, rather than changing the history whenever the plan
+changes its mind.
+
+Check whether any improvement is due to the response-dependent choice or merely to
+inspecting enough different sites. Compare any fixed order on the same three sites.
+Previously examined periodic behaviour and ambiguity of movement provide restrictions of a
+different kind. The original physical studies did not run this comparison.
+
+Refute the interpretation by identifying a role played by supplied timing, a stable site
+address, a count of movements visible to the reader, further information in a release, a
+helper with the original correspondences or an unexamined route. The setting itself is given
+a continuing physical consequence. Distinguish what is needed for a correct response from
+what it would mean to represent a past act.
+
+No Ada trial. This is a question about deterministic operations under specified access.
+
+
+Local project sources
+
+experiments/contact-basis/evidence/circuit.json
+experiments/contact-basis/evidence/circuit.py
+experiments/occasions/README.md
+experiments/occasions/evidence/Before-the-checks.txt
+experiments/occasions/evidence/messages.csv
+experiments/occasions/evidence/original/sense.py
+experiments/occasions/evidence/study.py
+experiments/one-machine/evidence/host.py
+experiments/private-inlets/evidence/wider.py
+experiments/second-use/README.md
+experiments/second-use/evidence/late.py
+experiments/second-use/evidence/plans/01-before.txt
+experiments/second-use/evidence/records/three.json
+experiments/second-use/evidence/uses.py
+experiments/what-changed/README.md
+experiments/what-changed/evidence/Readings.txt
+experiments/what-changed/evidence/apparatus.py
+experiments/what-changed/evidence/listener.py
+experiments/what-changed/evidence/plans/01-the-clicks.txt
+experiments/what-changed/evidence/prior/turning.py
+experiments/what-changed/evidence/records/probes.jsonl.gz
+experiments/what-changed/evidence/records/use.json
+experiments/what-changed/evidence/use.py
+papers/an-exact-memory-bound.md
+papers/one-registration-or-two.md
+papers/what-a-rhythm-requires.md
+papers/when-a-return-is-needed.md
+papers/when-writing-changes-nothing.md
+papers/which-result-reached-the-site.md
+reports/a-missing-occasion/delivery.md
+reports/common-motion/README.md
+reports/memory-as-environment/README.md
