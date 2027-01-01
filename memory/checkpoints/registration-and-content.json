@@ -1,0 +1,26 @@
+{
+  "id": "registration-and-content",
+  "parents": ["reader-claims-reviewed"],
+  "action": "advance",
+  "focus": "fresh-uptake",
+  "note": "The reader revision and formal comparison are complete. A repeated content makes the occasion of a new use important. The remaining proposal concerns an actual consequence of that occurrence and grants no new experiment.",
+  "returns": [],
+  "told": [],
+  "updates": {
+    "trace-revision": {
+      "state": "done",
+      "last": "The old failures remain reproducible. Reworked deductions with missing ranges and order identity. Checked the exact state counts, concealed writes and earlier examples. The illustrated report contains the reader.",
+      "next": "Keep the released reader for the historical questions. Use the revised worksheet for subsequent logical comparisons. Open the report on registration before extending the example to another use."
+    },
+    "fresh-uptake": {
+      "title": "Can a part use a repeated value on its arrival while leaving no later difference in the store?",
+      "why": "The archive distinguishes a fresh receipt from silence by a counter in one device. A second consumes a message without sending a receipt. Reproducing the stored value leaves the operation and the occasion open.",
+      "state": "proposed",
+      "last": "The interrupted comparison separates permission, write and later activity. Substitution before a comparison cannot identify writing again on equality. Renewed availability is a possible consequence if a previous use really consumed it. No Ada run.",
+      "next": "Review the question on paper. Start at section 4 of When another write leaves the value unchanged and inspect what reaches the recorder and the slot. Hold the content fixed. Separate the arrival of a copy, another source reading, a use of the value and a change of the store. Do not assume that a named write or the examiner's record is a fresh observation.",
+      "test": "A continuation using only the shared content cannot answer differently. If a proposed effect can be supplied by the request, a copied delivery or a permission alone, it cannot identify a completed registration. Locate an earlier act independently and state which later use can actually encounter its effect.",
+      "depends": ["trace-revision", "registered-change", "repeated-writing", "memory-as-environment", "two-times"],
+      "refs": ["papers/when-writing-changes-nothing.md", "reports/trace-revised/README.md", "experiments/occasions/README.md", "experiments/private-inlets/evidence/wider.py"]
+    }
+  }
+}

@@ -583,3 +583,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Did she register the change?](../reports/trace-revised/README.md) at e482c44. One 1.1a comparison. Reproduced the unsupported equality when one range is missing and two different options rendered alike. Separated the whole comparator receiving permission from a recorder receiving a successful write. No verified difference exclusive to one method.
 
 [When another write leaves the value unchanged](../papers/when-writing-changes-nothing.md) at a37d27a. One 1.1a comparison. Separated the counter from the level assignment and a stream of unnumbered writes from an aligned history. Checked the early operation when each change must issue a write. Applied the same delimiter throughout a worksheet. The other continuation now requires both strict orders in place.
+
+[Final answer and intervening writes](../papers/which-change-was-entered.md) at 2ea2e5e. One 1.1a comparison. Counts, sender access and the alignment of the two continuations survived. A terminal tab could evade delimiter checks. Clarified the age reset on a changed level.

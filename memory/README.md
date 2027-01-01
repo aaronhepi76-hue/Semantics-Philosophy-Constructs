@@ -4,21 +4,21 @@
 
 **Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)
 
-Latest recorded in this copy · [branch-index-reviewed](checkpoints/branch-index-reviewed.json)
+Latest recorded in this copy · [reading-links-communicated](checkpoints/reading-links-communicated.json)
 
-## trace-revision
+## fresh-uptake
 
-**Can Trace expose missing comparisons without overstating the evidence?** · active
+**Can a part use a repeated value on its arrival while leaving no later difference in the store?** · proposed
 
-The unchanged version missed a deduction from identical inputs and trusted two extractions more than their evidence allowed. This study can be improved after those limits have been understood and retained.
+The archive distinguishes a fresh receipt from silence by a counter in one device. A second consumes a message without sending a receipt. Reproducing the stored value leaves the operation and the occasion open.
 
-**Last checked** — The challenge at 75d2e59 and results through 224f611 identify the three cases. The subsequent field argument clarifies what the observed recipient could and could not distinguish.
+**Last checked** — The interrupted comparison separates permission, write and later activity. Substitution before a comparison cannot identify writing again on equality. Renewed availability is a possible consequence if a previous use really consumed it. No Ada run.
 
-**Next** — Preserve the released reader, its sources and demonstrations. Specify which claims each repair affects. Try the altered and intact evidence, interface and memory consequences. No changes to Ada.
+**Next** — Review the question on paper. Start at section 4 of When another write leaves the value unchanged and inspect what reaches the recorder and the slot. Hold the content fixed. Separate the arrival of a copy, another source reading, a use of the value and a change of the store. Do not assume that a named write or the examiner's record is a fresh observation.
 
-**What would change this** — A false conflict under independent readings, a misleading source that passes as verified, a missing dependent review, a fault in replaying the original comparison or an unwarranted attribution to the recipient would count against the new edition.
+**What would change this** — A continuation using only the shared content cannot answer differently. If a proposed effect can be supplied by the request, a copied delivery or a permission alone, it cannot identify a completed registration. Locate an earlier act independently and state which later use can actually encounter its effect.
 
-Review if these change — [testing-trace](studies.md#testing-trace), [trace-review](studies.md#trace-review), [failure-before-repair](clarifications.md#failure-before-repair), [two-times](studies.md#two-times), [overlap](studies.md#overlap). [breaking-trace](../reports/breaking-trace/README.md) · [replay.md](../reports/breaking-trace/replay.md) · [inside-one](../reports/inside-one/README.md)
+Review if these change — [trace-revision](README.md#trace-revision), [registered-change](studies.md#registered-change), [repeated-writing](studies.md#repeated-writing), [memory-as-environment](studies.md#memory-as-environment), [two-times](studies.md#two-times). [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [trace-revised](../reports/trace-revised/README.md) · [occasions](../experiments/occasions/README.md) · [wider.py](../experiments/private-inlets/evidence/wider.py)
 
 ## Before continuing
 
@@ -361,6 +361,12 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [inside-one-reviewed](checkpoints/inside-one-reviewed.json) → [trace-revision](README.md#trace-revision). Checked the new evidence and navigation. Earlier plans and sources are unchanged. The archive, measurement and waiting limits stand. The new proofs concern common versus separate contact and the particular holder of a distinction. Trace revision follows separately.
 - [inside-one-told](checkpoints/inside-one-told.json) → [trace-revision](README.md#trace-revision). Explained the effects of local access, how equal totals conceal a difference, the failure of disjointness and why the state count depends on the family of later uses. Shared both editions.
 - [branch-index-reviewed](checkpoints/branch-index-reviewed.json) → [trace-revision](README.md#trace-revision). Only study index and edition number differ in the reader catalogue. The branch interpretations and the labelled conclusions remained distinct. Preserved the tested edition before code changes.
+- [reader-claims-reviewed](checkpoints/reader-claims-reviewed.json) → [trace-revision](README.md#trace-revision). The earlier evidence and experiment inventories are unchanged. The agenda and glossary add navigation and distinguish permission from actual receipt. Kept the 15 original case identities and replayed 24 saved questions. The reader now checks each effect, the second continuation and the two range grants. The archive, finite proofs and gated counterexamples separate a final answer from actual use. The reader work can close. The waiting survey, relative-order proposal and deferred colour, interval and criticism work depend on no changed observation or grant.
+- [registration-and-content](checkpoints/registration-and-content.json) → [fresh-uptake](README.md#fresh-uptake). The reader revision and formal comparison are complete. A repeated content makes the occasion of a new use important. The remaining proposal concerns an actual consequence of that occurrence and grants no new experiment.
+- [registration-return-reviewed](checkpoints/registration-return-reviewed.json) → [fresh-uptake](README.md#fresh-uptake). Verified the recorded counter and the separate slot rule. The proposed question concerns use while arriving and leaves experimental permission unchanged.
+- [registration-communicated](checkpoints/registration-communicated.json) → [fresh-uptake](README.md#fresh-uptake). Explained the corrected binary order, the difference between a final answer and issuing every write, permission versus success, hidden repeated writes, the counter and why to distinguish fresh use.
+- [reading-links-checked](checkpoints/reading-links-checked.json) → [fresh-uptake](README.md#fresh-uptake). Checked both HTML targets against the guide and the current routes. No change to the proof, grants or operation required in the proposed question.
+- [reading-links-communicated](checkpoints/reading-links-communicated.json) → [fresh-uptake](README.md#fresh-uptake). Reported the direct-link repairs and the complete navigation check.
 
 ## survey
 
@@ -927,5 +933,11 @@ Review if these change — [testing-trace](studies.md#testing-trace), [group-cer
 **Completed** · What actually supplies an input the later activity has to use?. Reversing contact can uncover a difference invisible to every common continuation. The overlap and two-time arguments separate what a later input must preserve from which calculation made it. Branch evidence in neurons does not identify the origin in Ada.
 
 Review if these change — [sensing-as-memory](studies.md#sensing-as-memory), [after-shared-use](studies.md#after-shared-use), [after-use](studies.md#after-use), [failure-before-repair](clarifications.md#failure-before-repair), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [circularity](clarifications.md#circularity). [one-answer.md](../reports/breaking-trace/one-answer.md) · [return.md](../reports/breaking-trace/return.md) · [activity.py](../experiments/after-use/evidence/activity.py) · [after-shared-use.md](../papers/after-shared-use.md)
+
+## trace-revision
+
+**Completed** · Can Trace expose missing comparisons without overstating the evidence?. The old failures remain reproducible. Reworked deductions with missing ranges and order identity. Checked the exact state counts, concealed writes and earlier examples. The illustrated report contains the reader.
+
+Review if these change — [testing-trace](studies.md#testing-trace), [trace-review](studies.md#trace-review), [failure-before-repair](clarifications.md#failure-before-repair), [two-times](studies.md#two-times), [overlap](studies.md#overlap). [breaking-trace](../reports/breaking-trace/README.md) · [replay.md](../reports/breaking-trace/replay.md) · [inside-one](../reports/inside-one/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

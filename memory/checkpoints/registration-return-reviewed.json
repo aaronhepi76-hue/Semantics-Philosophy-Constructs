@@ -1,0 +1,26 @@
+{
+  "id": "registration-return-reviewed",
+  "parents": [
+    "registration-and-content"
+  ],
+  "action": "review",
+  "note": "Verified the recorded counter and the separate slot rule. The proposed question concerns use while arriving and leaves experimental permission unchanged.",
+  "focus": "fresh-uptake",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "uptake-and-writing",
+    "checked": [
+      "fresh-uptake",
+      "uptake-and-writing"
+    ],
+    "retained": [
+      "fresh-uptake"
+    ],
+    "affected": [
+      "fresh-uptake",
+      "uptake-and-writing"
+    ]
+  }
+}

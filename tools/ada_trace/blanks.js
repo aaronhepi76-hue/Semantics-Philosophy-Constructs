@@ -29,7 +29,8 @@ const Blanks=(()=>{
 
   function read(text){
     if(typeof text!=='string'||text.length>30000)throw Error('Use at most 30,000 characters.');
-    const parts=text.replace(/\r\n?/g,'\n').trim().split(/\n[ \t]*\n/);
+    const clean=text.replace(/\r\n?/g,'\n').replace(/^(?: *\n)+|(?:\n *)+$/g,'');
+    const parts=clean.split(/\n *\n/);
     if(parts.length>2)throw Error('Use just one blank line before the optional ranges.');
     const c=tables.parse(parts[0]),names=new Set(),domains={};
     const separator=parts[0].split('\n',1)[0].includes('\t')?'\t':'|';

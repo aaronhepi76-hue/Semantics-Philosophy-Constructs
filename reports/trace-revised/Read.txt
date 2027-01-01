@@ -629,9 +629,12 @@ Delivering the second zero restored 0. Omitting it left 1. In ordinary_third_hig
 high also exposes a difference in the record, two preceding lows against one. The held value
 alone cannot separate the stronger rival in section 3. The counter can, if the rival omits
 the entire second transmission to this recorder. In the transfer procedure only a
-transmitted value calls the recorder. Each call advances the counter. A different rival can
-receive the delivery and advance the counter but omit the redundant assignment of the level
-inside the recorder. The records discussed here cannot rule out that narrower alternative.
+transmitted value calls the recorder. On a repeat the call advances the age by one. On a
+level change it records the previous age, resets the age to zero and counts the new reading
+as one. For example both procedures end at age one in changed_first_delivery, 00, even
+though only Every receives the second signal. A different rival can receive the delivery and
+advance the counter but omit the redundant assignment of the level inside the recorder. The
+records discussed here cannot rule out that narrower alternative.
 
 There is a related example where a fresh event leaves much less behind. The cell table
 accepts a store instruction containing 12 even when the slot already holds 12. It returns to

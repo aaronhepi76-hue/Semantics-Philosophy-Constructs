@@ -124,6 +124,11 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [When the return stops, has the order been lost?](#return-stops)
 - [Which members returned?](#overlap)
 - [Which earlier result reached this site?](#two-times)
+- [Which missing values can the reader rule out?](#reader-domains)
+- [Which order survives a repeated unknown operation?](#surviving-order)
+- [When can a later delivery settle an earlier starting value?](#complete-deliveries)
+- [Which change was entered?](#registered-change)
+- [Can another write leave the content unchanged?](#repeated-writing)
 
 ## sensor-limits
 
@@ -1171,7 +1176,7 @@ Review if these change — [memory-as-environment](studies.md#memory-as-environm
 
 Trace and project memory · reopen affected uses · line selection at age five · which conclusions depend on this reading · project memory warning
 
-Trace rechecks 15 fixed questions, 49 record comparisons and three claims about its own source selection. It records discrepancies and the declared conclusions that use them. Restoring the former selection by step and slot exposed three wrong links. The separate table and reply counts still agreed. Only named comparisons have this automatic check. The investigator still has to judge what survives.
+The reader rechecks 15 fixed questions, 49 record comparisons, the reported effects of two interruptions at the fifth response and three claims about its own source selection. It records discrepancies and the declared conclusions that use them. Restoring the former selection by step and slot exposed three wrong links. The separate table and reply counts still agreed. Only named comparisons have this automatic check. The investigator still has to judge what survives.
 
 Review if these change — [trace-instrument](studies.md#trace-instrument), [finding-the-comparison](studies.md#finding-the-comparison), [changing-a-reply](studies.md#changing-a-reply), [credit](clarifications.md#credit). [ada_trace](../tools/ada_trace/README.md) · [review.js](../tools/ada_trace/review.js) · [reader-review.js](../tools/ada_trace/reader-review.js) · [reader-replies.js](../tools/ada_trace/reader-replies.js) · [check_reader.py](../tools/ada_trace/check_reader.py) · [cli.js](../tools/ada_trace/cli.js) · [trace_memory.py](../tools/trace_memory.py) · [memory.py](../tools/memory.py) · [test_trace_memory.py](../tools/test_trace_memory.py)
 
@@ -1274,5 +1279,55 @@ straight and crossed routes · before and after transmission · substitute at st
 Even all changes confined to either time may fail to distinguish swapped wiring. A jointly permitted change at both times can expose the route. A selector can match every delivered value and still use a different source on equal inputs. These deductions require a specified common observation and intervention set.
 
 Review if these change — [inside-one](studies.md#inside-one), [after-use](studies.md#after-use), [shared-registration](studies.md#shared-registration), [after-shared-use](studies.md#after-shared-use). [which-result-reached-the-site.md](../papers/which-result-reached-the-site.md) · [one-answer.md](../reports/breaking-trace/one-answer.md) · [activity.py](../experiments/after-use/evidence/activity.py)
+
+## reader-domains
+
+**Which missing values can the reader rule out?**
+
+the reader · shared source with no range · required unequal values · two blanks · fifth response · partial domains · recalculate a question
+
+An equality can exclude a rule before any number is filled in. One known range can bound a common value but cannot grant a second blank permission to use it. The revision retains working pairs separately from the individual value lists. It checks changes in the two fifth replies within their own orders and refuses unfamiliar switch requirements.
+
+Review if these change — [testing-trace](studies.md#testing-trace), [trace-review](studies.md#trace-review), [wait-placement](studies.md#wait-placement), [overlap](studies.md#overlap). [trace-revised](../reports/trace-revised/README.md) · [replay.md](../reports/trace-revised/replay.md) · [trace-revision.md](../agenda/trace-revision.md) · [can-two-blanks-be-equal.md](../papers/can-two-blanks-be-equal.md) · [equality.js](../tools/ada_trace/equality.js) · [blanks.js](../tools/ada_trace/blanks.js) · [gaps.js](../tools/ada_trace/gaps.js) · [readings.js](../tools/ada_trace/readings.js) · [check_recalculate.js](../tools/ada_trace/check_recalculate.js) · [recalculate.js](../tools/ada_trace/recalculate.js) · [check_equalities.js](../tools/ada_trace/check_equalities.js) · [check_sources.py](../tools/ada_trace/check_sources.py) · [check_readings.js](../tools/ada_trace/check_readings.js) · [reader-blanks.js](../tools/ada_trace/reader-blanks.js) · [check_revision_reader.py](../tools/ada_trace/check_revision_reader.py) · [read_registration.py](../tools/read_registration.py)
+
+## surviving-order
+
+**Which order survives a repeated unknown operation?**
+
+two binary swaps · which starting pairs · cycle length · four blanks · same function twice
+
+Two binary applications force the starting order. On three symbols all single values work but only five ordered pairs do. A reversed pair requires at least twice the largest power of two dividing the number of steps. A separate cycle test decides passage through three distinct points. Sharing the rule at a step but giving it the stage removes every restriction on unequal pairs.
+
+Review if these change — [reader-domains](studies.md#reader-domains). [what-the-missing-values-allow.md](../agenda/what-the-missing-values-allow.md) · [which-order-survives.md](../papers/which-order-survives.md) · [orders.js](../tools/ada_trace/orders.js) · [reader-orders.js](../tools/ada_trace/reader-orders.js) · [check_orders.js](../tools/ada_trace/check_orders.js)
+
+## complete-deliveries
+
+**When can a later delivery settle an earlier starting value?**
+
+coverage of all values · three four eight · latest or first or any · all cycle lengths
+
+Allow every sequence of starts. Use the same unknown total function k times on each occasion over n symbols. Each start is forced exactly when the complete record covers the alphabet and every cycle length through n divides k. The message counts for a current delivery, a fixed position and a later selection differ. They do not establish internal access to a prior act.
+
+Review if these change — [surviving-order](studies.md#surviving-order), [memory-as-environment](studies.md#memory-as-environment). [when-the-next-reading-settles-it.md](../papers/when-the-next-reading-settles-it.md) · [check_coverage.py](../tools/ada_trace/check_coverage.py) · [occasion.js](../tools/ada_trace/occasion.js)
+
+## registered-change
+
+**Which change was entered?**
+
+automatic selection of an earlier occasion · permissions and successful writes · missed registration · six versus three states · known stopping point
+
+In the binary preparation the latest departure can be reconstructed at the boundary without having made the entries along the way. Suppression defeats reconstruction from deliveries alone. While more readings are pending the whole comparator can require six states. A recorder receiving the actual outcome and new value needs only three. The later use selects no position by name.
+
+Review if these change — [complete-deliveries](studies.md#complete-deliveries), [sensing-as-memory](studies.md#sensing-as-memory), [two-times](studies.md#two-times). [which-change-was-entered.md](../papers/which-change-was-entered.md) · [check_coverage.py](../tools/ada_trace/check_coverage.py) · [occasion.js](../tools/ada_trace/occasion.js) · [reader-occasion.js](../tools/ada_trace/reader-occasion.js)
+
+## repeated-writing
+
+**Can another write leave the content unchanged?**
+
+same value written again · 0101 · hidden occurrences · write over zero · redundant write · which occasion was last · after the decision
+
+With the specified permitted offers, even the full content record can hide independently optional writes. Each hidden opportunity doubles the available histories. Identifying only the last act needs fewer messages in long records. Omitting all redundant writes gives the same contents even under substitutions before comparison. A later substitution needs access between decision and effect.
+
+Review if these change — [registered-change](studies.md#registered-change), [occasions](studies.md#occasions), [one-machine](studies.md#one-machine), [shared-registration](studies.md#shared-registration). [can-a-write-leave-no-change.md](../agenda/can-a-write-leave-no-change.md) · [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [check_writes.py](../tools/ada_trace/check_writes.py) · [occasion.js](../tools/ada_trace/occasion.js) · [messages.csv](../experiments/occasions/evidence/messages.csv) · [renewal.json](../experiments/occasions/evidence/renewal.json) · [host.py](../experiments/one-machine/evidence/host.py) · [wider.py](../experiments/private-inlets/evidence/wider.py) · [movement.json](../experiments/private-inlets/evidence/movement.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

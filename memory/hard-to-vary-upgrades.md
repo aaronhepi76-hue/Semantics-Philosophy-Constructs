@@ -737,3 +737,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Registration · a37d27a | Caught | 01 and 10 followed by 0 give the same final departure. Only 01 requires another write. Three states for a scheduled final result, four to issue each write as well. |
 | Registration · a37d27a | Missed | Tab-separated range x followed by a literal bar and y became two options. Identical singletons with different replies were accepted. |
 | Registration · a37d27a | Missed | Swap the strict retained lists alone. Both fifth-bit checks still agree. The other continuation lost its correspondence. |
+| Registration · 2ea2e5e | Caught | changed_first_delivery, 00 ends at age one for both procedures. The second delivered level change resets the age before counting one. |

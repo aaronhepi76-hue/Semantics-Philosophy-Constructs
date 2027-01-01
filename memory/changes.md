@@ -98,6 +98,9 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which earlier result was actually needed?](#reading-a-difference)
 - [Which output of one unit tells us what its parts can still do?](#inside-a-unit)
 - [Where are the studies of branches indexed?](#branch-index)
+- [Can an accurate answer establish that an earlier registration occurred?](#receiving-or-keeping)
+- [What can distinguish another use of the same value?](#uptake-and-writing)
+- [Which comparisons can be opened directly?](#reader-links)
 
 ## level
 
@@ -1414,5 +1417,47 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — All 15 cases, reader, procedures and registered claims are unchanged at this point. The earlier results and Trace challenges remain directly comparable.
 
 Review if these change — [memory-and-earlier-act](changes.md#memory-and-earlier-act), [trace-instrument](studies.md#trace-instrument), [inside-a-unit](changes.md#inside-a-unit). [inside-one](../reports/inside-one/README.md) · [cells.md](../reports/inside-one/cells.md)
+
+## receiving-or-keeping
+
+**Can an accurate answer establish that an earlier registration occurred?** · qualified
+
+**Earlier** — It was tempting to treat unknown numbers as interchangeable, a correct last value as evidence of the intervening registrations, and a permission as a report of what took place.
+
+**Current reading** — The same binary rule applied twice fixes the order of two different ends. An uninterrupted last departure can be recalculated without making each entry. At a known boundary a final answer and the obligation to issue each write can require different state counts. Even every successive value can leave an additional write open.
+
+**Why** — The reader now distinguishes bounded candidates from permitted values, checks a fifth effect independently of its report and verifies correspondence to the other continuation. The archived counter advances on transmission. A redundant assignment can be omitted inside the recipient without omitting the transfer. The scope of the comparison has to say which consequences are accessible.
+
+**Keep** — The earlier field, receipt and access results keep their stated preparations. The old reader failures still reproduce at 75d2e59. The corrected reader keeps the same 15 source cases, 68 named comparisons and a 120-study index. Displayed answers alone still cannot establish a particular mechanism. The original Ada results, the proposed relative-order comparison and pending outside returns are unchanged.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [changing-a-reply](studies.md#changing-a-reply), [complete-deliveries](studies.md#complete-deliveries), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [finding-the-comparison](studies.md#finding-the-comparison), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reader-domains](studies.md#reader-domains), [registered-change](studies.md#registered-change), [repeated-writing](studies.md#repeated-writing), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [surviving-order](studies.md#surviving-order), [through-a-change](studies.md#through-a-change), [trace-instrument](studies.md#trace-instrument), [trace-reconsider](changes.md#trace-reconsider), [trace-return](README.md#trace-return), [trace-review](studies.md#trace-review), [where-entered](README.md#where-entered). [trace-revised](../reports/trace-revised/README.md) · [when-the-next-reading-settles-it.md](../papers/when-the-next-reading-settles-it.md) · [which-change-was-entered.md](../papers/which-change-was-entered.md) · [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [replay.md](../reports/trace-revised/replay.md)
+
+## uptake-and-writing
+
+**What can distinguish another use of the same value?** · qualified
+
+**Earlier** — Detecting a change of memory content could appear to decide whether a new reading was taken up.
+
+**Current reading** — A second arrival can change an age under the same visible level. In a different arrangement an accepted store can consume a message and leave the same later slot reading. The next proposal asks about use during arrival.
+
+**Why** — A second transmission, the assignment of a stored level and an observation are separate claims. The register can be identical under every substitution made before the decision whether to write.
+
+**Keep** — The finite results on additional messages assume a specified write operation. The archived momentary uses and the conditions for a fresh contact remain available. No model trial follows from the proposed question.
+
+Review if these change — [fresh-uptake](README.md#fresh-uptake), [receiving-or-keeping](changes.md#receiving-or-keeping). [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [renewal.json](../experiments/occasions/evidence/renewal.json) · [wider.py](../experiments/private-inlets/evidence/wider.py)
+
+## reader-links
+
+**Which comparisons can be opened directly?** · qualified
+
+**Earlier** — The controls for repeated copies and three later uses could be opened by the reader but their route names were absent as HTML targets.
+
+**Current reading** — Both routes have explicit targets. The offline paper and the illustrated volume include the updated reader.
+
+**Why** — The repository link check looks for the same destinations a file reader can locate in HTML.
+
+**Keep** — Only the route targets and the edition identity changed. The 120-study index, the calculation rules, the case records, the access restrictions and the proposed question remain those just reviewed.
+
+Review if these change — [trace-instrument](studies.md#trace-instrument), [memory-and-earlier-act](changes.md#memory-and-earlier-act). [reader.html](../tools/ada_trace/reader.html) · [Trace.html](../reports/ada-as-a-whole/Trace.html)
 
 *Generated from the [working records](guide.md). Change the records first.*

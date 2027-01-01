@@ -95,6 +95,8 @@ def saved():
     for case, held in [('ordinary',0),('changed_first_delivery',1)]:
         row = results[case]['00']
         assert [(row[k][1]['delivered'],row[k][1]['held']) for k in ('Every','Changes')] == [(0,0),(None,held)]
+    for case, ages in [('ordinary',[2,1]), ('changed_first_delivery',[1,1])]:
+        assert [results[case]['00'][path][1]['age'] for path in ('Every','Changes')] == ages
     record = results['ordinary_third_high']
     assert [record[k][-1]['record'][0][0][1][0][-1] for k in ('Every','Changes')] == [2,1]
     movement = json.loads((ROOT/'experiments/private-inlets/evidence/movement.json').read_bytes())

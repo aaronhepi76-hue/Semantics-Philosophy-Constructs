@@ -250,3 +250,7 @@ console.log('Checked',partial,'comparisons with only one supplied range.');
   assert.equal(B.examine(equal,false,p).comparison.status,'different');
   assert.throws(()=>B.read('R|I|O\nA|?a|0\nB|?b|1\n\n?a\tx|y'));
 }
+assert.throws(()=>B.read('R|I|O\nA|?x|0\nB|y|1\n\n?x|y\t'));
+assert.throws(()=>B.read('R\tI\tO\nA\t?x\t0\nB\ty\t1\n\n?x\ty\t\n'));
+assert.throws(()=>B.read('R|I|O\nA|?x|0\nB|y|1\n\t\n?x|y'));
+assert.equal(B.read('\nR|I|O\nA|?x|0\nB|y|1\n\n?x|y\n\n').domains['?x'][0],'y');
