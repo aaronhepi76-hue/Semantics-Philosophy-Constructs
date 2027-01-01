@@ -40,3 +40,15 @@ The [earlier click study](../experiments/what-changed/evidence/Readings.txt) sep
 4. A copied value may provide exactly the contact a repeat detector needs. Vary the point where copying is allowed. Seek a history where the recipient's entire access agrees yet the claims about the source differ. If a new consequence is proposed, identify what generates it and what a copy could also reproduce.
 
 Only earlier public records, inspection of the stated operations and deductions on paper. An intervention mentioned as a way of telling two accounts apart is a proposal unless the earlier record is cited for it. No new experiment.
+
+## Extension · Could the part detect a past mistake?
+
+Developed after the two earlier records and the distinction between acting and retaining. No new machine has been tried. The calculations below are predictions of a theory about permitted access.
+
+Give an earlier automatic comparison two readings x and y. Let its actual setting be Same or Different. It can set either way on the same readings. Let the setting matter before any motor success. The later process is prepared only by x and the effect of the setting. It has no earlier access to y by any other route. A faithful record of y alone reaches it afterwards. Require it to interrupt precisely on a clash between the actual setting and the two registered values.
+
+I expect two readings in the vocabulary to allow the process to lose the actual setting and still flag every clash. With three or more I expect the preparation to distinguish the actual setting even if it never reports that setting separately. Try to defeat this by finding one early state that serves opposite earlier results for every later reading. Expose which cases relied on a third available reading. Test the limits by varying the order of access and allowing an extra route. If a later operation is claimed, it must use something available in the mechanism, rather than an interpretation of a table.
+
+Consider one construction in which each possible incoming value has a prepared path. The first registered value selects one. Completion on one branch reverses which paths are open. Can a later part recover the earlier branch even when it never encounters either old value? Vary which paths it can encounter, whether they hold still, whether one can be disturbed, and whether the movement succeeds. Ask what would change if the earlier setting were wrong or never made. A construction that gives the later part a labelled answer or credits it with seeing the examiner's list would miss the point.
+
+Other deductions about timing and copies will describe conditions under which a purported fresh observation can be lost, supplied by the apparatus or confused with another. They do not authorise a run.
