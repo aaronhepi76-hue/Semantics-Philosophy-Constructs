@@ -57,7 +57,7 @@ One stroke can carry both the value and the occasion for action. No separate wir
 
 Remove the independence premise. A preparation can already select which physical property of the incoming signal affects the next part. A single inhibition pulse suffices at that later point. The earlier separation has moved to the apparatus producing the pulse. [A change of path can also matter when a copy is possible](a-copy-or-a-repeat.md).
 
-## 4. One, two or any number of inlets
+## 4. One, two or any finite number of inlets
 
 Give each inlet i its own qᵢ values. One contact arrives at a time. A repeat is relative to the last completed setting **at that inlet**. Intervening contacts elsewhere neither replace that setting nor advance a local count. Inlet identity is supplied by distinct paths. All interleavings and values are allowed.
 
@@ -80,6 +80,8 @@ Let I be a possible set of already used inlets. It contains every predecessor of
 The construction remembers I and the last value at its members. Two different valuations of the same I are distinguished by a common next contact at a differing member. For two different sets choose an inlet in their difference in either direction with no earlier differing predecessor. All its predecessors are already used in both. The inlet is therefore available for a common next contact. Supply its remembered value in the history where it was used. The response there must be a repeat. Elsewhere the very same contact will be the first.
 
 Two binary inlets with left required before right therefore need **1 + 2 + 4 = 7** states. Without that ordering they need nine. If the first contact is always a joint pair and every subsequent contact is also a joint pair, with separate repeat effects required at the two places, **1 + 4 = 5** states suffice and are necessary. The earlier histories that needed the other states are now forbidden. These counts concern a freely designed joint recipient. A network whose parts have limited communication might require more or be unable to implement that recipient.
+
+The finiteness qualification matters. For countably many one-value inlets and finite histories, exactly the finite subsets can be visited. There are countably many. Multiplying over all the inlets without restricting the support would count uncountably many patterns, including unreachable ones.
 
 These results rely on the particular next contacts we allowed. Label the first contact differently, supply the phase by its wire as in the [four-position circuit](../reports/using-a-repeat/records.md#2-the-same-zero-can-do-different-work-because-it-arrives-elsewhere), or forbid a decisive next contact, and the argument needs to be made again.
 
