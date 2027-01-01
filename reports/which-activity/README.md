@@ -12,7 +12,7 @@ That gives us a way to separate three things we had come close to treating as on
 
 1. Something that happened earlier makes a difference now.
 2. Its effect reaches the particular activity concerned.
-3. A later part registers which comparison was actually made.
+3. A later part registers whether that earlier comparison gave Same or Different.
 
 We also found a case where every stop is wrongly directed and a later part can still recover the individual comparison it needs. [Section 7](#7-what-if-every-stop-is-wrong) explains why.
 
@@ -81,7 +81,7 @@ In both histories below A registered Different. The others registered Same. The 
 
 Reverse every setting and every stored bit in the first history. A is now the only Same. The 1s finish in the bottom row. The starting and ending switches all give exactly the same signals as before. So do the movement contacts. C is still the right activity to stop.
 
-In one history C registered **Same**. In the other it registered **Different**. Every signal that reached the stopping part agrees. Its own stopping response agrees. Nothing it can deduce from that record alone will settle what C registered.
+In one history C registered **Same**. In the other it registered **Different**. Every signal that reached the stopping part agrees. Its own stopping response agrees. Nothing it can deduce from that record alone will settle what C registered. A future contact can change that.
 
 There is a second freedom. Flip the whole square at the end, in either or both directions. Nothing the stopping part receives changes. Pick one final position. Its piece could have started at **any of the four activities**.
 
@@ -156,6 +156,8 @@ Now allow 2. Changing a return from 0 to 2 reverses the fitting answer at the fi
 
 This gives an exact rule in [a further comparison](../../papers/what-survives-a-wrong-stop.md). Give a service part every original reading, every veto and every actual setting except the one requested. Even then, if the delivery record could send one piece to sites that react differently to a change, recovery can fail. If all the possible destinations of each piece react to exactly the same changes, recovery always works. The destination may remain uncertain **within** such a group. This requires arbitrary contents, one delivery to each site, and a request for any one setting after the route was recorded.
 
+There is a condition here that is easy to overlook. Suppose the only possible pairs of readings are 01, 10 and 22. Either place can still receive any of the three values. With first readings 0,1 the fitting answers at the two sites will now always agree. The actual settings agree exactly when the two vetoes agree. The other setting and the two vetoes suffice, even with no record of delivery. The combinations that can occur together matter.
+
 The same division of sites also determines what an isolated gate has to preserve to react to a later reading. That gives us a connection between what one part must remember and which connections between many parts can be forgotten.
 
 ## 8. Where this leaves the inquiry
@@ -168,7 +170,7 @@ The second construction instead supplies one return per gate, a local veto and a
 
 **What the old records show.** In the [plate study](../using-a-repeat/records.md#4-an-internal-recipient-can-use-the-result) a repeated signal at a place could mark a plate. Cutting delivery left the repetition detected and the plate blank. The [program](../../experiments/second-use/evidence/uses.py) already included the place in the comparison and in the address of the cell it set. The [anonymous report study](../which-arrival/README.md) instead used constraints on which arrivals could still have reported. Both are relevant. Neither ran the construction above.
 
-**What an interpreter can still dispute.** The later part can also be described as responding to a present contact at D and to a surviving relation. Calling this a memory of C adds a historical interpretation. We have specified how to use the distinction and how the use could fail. We have given Ada neither a reason to doubt a rule nor an ability to recognise a comparison as her own.
+**What an interpreter can still dispute.** The later part can also be described as responding to a present contact at D and to a surviving relation. And the total expenditure could have been produced by a different device that never consulted the veto. The [proposed changes to the connections](../../papers/what-survives-a-wrong-stop.md#5-what-the-argument-does-and-does-not-attribute) would distinguish these ways of producing the same total. Calling this a memory of C adds a historical interpretation. We have specified how to use the distinction and how the use could fail. We have given Ada neither a reason to doubt a rule nor an ability to recognise a comparison as her own.
 
 [Two other ways to obtain the effects](../../papers/what-the-gate-receives.md) show why it matters where a distinction is available. An automatic gate can use the ages of arrivals to establish individual routes under a restrictive travel law. A further gate with a separate contact can use an instruction that identifies neither the drive nor its setting by itself.
 

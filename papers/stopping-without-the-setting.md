@@ -115,7 +115,7 @@ Choose any coordinate. The starting record retained the parity of the settings i
 
 On the square, C and D form the lower half. If that half was even, C and D agreed. If it was odd, they differed. A fresh encounter with D now suffices to register what happened at C. In the first worked case the half was even and D gives Same. In the reversed case the same half was even and D gives Different. The stopping part alone gave C in both histories.
 
-In that particular reversal D alone changes. To defeat using just D, compare the following pair. In the first history the old 1s are at A,C and only A registered Different. In the second the old 1s are at A,B and A,B,C registered Different. In both cases the interruption is at C and D gives Same. C's actual setting reverses. The lower parity changes. So one pattern of local replies or one record alone is inadequate for the whole family.
+In that particular reversal every setting changes. A contact with D alone separates the two histories. To defeat using just D, compare the following pair. In the first history the old 1s are at A,C and only A registered Different. In the second the old 1s are at A,B and A,B,C registered Different. In both cases the interruption is at C and D gives Same. C's actual setting reverses. The lower parity changes. So one pattern of local replies or one record alone is inadequate for the whole family.
 
 On eight sites there are four members in the half. Three contacts suffice. The next argument shows why a clever selection of just two cannot guarantee the result.
 

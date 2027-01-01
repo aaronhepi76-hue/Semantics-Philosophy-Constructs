@@ -12,7 +12,7 @@ Let an even number n of sites each have an earlier setting s, 0 for Same and 1 f
 
 A later demand can select any site j. The service part can inspect every actual setting **except** the one at j. It can also receive a signal depending on the set E alone. All other records are closed. It must give the actual earlier setting at j.
 
-**Exact requirement.** Two possible sets E can have the same signal if they contain evenly many vetoes or both contain oddly many. A signal allowing a pair of opposite parity to look the same cannot suffice for this family.
+**Exact requirement.** Two possible sets of vetoes can share a signal if both have even size or both have odd size. A signal allowing a pair of opposite parity to look the same cannot suffice for this family.
 
 Take ⊕ to mean addition with pairs of ones cancelling. Since each veto reverses one reading, the parity of all the settings equals the parity of n/2 combined by ⊕ with the parity of the number of vetoes. Remove the contributions from the other n − 1 settings to recover the one at j.
 
@@ -65,7 +65,7 @@ In the parity of M, each setting enters once per test in which it participates. 
 
 If a setting participates evenly, reverse it alone and request service there. No available signal changes. If all settings participate oddly and some reading participates evenly, reverse that reading and the requested setting. Both now toggle the aggregate signal, which stays as it was. Again all other accessible settings agree. These failures occur even with the pattern held fixed and known. The failures concern the parity contact. A more detailed contact has to be analysed on its own terms.
 
-Notice the specific role of payment. If every delivery is charged again on each test, the multiplicity of each reading already cancels. Only the setting requirement remains. This is why simply saying that repetition or loss is harmful obscures what the particular use depends on.
+Notice the specific role of payment. Suppose we **replace** the one payment per old 1 with one payment per test using a 1, keeping the veto charge. The multiplicity of each reading then cancels. Only the setting requirement remains. Charging both ways would leave the original reading parity in the result. For example, give two direct gates 00 as both readings and settings, or 10 as both. Charging both ways gives totals 0 and 2. The second setting is the same and service at the first must differ. This is why simply saying that repetition or loss is harmful obscures what the particular use depends on.
 
 ## 4. Does this depend on two possible readings?
 
@@ -112,10 +112,22 @@ Take first readings 0 and 1. The two old pieces carry 0 and 2. No veto occurs.
 
 The service part can have both old pieces, both first readings, both vetoes, and the second setting. None of them settles the first setting. This failure survives an exact count of every veto. One way to prevent it is to preserve which **kind of receiving site** handled each piece. This does not necessarily require a name for the individual site.
 
+### What if only some combinations can occur?
+
+Keep the readings in source order visible, all settings possible and all individual vetoes available. A preliminary description fails for a particular request exactly when two routes it leaves alike admit the **same** list of readings and their fitting answers on that list differ **only at the requested site**.
+
+For a failure the full reading list, vetoes, and all other settings must agree. At each gate the fitting answer is fixed by the actual setting and the veto. So all fitting answers except the requested one must agree and that one must differ. Conversely use the indicated answers as the actual settings on each route. All vetoes are zero. The request separates the two histories. For a request that can arrive at any site, exclude such a pair for every site. This is a test of available information, even if no small device implements it.
+
+For instance take first readings 0 and 1 and allow only the three ordered lists 01, 10 and 22. Each of the two pieces can take **all three** values. The two gate rules differ in which changes they register. Yet in either delivery the fitting answers agree within the pair. They are both Same or both Different. The two actual settings therefore agree exactly when the two vetoes agree. Knowing the other setting and both vetoes recovers either target with no record of the delivery. The list 02 used in the failure above is forbidden. Knowing what each contact can receive individually does not tell us which distinctions the connections must preserve.
+
+A fixed request can also weaken the demand. With three different first readings 0,1,2 and all contents permitted, allow two routes which agree at the first site but exchange the deliveries to the other two. A fixed request for the first setting can be met with its known supplier, its veto and the contents. A request for the second can fail. Put 1 and 0 on the two exchanged pieces. At site two the fitting answer changes. At site three both give Different. Choose the actual settings so that no vetoes occur.
+
 ## 5. What the argument does and does not attribute
 
 A later signal can separate the actual settings even when the activity that produced it was wrongly directed. The incorrect delivery did not improve the service. It destroyed one use while leaving another intact.
 
-In the common supply construction, cross only the deliveries. The later service should be unchanged while individual vetoes can reverse. Divert one unit of expenditure after the actions have completed, holding fixed every actual gate and the other accessible settings. The proposed parity reader will now direct service wrongly. A direct surviving connection to the missing setting could still work. An independent change to a motor **after** the veto expenditure leaves this signal intact. Thus the contact follows the particular expenditure, which might continue even when a motor is jammed. All these comparisons are predictions on paper.
+In the common supply construction, cross only the deliveries. The later service should be unchanged while individual vetoes can reverse. Change the measured level by one unit after the actions have completed **before the final contact**, holding fixed every actual gate and the other accessible settings. The proposed parity reader will now direct service wrongly. A direct surviving connection to the missing setting could still work. An independent change to a motor **after** the veto expenditure leaves this signal intact. Thus the contact follows the particular expenditure, which might continue even when a motor is jammed. These edits alone cannot establish what caused the expenditure.
+
+To see the remaining rival, supply a separate device at each gate. Let it charge one unit on Different regardless of the delivered bit. Let it charge twice the delivered bit on Same. It never consults the veto. The four ordinary costs agree exactly with the table. Crossed deliveries, a disturbed total and a jam after payment all preserve agreement between these two accounts. Invert just one veto on the branch to payment after the test and before it can contribute to the supply, leaving the earlier setting, the delivered bit, and the branch to the brake fixed. The two-payment arrangement reverses the service result. The separate device has no such dependence. This prediction requires independent access to that branch. Without it the rival remains live. All these comparisons are predictions on paper.
 
 We supplied the preparation of comparisons, the feedback into the common supply, the possibility of inspecting the other sites, reliable separation of passages and the service demand. Under those conditions one part could encounter a consequence of what other parts did, form a fresh distinction and use it after those other contacts close. The parity calculation is automatic. Nothing here requires Ada to have criticised her own conduct, to have understood the sensor's dependence on the past, or to have discovered any rule.

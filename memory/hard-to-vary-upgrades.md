@@ -754,3 +754,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which activity · 8b7562e | Caught | Two four-wheel histories. Release 0010. Correct third locks pick 3 and 4. Reusing the older wheel picks 1 and 2. |
 | Which activity · 8b7562e | Missed | Six places with three marked. A finished route needs 144 states. Updating at every fully reported exchange with arbitrary termination needs 240. |
 | Which activity · 8b7562e | Missed | Expose an incompatible feature whenever one exists. Both features and all candidates can occur separately. One fixed instruction suffices. |
+| Which activity · 60aa4dc | Caught | Charge 1s both at source and at every test. Settings and readings both 00 or both 10 give even expenditure 0 or 2 and opposite first settings. |
+| Which activity · 60aa4dc | Missed | Charge one on Different and twice the delivered bit on Same. Every ordinary cost agrees. Inverting only the veto before payment leaves this charge unchanged. |
