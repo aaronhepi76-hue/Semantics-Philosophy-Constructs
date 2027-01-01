@@ -1,0 +1,35 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "Case\tPrior setting\tIncoming reading\tSetting afterwards\tActs on repeat\nFirst low\tempty\t0\t0\tno\nSame low\t0\t0\t0\tyes\nChanged to low\t1\t0\t0\tno\nFirst high\tempty\t1\t1\tno\nSame high\t1\t1\t1\tyes\nChanged to high\t0\t1\t1\tno",
+  "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "before": [
+        "f1"
+      ],
+      "after": [
+        "f2"
+      ],
+      "uses": [
+        "f4"
+      ],
+      "budget": 1,
+      "legacy": "",
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2"
+    ],
+    "target": "f4",
+    "hide": [],
+    "skip": [],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Two successive consultations are allowed. The result follows from the required comparison table."
+}

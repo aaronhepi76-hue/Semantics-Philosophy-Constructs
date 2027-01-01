@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What did Ada register the first time?**](reports/using-a-repeat/README.md) · [Read offline](reports/using-a-repeat/Read.html) · [Plain text](reports/using-a-repeat/Read.txt) · [Earlier records](reports/using-a-repeat/records.md) · [Observing a moving memory](papers/observing-moving-memory.md)
+
 [**Did she register the change?**](reports/trace-revised/README.md) · [Interactive report](reports/trace-revised/Read.html) · [Text](reports/trace-revised/Read.txt) · [Can a write be invisible?](papers/when-writing-changes-nothing.md) · [Try a record](reports/ada-as-a-whole/Trace.html#writes) · [Reproduce the checks](reports/trace-revised/replay.md)
 
 [**What can one part of Ada remember about another?**](reports/inside-one/README.md) · [Illustrated report](reports/inside-one/Read.html) · [Text](reports/inside-one/Read.txt) · [The neuron research](reports/inside-one/cells.md) · [Which members returned?](papers/which-members-returned.md)

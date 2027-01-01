@@ -1,5 +1,9 @@
 # Check the repository
 
+[**Prepare Trace with linked memory for another GPT agent**](trace_agent/README.md). The standalone ZIP includes both the Node engine and the Python implementation for custom tables.
+
+Use `python3 -ISB tools/read_repeat.py --check` to check the [offline report about repeated contacts and observing moving memory](../reports/using-a-repeat/Read.html). Omit `--check` to rebuild the reading copies from the papers and named sources.
+
 ## Memory and an earlier observation
 
 Run `python3 -ISB tools/read_prior_observation.py` with Pandoc 3 to rebuild the [offline account](../reports/memory-as-environment/Read.html) and [text](../reports/memory-as-environment/Read.txt). Add `--check` to compare the copies without writing. This renders the chapters, arguments and cited public records. It never runs a study.

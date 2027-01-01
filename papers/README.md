@@ -1,5 +1,9 @@
 # Papers
 
+## What did Ada register the first time?
+
+[Using a repeat](acting-on-a-repeat.md) · [Which contacts count?](which-repetitions-count.md) · [A copy or another reading?](a-copy-or-a-repeat.md) · [Remembering a mistaken comparison](remembering-a-mistake.md) · [Observing memory while it moves](observing-moving-memory.md) · [Report](../reports/using-a-repeat/README.md)
+
 ## Can a later activity tell what was registered?
 
 [Two missing readings](can-two-blanks-be-equal.md) · [Which order survives?](which-order-survives.md) · [When another reading settles it](when-the-next-reading-settles-it.md) · [Which change was entered?](which-change-was-entered.md) · [When writing changes nothing](when-writing-changes-nothing.md) · [Illustrated report](../reports/trace-revised/Read.html)

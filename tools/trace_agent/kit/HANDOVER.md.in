@@ -1,0 +1,35 @@
+# Trace for a GPT agent
+
+**Use the enclosed reasoning engine and project memory.** This is the 1 January 2027 agent edition with the updated research index `@@SHORT@@` and the current Ada project at revision 23. It runs offline. The name refers to this program for checking claims. Keep only the stated assumptions, data, results, dependencies, corrections and next step in project memory. Never request or record private reasoning, agent messages or activity logs.
+
+## Start here
+
+Extract the archive in your working area. Work inside the folder containing this file. You need only one of these runtimes. No browser, account, network, install or repository checkout is needed.
+
+- With Node.js 18 or later, use the original engine. Run `node trace.cjs self-test`, then `node trace.cjs demo`.
+- If you have only Python 3.10 or later, run `python3 -B trace_agent.py self-test`, then `python3 -B trace_agent.py demo`. Substitute `python` if necessary. In a Python notebook you can import `trace_agent` after adding this folder to the import path and call `self_test()` and `demo()` on the module.
+- If you have no way to run files, say so. You can read the assumptions and check a small example by hand. State which work actually ran.
+
+You should see a conflict between **First low** and **Same low**, a minimum of **three** possible earlier messages and two possible last writes at positions **2 and 4**. A conflict is a useful result. It means the selected inputs agree where the requested outputs differ.
+
+## If you are continuing Ada
+
+The current project is [memory/Ada-comparisons.json](memory/Ada-comparisons.json). It extends the earlier teaching example. The linked argument and its limits are in [Study.txt](memory/Study.txt), especially chapters 1, 3 and 4. The engine and this saved work are separate. For other subjects start a fresh memory.
+
+~~~sh
+node trace.cjs check memory/Ada-comparisons.json
+node trace.cjs status memory/Ada-comparisons.json
+~~~
+
+With Python use `python3 -B trace_agent.py` in place of `node trace.cjs`. Expect 21 entries and 11 checks. M13 and M14 give two and six possible preparations respectively. M16–M19 distinguish the actual comparison from its correctness. M21 is a separate paper result. M22 identifies the next question. The checks operate on supplied tables. They cannot establish the paper proofs or that any particular Ada carried them out. If a newer project is attached, check that first.
+
+## Use it for the task you were given
+
+1. Read [SKILL.md](SKILL.md). If given a project file, run `check` and `status` on it first. Check indicated claims before relying on them. The included projects concern Ada. The current question is a research proposal.
+2. State which recipient, time, alternatives and possible failure matter. Look for an earlier check that already bears on the claim. Choose **Question**, **Plan** or **Keep**. Work from the supplied evidence. Identify any cases you invented to test an assumption.
+3. Run the comparison. Inspect the decisive rows or the constructed procedure. Give the strongest remaining rival. A mathematical fit cannot establish actual use, authorship, understanding or causal origin.
+4. Save relevant checks and conclusions with explicit links in a new memory file. Preserve earlier versions. Record where work stopped. Run `check` again, report material warnings and return the new file to the user. To resume, the next agent needs this kit and the newest memory file. A session has no automatic link to another session's files.
+
+For the worked project try `node trace.cjs check memory/Ada.json` and `node trace.cjs impact memory/Ada.json M2`. The latter should name M5 and M10. With Python replace `node trace.cjs` by `python3 -B trace_agent.py`. For another project start with `new` and a new file name.
+
+No Ada trials, external publication or changes to any other project are requested by this handover. The role of the tool is to expose a consequence or a conflict that can be inspected.

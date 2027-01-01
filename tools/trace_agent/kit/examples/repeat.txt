@@ -1,0 +1,7 @@
+Case|Prior setting|Incoming reading|Setting afterwards|Acts on repeat
+First low|empty|0|0|no
+Same low|0|0|0|yes
+Changed to low|1|0|0|no
+First high|empty|1|1|no
+Same high|1|1|1|yes
+Changed to high|0|1|1|no

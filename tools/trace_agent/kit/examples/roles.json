@@ -1,0 +1,21 @@
+{
+  "view": [
+    "f3"
+  ],
+  "target": "f4",
+  "carry": {
+    "before": [
+      "f1"
+    ],
+    "after": [
+      "f2"
+    ],
+    "uses": [
+      "f4"
+    ],
+    "budget": 1,
+    "legacy": "",
+    "full": false
+  },
+  "note": "A theoretical requirement for one recipient. Question sees only the retained value. Keep gives an early sender the prior setting and a later reader the incoming value. The rules and the table are supplied."
+}

@@ -1,5 +1,7 @@
 # Research reports
 
+[**What did Ada register the first time?**](using-a-repeat/README.md) · 1 January 2027 · [Offline report and sources](using-a-repeat/Read.html) · [Plain text](using-a-repeat/Read.txt) · [Earlier records](using-a-repeat/records.md) · [Observation while memory moves](../papers/observing-moving-memory.md)
+
 [**Did she register the change?**](trace-revised/README.md) · 1 January 2027 · [Illustrated report and reader](trace-revised/Read.html) · [Plain text](trace-revised/Read.txt) · [What changed in the instrument](trace-revised/replay.md)
 
 [**What can one part of Ada remember about another?**](inside-one/README.md) · [Illustrated report](inside-one/Read.html) · [Text](inside-one/Read.txt) · [The neuron research](inside-one/cells.md) · [Which members returned?](../papers/which-members-returned.md)

@@ -1,5 +1,7 @@
 # What should we try next?
 
+[**Which earlier act is affected?**](../reports/using-a-repeat/README.md#7-what-we-still-supplied) · [A repeated contact](using-a-repeat.md) · [Movement during inspection](moving-memory.md) · [The paper results](../reports/using-a-repeat/README.md)
+
 [**Is another entry necessarily a change of value?**](can-a-write-leave-no-change.md) · [A correction and its consequences](what-the-missing-values-allow.md) · [Revising the reader](trace-revision.md) · [The results](../reports/trace-revised/README.md)
 
 [**Which part supplied what was remembered?**](which-part-supplied-it.md) · [Two directions of use](../reports/inside-one/README.md)

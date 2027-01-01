@@ -1,0 +1,827 @@
+{
+  "format": "fable-memory-1",
+  "name": "Ada · Can a repeat matter?",
+  "events": [
+    {
+      "action": "add",
+      "item": {
+        "text": "A contact is supplied. Empty, earlier 0 and earlier 1 are possible. Give the same recipient either new value after every history. No clock or extra report of prior completion. This is a theoretical condition. It does not credit a machine with explaining anything.",
+        "depends": [],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Clarification",
+        "title": "What reaches the recipient",
+        "expected": ""
+      },
+      "n": 1,
+      "time": "2027-01-01T05:23:44.223Z",
+      "id": "M1",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Only the setting afterwards is visible. A first low and another low each leave 0. The required actions differ.",
+        "depends": [
+          "M1"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tPrior setting\tIncoming reading\tSetting afterwards\tActs on repeat\nFirst low\tempty\t0\t0\tno\nSame low\t0\t0\t0\tyes\nChanged to low\t1\t0\t0\tno\nFirst high\tempty\t1\t1\tno\nSame high\t1\t1\t1\tyes\nChanged to high\t0\t1\t1\tno",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1"
+              ],
+              "after": [
+                "f2"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f3"
+            ],
+            "target": "f4",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "A theoretical requirement for one recipient. Question sees only the retained value. Keep gives an early sender the prior setting and a later reader the incoming value. The rules and the table are supplied."
+        },
+        "mode": "Question",
+        "claim": "",
+        "kind": "Check",
+        "title": "Can the final setting reveal the act?",
+        "expected": "Question · conflict · 4 conflicting pairs"
+      },
+      "n": 2,
+      "time": "2027-01-01T05:23:44.223Z",
+      "id": "M2",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "An early message may depend on the prior setting. On arrival the new value is available once. Empty, earlier 0 and earlier 1 must remain separate.",
+        "depends": [
+          "M1"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tPrior setting\tIncoming reading\tSetting afterwards\tActs on repeat\nFirst low\tempty\t0\t0\tno\nSame low\t0\t0\t0\tyes\nChanged to low\t1\t0\t0\tno\nFirst high\tempty\t1\t1\tno\nSame high\t1\t1\t1\tyes\nChanged to high\t0\t1\t1\tno",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1"
+              ],
+              "after": [
+                "f2"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f3"
+            ],
+            "target": "f4",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "A theoretical requirement for one recipient. Question sees only the retained value. Keep gives an early sender the prior setting and a later reader the incoming value. The rules and the table are supplied."
+        },
+        "mode": "Keep",
+        "claim": "",
+        "kind": "Check",
+        "title": "What must survive until a new contact?",
+        "expected": "Keep · fits · 3 possible messages needed"
+      },
+      "n": 3,
+      "time": "2027-01-01T05:23:44.228Z",
+      "id": "M3",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "This worksheet grants access to the prior setting and the incoming value. Inspect the plan before claiming a mechanism used it.",
+        "depends": [
+          "M1"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tPrior setting\tIncoming reading\tSetting afterwards\tActs on repeat\nFirst low\tempty\t0\t0\tno\nSame low\t0\t0\t0\tyes\nChanged to low\t1\t0\t0\tno\nFirst high\tempty\t1\t1\tno\nSame high\t1\t1\t1\tyes\nChanged to high\t0\t1\t1\tno",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1"
+              ],
+              "after": [
+                "f2"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f2"
+            ],
+            "target": "f4",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "Two successive consultations are allowed. The result follows from the required comparison table."
+        },
+        "mode": "Plan",
+        "claim": "",
+        "kind": "Check",
+        "title": "Can two consultations suffice?",
+        "expected": "Plan · fixed"
+      },
+      "n": 4,
+      "time": "2027-01-01T05:23:44.233Z",
+      "id": "M4",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "For the specified recipient, keeping just the most recent value plus a distinct unprepared state suffices. Empty and each last value require different preparations. With exactly three available states there is one per condition, so the first low and a second low must finish alike. A separate recipient could keep the effect. This last inference is a deduction.",
+        "depends": [
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Conclusion",
+        "title": "Acting and remembering the act can come apart",
+        "expected": ""
+      },
+      "n": 5,
+      "time": "2027-01-01T05:23:44.234Z",
+      "id": "M5",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "See memory/SOURCES.md. Both procedures received a right 2. One used an indication retained before this contact. The other reconstructed it from an earlier recording. The examiner separately cleared each on copies. An earlier physical click still occurred in both cases.",
+        "depends": [],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Note",
+        "title": "An earlier click comparison",
+        "expected": ""
+      },
+      "n": 6,
+      "time": "2027-01-01T05:23:44.234Z",
+      "id": "M6",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "With a kept recording, clearing the earlier indications changes the response from level to first. This is a comparison of archived copies.",
+        "depends": [
+          "M6"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tEarlier indications\tRecording\tRight now\tRight afterwards\tUsing earlier indications\tReconstructing from recording\nBoth kept\tkeep\tkeep\t2\t2\tlevel\tlevel\nIndications cleared\tclear\tkeep\t2\t2\tfirst\tlevel\nRecording cleared\tkeep\tclear\t2\t2\tlevel\tfirst\nBoth cleared\tclear\tclear\t2\t2\tfirst\tfirst",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "legacy": "",
+              "before": [
+                "f1"
+              ],
+              "after": [
+                "f2",
+                "f3",
+                "f4",
+                "f5"
+              ],
+              "uses": [
+                "f6"
+              ],
+              "budget": 1,
+              "full": false
+            },
+            "view": [
+              "f2",
+              "f3",
+              "f4"
+            ],
+            "target": "f5",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "A four-row excerpt. The earlier edit names are available to the investigator. The state after the step is inferred from the assignment. See memory/SOURCES.md."
+        },
+        "mode": "Question",
+        "claim": "",
+        "kind": "Check",
+        "title": "Does the recording edit alone settle the saved response?",
+        "expected": "Question · conflict · 2 conflicting pairs"
+      },
+      "n": 7,
+      "time": "2027-01-01T05:23:44.235Z",
+      "id": "M7",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "With earlier indications kept, clearing the recording changes the replay response from level to first.",
+        "depends": [
+          "M6"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tEarlier indications\tRecording\tRight now\tRight afterwards\tUsing earlier indications\tReconstructing from recording\nBoth kept\tkeep\tkeep\t2\t2\tlevel\tlevel\nIndications cleared\tclear\tkeep\t2\t2\tfirst\tlevel\nRecording cleared\tkeep\tclear\t2\t2\tlevel\tfirst\nBoth cleared\tclear\tclear\t2\t2\tfirst\tfirst",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "legacy": "",
+              "before": [
+                "f1"
+              ],
+              "after": [
+                "f2",
+                "f3",
+                "f4",
+                "f5"
+              ],
+              "uses": [
+                "f6"
+              ],
+              "budget": 1,
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f3",
+              "f4"
+            ],
+            "target": "f6",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "A four-row excerpt. The earlier edit names are available to the investigator. The state after the step is inferred from the assignment. See memory/SOURCES.md."
+        },
+        "mode": "Question",
+        "claim": "",
+        "kind": "Check",
+        "title": "Does the indication edit alone settle the reconstructed response?",
+        "expected": "Question · conflict · 2 conflicting pairs"
+      },
+      "n": 8,
+      "time": "2027-01-01T05:23:44.236Z",
+      "id": "M8",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "The crossed edits give opposite dependencies. Inspecting the saved procedure establishes the route in these two receivers. A matching final value alone would leave the route open. This conclusion concerns these particular machines.",
+        "depends": [
+          "M7",
+          "M8"
+        ],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Conclusion",
+        "title": "The two receivers relied on different earlier material",
+        "expected": ""
+      },
+      "n": 9,
+      "time": "2027-01-01T05:23:44.236Z",
+      "id": "M9",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "A copied zero can also advance the older counter. A pulse that shows another delivery cannot on that basis show another original exposure. A fresh encounter with memory could register a past mistake only if some difference tied to that act reached it.",
+        "depends": [
+          "M5",
+          "M9"
+        ],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Note",
+        "title": "What would refute the stronger reading?",
+        "expected": ""
+      },
+      "n": 10,
+      "time": "2027-01-01T05:23:44.237Z",
+      "id": "M10",
+      "reason": ""
+    },
+    {
+      "action": "checkpoint",
+      "step": {
+        "title": "Can a later part register the earlier comparison?",
+        "last": "Separated the contact, the immediate response and the state retained after it. Checked the two earlier click routes.",
+        "next": "Hold the earlier inputs fixed and separate a mistaken registration from the correct comparison and from the success of the resulting movement. Work on paper first.",
+        "why": "A fresh correct calculation could erase the difference of interest. No Ada experiment is authorised by this example.",
+        "depends": [
+          "M10"
+        ]
+      },
+      "n": 11,
+      "time": "2027-01-01T05:23:44.237Z"
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Papers, 1 January. An earlier setting can be Same or Different for every pair x, y. The motor can jam separately. A part is prepared only by x and what actually registered. Later the old y reaches it faithfully. Stop exactly on a mismatch. Either setting and every return remain possible. The designer supplies the law and that these encounters belong to one passage.",
+        "depends": [],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Clarification",
+        "title": "Which mistake is meant?",
+        "expected": ""
+      },
+      "n": 12,
+      "time": "2027-01-01T05:52:42.982Z",
+      "id": "M12",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "The two inputs before the delay are First and Actual setting. The sole input afterwards is Later return. All cases are required. No direct indication of the second value is available earlier.",
+        "depends": [
+          "M12"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tFirst\tActual setting\tLater return\tPassage\n0 Same then 0\t0\tSame\t0\tPass\n0 Same then 1\t0\tSame\t1\tStop\n0 Different then 0\t0\tDifferent\t0\tStop\n0 Different then 1\t0\tDifferent\t1\tPass\n1 Same then 0\t1\tSame\t0\tStop\n1 Same then 1\t1\tSame\t1\tPass\n1 Different then 0\t1\tDifferent\t0\tPass\n1 Different then 1\t1\tDifferent\t1\tStop",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1",
+                "f2"
+              ],
+              "after": [
+                "f3"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f3"
+            ],
+            "target": "f4",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "Paper cases. Keep sees First and Actual setting, followed by Later return. The requirement is specified by the investigator."
+        },
+        "mode": "Keep",
+        "claim": "",
+        "kind": "Check",
+        "title": "How many preparations if 2 values can return?",
+        "expected": "Keep · fits · 2 possible messages needed"
+      },
+      "n": 13,
+      "time": "2027-01-01T05:52:42.982Z",
+      "id": "M13",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "The two inputs before the delay are First and Actual setting. The sole input afterwards is Later return. All cases are required. No direct indication of the second value is available earlier.",
+        "depends": [
+          "M12"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tFirst\tActual setting\tLater return\tPassage\n0 Same then 0\t0\tSame\t0\tPass\n0 Same then 1\t0\tSame\t1\tStop\n0 Same then 2\t0\tSame\t2\tStop\n0 Different then 0\t0\tDifferent\t0\tStop\n0 Different then 1\t0\tDifferent\t1\tPass\n0 Different then 2\t0\tDifferent\t2\tPass\n1 Same then 0\t1\tSame\t0\tStop\n1 Same then 1\t1\tSame\t1\tPass\n1 Same then 2\t1\tSame\t2\tStop\n1 Different then 0\t1\tDifferent\t0\tPass\n1 Different then 1\t1\tDifferent\t1\tStop\n1 Different then 2\t1\tDifferent\t2\tPass\n2 Same then 0\t2\tSame\t0\tStop\n2 Same then 1\t2\tSame\t1\tStop\n2 Same then 2\t2\tSame\t2\tPass\n2 Different then 0\t2\tDifferent\t0\tPass\n2 Different then 1\t2\tDifferent\t1\tPass\n2 Different then 2\t2\tDifferent\t2\tStop",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1",
+                "f2"
+              ],
+              "after": [
+                "f3"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f3"
+            ],
+            "target": "f4",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "Paper cases. Keep sees First and Actual setting, followed by Later return. The requirement is specified by the investigator."
+        },
+        "mode": "Keep",
+        "claim": "",
+        "kind": "Check",
+        "title": "How many preparations if 3 values can return?",
+        "expected": "Keep · fits · 6 possible messages needed"
+      },
+      "n": 14,
+      "time": "2027-01-01T05:52:42.983Z",
+      "id": "M14",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "With two values, Same at 0 and Different at 1 can both prepare to pass just 0. With three, a later 2 passes only in the latter case. Same allows one return and Different allows two. The six responses require six preparations. That does not give any other part access to them.",
+        "depends": [
+          "M13",
+          "M14"
+        ],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Conclusion",
+        "title": "When the earlier setting survives",
+        "expected": ""
+      },
+      "n": 15,
+      "time": "2027-01-01T05:52:42.985Z",
+      "id": "M15",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation.",
+        "depends": [
+          "M12"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tPath 0\tPath 1\tPath 2\tActual setting\tMistake\tOld second reading\n0 Same then 0\topen\tclosed\tclosed\tSame\tno\t0\n0 Same then 1\topen\tclosed\tclosed\tSame\tyes\t1\n0 Same then 2\topen\tclosed\tclosed\tSame\tyes\t2\n0 Different then 0\tclosed\topen\topen\tDifferent\tyes\t0\n0 Different then 1\tclosed\topen\topen\tDifferent\tno\t1\n0 Different then 2\tclosed\topen\topen\tDifferent\tno\t2\n1 Same then 0\tclosed\topen\tclosed\tSame\tyes\t0\n1 Same then 1\tclosed\topen\tclosed\tSame\tno\t1\n1 Same then 2\tclosed\topen\tclosed\tSame\tyes\t2\n1 Different then 0\topen\tclosed\topen\tDifferent\tno\t0\n1 Different then 1\topen\tclosed\topen\tDifferent\tyes\t1\n1 Different then 2\topen\tclosed\topen\tDifferent\tno\t2\n2 Same then 0\tclosed\tclosed\topen\tSame\tyes\t0\n2 Same then 1\tclosed\tclosed\topen\tSame\tyes\t1\n2 Same then 2\tclosed\tclosed\topen\tSame\tno\t2\n2 Different then 0\topen\topen\tclosed\tDifferent\tno\t0\n2 Different then 1\topen\topen\tclosed\tDifferent\tno\t1\n2 Different then 2\topen\topen\tclosed\tDifferent\tyes\t2",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1",
+                "f2"
+              ],
+              "after": [
+                "f3"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f2"
+            ],
+            "target": "f4",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation."
+        },
+        "mode": "Question",
+        "claim": "",
+        "kind": "Check",
+        "title": "Can two distinct stationary paths reveal which setting was made?",
+        "expected": "Question · conflict · 18 conflicting pairs"
+      },
+      "n": 16,
+      "time": "2027-01-01T05:52:42.987Z",
+      "id": "M16",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation.",
+        "depends": [
+          "M12"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tPath 0\tPath 1\tPath 2\tActual setting\tMistake\tOld second reading\n0 Same then 0\topen\tclosed\tclosed\tSame\tno\t0\n0 Same then 1\topen\tclosed\tclosed\tSame\tyes\t1\n0 Same then 2\topen\tclosed\tclosed\tSame\tyes\t2\n0 Different then 0\tclosed\topen\topen\tDifferent\tyes\t0\n0 Different then 1\tclosed\topen\topen\tDifferent\tno\t1\n0 Different then 2\tclosed\topen\topen\tDifferent\tno\t2\n1 Same then 0\tclosed\topen\tclosed\tSame\tyes\t0\n1 Same then 1\tclosed\topen\tclosed\tSame\tno\t1\n1 Same then 2\tclosed\topen\tclosed\tSame\tyes\t2\n1 Different then 0\topen\tclosed\topen\tDifferent\tno\t0\n1 Different then 1\topen\tclosed\topen\tDifferent\tyes\t1\n1 Different then 2\topen\tclosed\topen\tDifferent\tno\t2\n2 Same then 0\tclosed\tclosed\topen\tSame\tyes\t0\n2 Same then 1\tclosed\tclosed\topen\tSame\tyes\t1\n2 Same then 2\tclosed\tclosed\topen\tSame\tno\t2\n2 Different then 0\topen\topen\tclosed\tDifferent\tno\t0\n2 Different then 1\topen\topen\tclosed\tDifferent\tno\t1\n2 Different then 2\topen\topen\tclosed\tDifferent\tyes\t2",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1",
+                "f2"
+              ],
+              "after": [
+                "f3"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f2",
+              "f3"
+            ],
+            "target": "f4",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation."
+        },
+        "mode": "Question",
+        "claim": "",
+        "kind": "Check",
+        "title": "Can all three stationary paths reveal the earlier setting?",
+        "expected": "Question · fits · 0 conflicting pairs"
+      },
+      "n": 17,
+      "time": "2027-01-01T05:52:42.990Z",
+      "id": "M17",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation.",
+        "depends": [
+          "M12"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tPath 0\tPath 1\tPath 2\tActual setting\tMistake\tOld second reading\n0 Same then 0\topen\tclosed\tclosed\tSame\tno\t0\n0 Same then 1\topen\tclosed\tclosed\tSame\tyes\t1\n0 Same then 2\topen\tclosed\tclosed\tSame\tyes\t2\n0 Different then 0\tclosed\topen\topen\tDifferent\tyes\t0\n0 Different then 1\tclosed\topen\topen\tDifferent\tno\t1\n0 Different then 2\tclosed\topen\topen\tDifferent\tno\t2\n1 Same then 0\tclosed\topen\tclosed\tSame\tyes\t0\n1 Same then 1\tclosed\topen\tclosed\tSame\tno\t1\n1 Same then 2\tclosed\topen\tclosed\tSame\tyes\t2\n1 Different then 0\topen\tclosed\topen\tDifferent\tno\t0\n1 Different then 1\topen\tclosed\topen\tDifferent\tyes\t1\n1 Different then 2\topen\tclosed\topen\tDifferent\tno\t2\n2 Same then 0\tclosed\tclosed\topen\tSame\tyes\t0\n2 Same then 1\tclosed\tclosed\topen\tSame\tyes\t1\n2 Same then 2\tclosed\tclosed\topen\tSame\tno\t2\n2 Different then 0\topen\topen\tclosed\tDifferent\tno\t0\n2 Different then 1\topen\topen\tclosed\tDifferent\tno\t1\n2 Different then 2\topen\topen\tclosed\tDifferent\tyes\t2",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1",
+                "f2"
+              ],
+              "after": [
+                "f3"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f2",
+              "f3"
+            ],
+            "target": "f5",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation."
+        },
+        "mode": "Question",
+        "claim": "",
+        "kind": "Check",
+        "title": "Can those same paths alone reveal a mistake?",
+        "expected": "Question · conflict · 12 conflicting pairs"
+      },
+      "n": 18,
+      "time": "2027-01-01T05:52:42.992Z",
+      "id": "M18",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation.",
+        "depends": [
+          "M12"
+        ],
+        "packet": {
+          "format": "fable-question-1",
+          "case": "custom",
+          "source": "Case\tPath 0\tPath 1\tPath 2\tActual setting\tMistake\tOld second reading\n0 Same then 0\topen\tclosed\tclosed\tSame\tno\t0\n0 Same then 1\topen\tclosed\tclosed\tSame\tyes\t1\n0 Same then 2\topen\tclosed\tclosed\tSame\tyes\t2\n0 Different then 0\tclosed\topen\topen\tDifferent\tyes\t0\n0 Different then 1\tclosed\topen\topen\tDifferent\tno\t1\n0 Different then 2\tclosed\topen\topen\tDifferent\tno\t2\n1 Same then 0\tclosed\topen\tclosed\tSame\tyes\t0\n1 Same then 1\tclosed\topen\tclosed\tSame\tno\t1\n1 Same then 2\tclosed\topen\tclosed\tSame\tyes\t2\n1 Different then 0\topen\tclosed\topen\tDifferent\tno\t0\n1 Different then 1\topen\tclosed\topen\tDifferent\tyes\t1\n1 Different then 2\topen\tclosed\topen\tDifferent\tno\t2\n2 Same then 0\tclosed\tclosed\topen\tSame\tyes\t0\n2 Same then 1\tclosed\tclosed\topen\tSame\tyes\t1\n2 Same then 2\tclosed\tclosed\topen\tSame\tno\t2\n2 Different then 0\topen\topen\tclosed\tDifferent\tno\t0\n2 Different then 1\topen\topen\tclosed\tDifferent\tno\t1\n2 Different then 2\topen\topen\tclosed\tDifferent\tyes\t2",
+          "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+          "question": {
+            "case": "custom",
+            "carry": {
+              "before": [
+                "f1",
+                "f2"
+              ],
+              "after": [
+                "f3"
+              ],
+              "uses": [
+                "f4"
+              ],
+              "budget": 1,
+              "legacy": "",
+              "full": false
+            },
+            "view": [
+              "f1",
+              "f2",
+              "f3",
+              "f6"
+            ],
+            "target": "f5",
+            "hide": [],
+            "skip": [],
+            "withhold": [],
+            "reads": 2,
+            "early": [],
+            "mode": "records"
+          },
+          "note": "Path v opens on Same at v or Different elsewhere. Read only the selected columns. Every other field, including the case label, belongs to the examiner. The 18 cases follow by stipulation."
+        },
+        "mode": "Question",
+        "claim": "",
+        "kind": "Check",
+        "title": "Does a faithful return from that same passage make a difference?",
+        "expected": "Question · fits · 0 conflicting pairs"
+      },
+      "n": 19,
+      "time": "2027-01-01T05:52:42.996Z",
+      "id": "M19",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "With x equal to 0, Different gives closed, open, open whether y was 0 or 1. The same service goes to Different. Only the first case was wrong. Conversely the two-value preparation can stop on all errors while losing which setting it was. A response to a present pattern remains a rival account.",
+        "depends": [
+          "M15",
+          "M16",
+          "M17",
+          "M18",
+          "M19"
+        ],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Conclusion",
+        "title": "Accurate about the setting, silent about its correctness",
+        "expected": ""
+      },
+      "n": 20,
+      "time": "2027-01-01T05:52:42.999Z",
+      "id": "M20",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Separate paper result. The setting persists. One path differs from all the others. Between contacts allow any succession of positions of that exception with at most m moves. One contact reads one fixed site. The next can depend on earlier replies. With three or more sites, 2m + 3 contacts are necessary and sufficient for guaranteed service. Inhibit the last site of each reply kind separately. A fixed order on three sites takes 4m + 3. It matches the shorter bound from m + 3 sites. Full proofs and limits in memory/Study.txt, chapter 4. The worksheet does not check these proofs.",
+        "depends": [
+          "M17"
+        ],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Note",
+        "title": "When places exchange paths",
+        "expected": ""
+      },
+      "n": 21,
+      "time": "2027-01-01T05:52:43.003Z",
+      "id": "M21",
+      "reason": ""
+    },
+    {
+      "action": "add",
+      "item": {
+        "text": "Two separate comparisons both gave Same. Both first values were 0. The two second values could have been 0 then 1 or 1 then 0. The same unpaired lists and same number of errors require different corrections. Examine what could connect the discrepancy to an ongoing effect of the relevant act. A supplied address, matching row or feedback about success could settle it for the designer.",
+        "depends": [
+          "M20",
+          "M21"
+        ],
+        "packet": null,
+        "mode": "",
+        "claim": "",
+        "kind": "Note",
+        "title": "Which setting belonged to the mistaken act?",
+        "expected": ""
+      },
+      "n": 22,
+      "time": "2027-01-01T05:52:43.006Z",
+      "id": "M22",
+      "reason": ""
+    },
+    {
+      "action": "checkpoint",
+      "step": {
+        "title": "Which earlier occurrence is affected?",
+        "last": "Separated the actual comparison from its correctness. Reopen M13–M19 for the six new checks. See Study.txt for the separate arguments about change during inspection.",
+        "next": "Use the two Same acts in M22. Seek a surviving physical dependency and try to exchange which act was mistaken while preserving the input to a proposed recipient. No new Ada trial.",
+        "why": "The earlier proof gives one continuing setting. Even perfect recovery of that setting need not identify its source among several occurrences.",
+        "depends": [
+          "M22"
+        ]
+      },
+      "n": 23,
+      "time": "2027-01-01T05:52:43.009Z"
+    }
+  ]
+}

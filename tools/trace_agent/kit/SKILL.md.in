@@ -1,0 +1,94 @@
+---
+name: trace-reasoning
+description: Use the offline Trace engine for finite comparisons and linked project memory. Check what information can suffice, preserve the assumptions, and flag dependent conclusions when a premise changes.
+---
+
+# Trace for a GPT agent
+
+Read [HANDOVER.md](HANDOVER.md) first. Run commands in this directory. Replace `node trace.cjs` by `python3 -B trace_agent.py` when needed for supplied comparisons. Check [EDITION.md](EDITION.md) for differences.
+
+## Decide what to compare
+
+State the recipient, the moment, the admissible alternatives and what failure would look like. Include a serious rival. Keep the requested result separate from any field that would give it away. Distinguish a designer's grant from an operation of a machine and from an investigator's later inference. Name the groupings, channel names, timing and direction of use already supplied.
+
+Use a finite table only when the alternatives bear on the claim. An automatic conflict is a logical consequence under stated premises. Evidence that a person or machine noticed a problem, invented an explanation or used a particular route requires a separate argument. If the question cannot be decided from the information, report the limitation.
+
+## Compare
+
+~~~sh
+node trace.cjs make examples/repeat.txt examples/roles.json my-question.json
+node trace.cjs run my-question.json Question
+node trace.cjs run examples/plan.json Plan
+node trace.cjs run my-question.json Keep
+node trace.cjs detail my-question.json Keep
+~~~
+
+A table has a heading, 2–144 complete rows, one label column and 2–10 fields. Use tabs or vertical bars consistently. The label is never an input. The first other field is f1. The limits are 30,000 characters in the table and 120 per cell. A regular table treats every cell as literal text.
+
+**Question** checks whether a single answer is possible for each combination of visible fields. Inspect a conflict's two rows. A fit covers only the selected cases. An empty roles object `{}` makes every field except the last visible and uses the last as target. To change that grant use a file like this.
+
+~~~json
+{"view":["f1","f2"],"target":"f4","reads":2,"early":["f1"]}
+~~~
+
+**Plan** asks if the result can be obtained by successive consultations. Set reads to 1–3. Fields marked early are available only on the first consultation. Fixed and adaptive give two kinds of procedures. Blocked means the permitted consultations cannot do the job. Inspect the returned choices or blocking branches.
+
+**Keep** asks how many distinct messages a sender must be able to give before later inputs or a requested use are known. These field roles are independent of view and target. Set them explicitly. Assign each field to at most one role.
+
+~~~json
+{"carry":{"before":["f1"],"after":["f2"],"uses":["f4"],"legacy":"","budget":1,"full":false}}
+~~~
+
+The sender gets the earlier fields. A later reader gets the message and can consult up to budget later fields, 0–3. List 1–3 required outputs. Each use can have its own procedure. The optional legacy field names a proposed earlier message. Counts are message alternatives. An impossible result can mean even a complete account of earlier inputs cannot suffice. The general search for unequal later alternatives is limited to nine earlier types and six later fields. The common-set calculation can go further. Treat limit, open, empty, masked and unavailable as unresolved.
+
+Use skip for zero-based row indices and hide for cells such as `"0.f1"`. Excluded and hidden data remain in a saved question. Preserve the original and record why anything was excluded.
+
+## Other worksheets
+
+~~~sh
+node trace.cjs writes 0101 -000
+node trace.cjs starts 2 2 0 1
+node trace.cjs blanks examples/unknowns.txt '?a' '?b'
+~~~
+
+- Writes takes incoming digits and successive stored values. A dash means empty. A change can write the value just left. The sample permits last writes at 2 and 4. Positions start at one.
+- Starts takes n, k, a and b. It asks if a function on n values can send a to 0 and b to 1 after k applications. Add `--stages` to vary the rule at each stage.
+- Blanks examines one deterministic rule with recurring unknowns. Use the last column for replies. Write ranges after a blank line. The sample has 16 assignments and two that work. The separate command `unrestricted` allows new values. An absent range under ordinary rules stays unknown.
+
+Keep worksheet inputs and scope in a Note if relevant. Automatic project checks replay Question, Plan and Keep, plus registered archive checks on Node.
+
+## Keep the project usable
+
+~~~sh
+node trace.cjs new "My inquiry" project.json
+node trace.cjs check memory/Ada.json
+node trace.cjs status memory/Ada.json
+node trace.cjs find memory/Ada.json setting
+node trace.cjs impact memory/Ada.json M2
+node trace.cjs question memory/Ada.json M2 saved.json
+node trace.cjs apply memory/Ada.json examples/flag-copy.json flagged.json
+node trace.cjs check flagged.json
+~~~
+
+The final command intentionally returns exit code 2. M2, M5 and M10 are flagged on the copy. A flag calls for examination. It never automatically rejects a conclusion. Code 1 means an input or command error. A valid comparison giving a conflict returns 0.
+
+**For your own edits** run `stamp project.json`. Keep the returned at and source values. Fill the actions list in a separate JSON file. Use `apply project.json edits.json next.json`. The program checks the input revision, appends events, calculates saved checks and refuses to overwrite an existing file. Use one writer per copy.
+
+The [working sample](examples/save_work.py) stores a question, attaches a conclusion and records a stopping point. Try `python3 -B examples/save_work.py research.json`. The equivalent [Node example](examples/save_work.cjs) runs with `node examples/save_work.cjs research.json`. Use a fresh file name each time.
+
+- An add action takes an item with kind, title, text and a list of earlier IDs in depends. Kinds are Note, Conclusion, Clarification, Check and, with Node, Fable check. For Check supply packet and mode. For Fable check supply a registered claim ID from cases. Each ID is M followed by the event number.
+- A revise action takes id, a complete item of the same kind and a reason. Use it to replace a question. It flags linked uses even if the summary still agrees. A separate new entry leaves the old one intact.
+- To flag or resolve, supply id and reason. Review flagged premises before their uses. A calculation still in disagreement cannot be cleared by a note. To replace an entry, supply id, by and reason. Keep the earlier result and explain what survives.
+- A checkpoint or pause takes a step containing title, last, next, why and depends. Pause sets the current stopping point aside. Resume takes a reason and restores it. A proposed next step never supplies authority for an experiment.
+
+Example actions for a new project can be added to the output of stamp.
+
+~~~json
+[
+  {"action":"add","item":{"kind":"Clarification","title":"Scope","text":"One later reading is available."}},
+  {"action":"add","item":{"kind":"Conclusion","title":"Check access","text":"Reconsider if the later reading can be lost.","depends":["M1"]}},
+  {"action":"checkpoint","step":{"title":"Earlier information","last":"Recorded the premise.","next":"Check what remains if the later reading is absent.","why":"The recipient may have less access.","depends":["M2"]}}
+]
+~~~
+
+A replay checks the saved table and registered result summary. It does not watch other files, infer links or evaluate prose. When check discovers new warnings, give it an additional unused output path to preserve them before editing. Follow each dependency. The project holds up to 160 entries, 600 events, 24 pauses and 6 MB of compact JSON. Earlier versions remain in history. Return the new file to the user. Keep private materials and agent dialogue out of it.

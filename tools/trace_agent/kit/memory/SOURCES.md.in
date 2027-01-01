@@ -1,0 +1,30 @@
+# Sources of the saved Ada example
+
+This is a small, editable portable project. The full repository's private notebooks, running work, and other agents' histories are excluded.
+
+## Supplied table
+
+M1–M5 concern [six stipulated cases](../examples/repeat.txt). Give a single part one of three earlier preparations and either of two current readings. Its act is required exactly on an immediate repeat. Empty means no prior setting. We posit separate contacts. We have not explained the origin of those contacts by writing the table.
+
+M2 examines only the setting afterwards. M3 uses different access. A sender sees the prior setting and a recipient receives one later value. M4 gives a recipient up to two successive consultations. M5 is a mathematical interpretation. The program can check the inputs and three comparisons. It cannot check the argument in M5 by reading its prose.
+
+## Earlier records
+
+M6–M9 use [the four edited copies](../examples/clicks.txt) from the January 1 public research checkout at 6db32fc. The paths below are relative to Semantics-Philosophy-Constructs. Only the selected comparison travels with this memory.
+
+- In `experiments/what-changed/evidence/records/use.json`, take `short.examples.A`, then `saved.cross` and `replay.cross`. Keep either `keep` or `clear` for both `earlier_indications` and `recording`. The right-hand entry of `now` contains 35, 1, 2 and the comparison reported. All four restored right-hand responses are level.
+- `experiments/what-changed/evidence/use.py` lines 43–78 describes the interventions on both sides. `listener.py` lines 92–121 reads an earlier value before overwriting it. The later setting of 2 is a deduction from that assignment. It is not an independent measurement.
+- With the indications present the saved receiver reports level. With them cleared it reports first, regardless of the recording edit. For the reconstructing receiver reversing which source is cleared reverses the dependence. The edit names belong to the examiner. They are never offered as inputs to Ada.
+- M10 also refers to `experiments/occasions/evidence/messages.csv`, rows 9–15 including the header. Fresh and Copy each give 0, 0, 1. The previous low count at the rise is 2 in both. A sample taken and lost gives 0, 1 with a count of 1.
+
+An earlier example can be opened as memory/Ada.json. It is the first eleven events of the continued project. A replay checks the supplied worksheets. It does not poll the original files. This distinction also applies to the 68 archived checks in the Node edition.
+
+## The continued Ada project
+
+[Ada-comparisons.json](Ada-comparisons.json) includes M1–M10 from the original file unchanged and its earlier stopping point at event 11. The second checkpoint is event 23. Read [Study.txt](Study.txt) for the deductions that go beyond these tables.
+
+- M12–M15 draw on chapter 3. The investigator supplies every earlier x, actual two-way setting and later y. The earlier message cannot use y separately. Let y pass exactly when the setting agrees with the relation between x and y. The two tables have eight and eighteen rows.
+- M16–M19 supply every three-value case with a stationary arrangement. Same opens the path for x alone. Different reverses every path. A mismatch is determined relative to the original readings. M16 and M18 should show conflicts. Those are the expected answers.
+- M20 is an interpretation of these checks. Chapter 4 and M21 consider motion. This is a separate deduction outside the checks. M22 and chapter 1 section 7 separate two earlier acts. The proposed use has not been tested.
+
+Use the copy of a saved question to inspect the roles, all supplied rows and which rows coincide. For example, run `node trace.cjs question memory/Ada-comparisons.json M14 ternary.json`, then `node trace.cjs run ternary.json Keep`. Choose a fresh output name. Substitute the Python command from [HANDOVER.md](../HANDOVER.md) as needed.
