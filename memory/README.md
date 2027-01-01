@@ -4,21 +4,21 @@
 
 **Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)
 
-Latest recorded in this copy · [activity-and-service-reported](checkpoints/activity-and-service-reported.json)
+Latest recorded in this copy · [order-access-reported](checkpoints/order-access-reported.json)
 
-## which-completion
+## timely-uptake
 
-**Which of two earlier comparisons at the same place supplied this continuing activity?** · proposed
+**When can the order of local contacts tell a part which earlier act came first?** · proposed
 
-A continuing site identified an act only because it operated once. Even service of the right setting is silent about the particular completion when two settings agree.
+The pulse construction ties order at the source to order of acceptance at each activity and then ties acceptance to the time a signal affects another activity. Even one late signal can imitate another order. A correct reading of every local state may still be wrong about the acts.
 
-**Last checked** — The two-site service gate, the earlier common supply and case 0589 separate equal readings, which source contributed, and what a later part could use. The new square starts with one act per place. Repeating a delivery and completing a second act need separate treatment.
+**Last checked** — In the three-site cycle A,B,C with the pulse from A to B late can give exactly 1,1,2, as if B,A,C were timely. The two orders call for different first service. Earlier work on anonymous arrivals and durations and case 0589 constrain a new proposal.
 
-**Next** — Audit the question on paper first. At one site two distinct completed acts have the same readings and setting. Keep two independently driven activities in use. Exchange which one took the first act. Require a later operation at the activity supplied by the first completion. Check case 0589, copies on alternate exits and the common supply before proposing any new test. No experiment.
+**Next** — Audit the question on paper first. Specify whether the distinction concerns completion, acceptance or a later effect. Check which ordering could reach a recipient without relying on the examiner's clock. Search earlier timing, delivery and repeated-contact work before proposing any new comparison. No experiment.
 
-**What would change this** — First rule out a copied delivery. Compare a maintained connection and a later reconstruction. Do not let a dedicated wheel, labelled order, a unique reading or the order of starting the loads supply the answer. Vary availability of the act separately from power and delivery time. Look for identical full received histories requiring disjoint commands, allowing the same pulse at different local gates.
+**What would change this** — Hold the received histories fixed when varying source order or delay. Count every allowed later contact and prepared local response. Separate the arrival of an instruction from the time it takes effect and from a copy made at that moment. An apparent solution that already enforces the required order needs a statement of what supplied that constraint.
 
-Review if these change — [which-activity](studies.md#which-activity), [command-and-stop](studies.md#command-and-stop), [after-a-wrong-stop](studies.md#after-a-wrong-stop), [source-repetition](studies.md#source-repetition), [late-reading](studies.md#late-reading), [after-shared-use](studies.md#after-shared-use), [affected-activity](README.md#affected-activity), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [which-activity](../reports/which-activity/README.md) · [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [a-copy-or-a-repeat.md](../papers/a-copy-or-a-repeat.md) · [after-shared-use.md](../papers/after-shared-use.md) · [prepared.csv](../experiments/late-reading/evidence/records/prepared.csv)
+Review if these change — [first-and-order](studies.md#first-and-order), [contact-again](studies.md#contact-again), [direct-pulses](studies.md#direct-pulses), [which-completion](README.md#which-completion), [command-and-stop](studies.md#command-and-stop), [late-reading](studies.md#late-reading), [anonymous-reports](studies.md#anonymous-reports), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [which-completion](../reports/which-completion/README.md) · [who-has-to-reach-whom.md](../papers/who-has-to-reach-whom.md) · [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [another-contact-with-the-same-place.md](../papers/another-contact-with-the-same-place.md) · [which-completion.md](../agenda/which-completion.md) · [prepared.csv](../experiments/late-reading/evidence/records/prepared.csv)
 
 ## Before continuing
 
@@ -376,6 +376,9 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [right-stop-left-open](checkpoints/right-stop-left-open.json) → [which-completion](README.md#which-completion). The common switch defeated the proposed two-activity comparison. New deductions separate the site of an interruption, the setting available for later service and the effects of wrong delivery. Which completion of two at a reused site supplied the continuing work is still proposed. No new trial.
 - [activity-and-service-checked](checkpoints/activity-and-service-checked.json) → [which-completion](README.md#which-completion). Reviewed the four paper comparisons and the repeated-act question. The agenda adds one navigation entry. The earlier repeat reader still matches both issued files exactly. Compared the live index to the published edition. All 125 old entries, 15 cases, rules, source checks and reviewer logic are intact. Existing contact, timing, colour, survey and criticism plans keep their own conditions. A mathematical construction using shared timing gives no new alignment to a prior receiver.
 - [activity-and-service-reported](checkpoints/activity-and-service-reported.json) → [which-completion](README.md#which-completion). Communicated why the two-activity proposal allowed a common switch, which distinctions a later service can recover, what remained stable after wrong delivery and why reusing a site reopens the question about the act.
+- [order-after-contact](checkpoints/order-after-contact.json) → [timely-uptake](README.md#timely-uptake). Remembering the last of two destinations was sufficient. Going to three separated that shortcut. In the reversible family with every common start admitted, exact first service forces the order to survive. The available readings and uses can still differ. Local pulses separate receipt and timing. No new trial.
+- [order-access-checked](checkpoints/order-access-checked.json) → [timely-uptake](README.md#timely-uptake). Reviewed the three new arguments, terms of contact and the late pulse. Navigation, cross-links and the addition of the second offline study leave earlier sources, cases and rules intact. Old reader editions reproduce. The published 125 study entries are unchanged. The question of local timing is open. It supplies no new timer, observation or result to an earlier participant. The earlier question about relative contact at the point of use remains a separate line. Existing conditions for alignment, colour, criticism and the survey stand.
+- [order-access-reported](checkpoints/order-access-reported.json) → [timely-uptake](README.md#timely-uptake). Communicated the last-destination shortcut, the difference between a retained order and the accessible readings, the two possible futures of a hidden pair and the dependence on timing. The proposed interventions have not run.
 
 ## survey
 
@@ -960,5 +963,11 @@ Review if these change — [trace-revision](README.md#trace-revision), [register
 **Completed** · Which earlier activity should be interrupted when a discrepancy occurs?. The paper account identifies the common instruction left open by the old proposal, a moving square with six arrangements, the cost of updating, service through other contacts and a common expenditure that retains information even after every interruption is wrongly directed.
 
 Review if these change — [actual-comparison](studies.md#actual-comparison), [moving-memory](studies.md#moving-memory), [source-repetition](studies.md#source-repetition), [qualifying-ages](studies.md#qualifying-ages), [fresh-uptake](README.md#fresh-uptake), [shared-registration](studies.md#shared-registration), [after-shared-use](studies.md#after-shared-use), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [using-a-repeat](../reports/using-a-repeat/README.md) · [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [observing-moving-memory.md](../papers/observing-moving-memory.md) · [records.md](../reports/using-a-repeat/records.md)
+
+## which-completion
+
+**Completed** · Which of two earlier comparisons at the same place supplied this continuing activity?. A later recipient can use the first of three identical acts without sensing the other pair's order. The complete array carries that order in the reversible family. Repeated ordinary operations can expose it or fail forever across different starts. A suitable fixed schedule of controlled fresh acceptances reveals the order and restores just the local memories. In a separate construction one directed connection per pair suffices with timely delivery.
+
+Review if these change — [which-activity](studies.md#which-activity), [command-and-stop](studies.md#command-and-stop), [after-a-wrong-stop](studies.md#after-a-wrong-stop), [source-repetition](studies.md#source-repetition), [late-reading](studies.md#late-reading), [after-shared-use](studies.md#after-shared-use), [affected-activity](README.md#affected-activity), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [which-activity](../reports/which-activity/README.md) · [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [a-copy-or-a-repeat.md](../papers/a-copy-or-a-repeat.md) · [after-shared-use.md](../papers/after-shared-use.md) · [prepared.csv](../experiments/late-reading/evidence/records/prepared.csv)
 
 *Generated from the [working records](guide.md). Change the records first.*

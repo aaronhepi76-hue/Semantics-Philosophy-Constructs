@@ -1,0 +1,14 @@
+{
+  "id": "order-access-reported",
+  "parents": [
+    "order-access-checked"
+  ],
+  "action": "tell",
+  "note": "Communicated the last-destination shortcut, the difference between a retained order and the accessible readings, the two possible futures of a hidden pair and the dependence on timing. The proposed interventions have not run.",
+  "focus": "timely-uptake",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "order-and-access"
+  ]
+}

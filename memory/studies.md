@@ -138,6 +138,9 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Which activity should stop?](#which-activity)
 - [How much of a route can disappear?](#route-classes)
 - [What survives when every stop is wrong?](#after-a-wrong-stop)
+- [When identifying the first leaves the whole order available](#first-and-order)
+- [What can another contact with the same place reveal?](#contact-again)
+- [Who has to reach whom to preserve the first use?](#direct-pulses)
 
 ## sensor-limits
 
@@ -1428,5 +1431,35 @@ all stops wrong · common supply · parity of expenditure · veto · response to
 When the two costs are one unit for a returned 1 and one for a veto, even arbitrary permutations of binary returns preserve enough for service of one missing comparison. With every content possible, the classes of gates that respond to exactly the same changes determine both single-gate requirements and how much delivery information must survive for later service. Restricting combinations of contents changes the guarantee.
 
 Review if these change — [actual-comparison](studies.md#actual-comparison), [agreement-without-values](studies.md#agreement-without-values), [after-shared-use](studies.md#after-shared-use), [which-activity](studies.md#which-activity), [route-classes](studies.md#route-classes). [what-survives-a-wrong-stop.md](../papers/what-survives-a-wrong-stop.md) · [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [which-activity.md](../agenda/which-activity.md) · [which-activity](../reports/which-activity/README.md)
+
+## first-and-order
+
+**When identifying the first leaves the whole order available**
+
+same place twice · two completions at one site · first recipient · first service · last destination shortcut · two acts at one place · three activities · first comparison · which completion
+
+With two destinations the last identifies the first by exclusion. For any number with a common unknown start, identical reversible operations at all activities on each completion and every order possible, exact first service from the final array forces the order and starting state to survive. No individual local state rules out any rank. The full array needs at least n + 1 states per site, and this suffices.
+
+Review if these change — [which-activity](studies.md#which-activity), [actual-comparison](studies.md#actual-comparison), [source-repetition](studies.md#source-repetition), [surviving-order](studies.md#surviving-order), [after-shared-use](studies.md#after-shared-use). [which-completion](../reports/which-completion/README.md) · [which-completion.md](../agenda/which-completion.md) · [first-and-all-the-others.md](../papers/first-and-all-the-others.md) · [Read.html](../reports/which-completion/Read.html) · [Read.txt](../reports/which-completion/Read.txt) · [read_completion.py](../tools/read_completion.py)
+
+## contact-again
+
+**What can another contact with the same place reveal?**
+
+one bit at each site · same sense again · hidden last pair · one exceptional bit · unlimited ordinary contacts · two possible futures · fresh acceptance · a restored schedule · last two in doubt
+
+In the reversible common-start family with at least three activities the first service using one bit per site requires local capacity divisible by 2 raised to n minus one. At the smallest size, ordinary changes and renewed contact expose the entire order. At larger sizes the final pair can stay hidden forever across different starts. Permitting controlled repeated deliveries and retained replies gives one schedule exposing the order and restoring the local memories.
+
+Review if these change — [first-and-order](studies.md#first-and-order), [memory-as-environment](studies.md#memory-as-environment), [successive-access](studies.md#successive-access), [surviving-effect](studies.md#surviving-effect). [another-contact-with-the-same-place.md](../papers/another-contact-with-the-same-place.md) · [two-continuations.md](../papers/two-continuations.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md) · [which-completion](../reports/which-completion/README.md) · [which-completion.md](../agenda/which-completion.md)
+
+## direct-pulses
+
+**Who has to reach whom to preserve the first use?**
+
+one neighbour · cycle of three · one pulse per pair · timely contact · late signal · delay a single pulse · no relays · which event sent the pulse · actual uptake
+
+With fixed outgoing pulses on uptake, no relays and all earlier pulses reaching each recipient before it accepts, some finite reversible local design preserves first service exactly when each pair has at least one directed link. The construction can preserve every rank with no sender marks. In a three-site cycle delaying one pulse makes A then B then C look exactly like B then A then C.
+
+Review if these change — [first-and-order](studies.md#first-and-order), [command-and-stop](studies.md#command-and-stop), [late-reading](studies.md#late-reading), [complete-deliveries](studies.md#complete-deliveries). [who-has-to-reach-whom.md](../papers/who-has-to-reach-whom.md) · [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [which-completion](../reports/which-completion/README.md) · [which-completion.md](../agenda/which-completion.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

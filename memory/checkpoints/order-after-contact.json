@@ -1,0 +1,45 @@
+{
+  "id": "order-after-contact",
+  "parents": [
+    "activity-and-service-reported"
+  ],
+  "action": "advance",
+  "focus": "timely-uptake",
+  "note": "Remembering the last of two destinations was sufficient. Going to three separated that shortcut. In the reversible family with every common start admitted, exact first service forces the order to survive. The available readings and uses can still differ. Local pulses separate receipt and timing. No new trial.",
+  "returns": [],
+  "told": [],
+  "updates": {
+    "which-completion": {
+      "state": "done",
+      "last": "A later recipient can use the first of three identical acts without sensing the other pair's order. The complete array carries that order in the reversible family. Repeated ordinary operations can expose it or fail forever across different starts. A suitable fixed schedule of controlled fresh acceptances reveals the order and restores just the local memories. In a separate construction one directed connection per pair suffices with timely delivery.",
+      "next": "Keep the earlier limitation on copies and the question of which event matters. An early pulse from the selector can be separated from a pulse upon acceptance if they reach the receiving site on different sides of that site's own acceptance. See the late arrival and the one-arrow case. No test has run."
+    },
+    "timely-uptake": {
+      "title": "When can the order of local contacts tell a part which earlier act came first?",
+      "state": "proposed",
+      "why": "The pulse construction ties order at the source to order of acceptance at each activity and then ties acceptance to the time a signal affects another activity. Even one late signal can imitate another order. A correct reading of every local state may still be wrong about the acts.",
+      "last": "In the three-site cycle A,B,C with the pulse from A to B late can give exactly 1,1,2, as if B,A,C were timely. The two orders call for different first service. Earlier work on anonymous arrivals and durations and case 0589 constrain a new proposal.",
+      "next": "Audit the question on paper first. Specify whether the distinction concerns completion, acceptance or a later effect. Check which ordering could reach a recipient without relying on the examiner's clock. Search earlier timing, delivery and repeated-contact work before proposing any new comparison. No experiment.",
+      "test": "Hold the received histories fixed when varying source order or delay. Count every allowed later contact and prepared local response. Separate the arrival of an instruction from the time it takes effect and from a copy made at that moment. An apparent solution that already enforces the required order needs a statement of what supplied that constraint.",
+      "depends": [
+        "first-and-order",
+        "contact-again",
+        "direct-pulses",
+        "which-completion",
+        "command-and-stop",
+        "late-reading",
+        "anonymous-reports",
+        "roles",
+        "circularity"
+      ],
+      "refs": [
+        "reports/which-completion/README.md",
+        "papers/who-has-to-reach-whom.md",
+        "papers/what-the-gate-receives.md",
+        "papers/another-contact-with-the-same-place.md",
+        "agenda/which-completion.md",
+        "experiments/late-reading/evidence/records/prepared.csv"
+      ]
+    }
+  }
+}

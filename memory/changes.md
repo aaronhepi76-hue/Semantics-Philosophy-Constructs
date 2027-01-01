@@ -105,6 +105,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Where do the two click receivers diverge?](#comparison-citations)
 - [Which copy carries the checked source lines?](#comparison-shelf)
 - [The right interruption, the earlier setting and the particular act can come apart](#service-and-setting)
+- [Using the first can require the whole order to survive, even if a later observation cannot distinguish the rest](#order-and-access)
 
 ## level
 
@@ -1519,5 +1520,19 @@ Review if these change — [trace-instrument](studies.md#trace-instrument), [com
 **Keep** — The single-comparison and earlier plate results stand. No new Ada trials or independent changes to gates were run. The inquiry supplies the gates and uses. It establishes no self-recognition or criticism. The local index now covers 129 studies. The public GPT release is frozen at its earlier 125 studies. The 15 examples and the comparison rules are unchanged.
 
 Review if these change — [after-a-wrong-stop](studies.md#after-a-wrong-stop), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [command-and-stop](studies.md#command-and-stop), [comparison-citations](changes.md#comparison-citations), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reader-links](changes.md#reader-links), [repeat-use](studies.md#repeat-use), [route-classes](studies.md#route-classes), [setting-and-correctness](changes.md#setting-and-correctness), [shutter](README.md#shutter), [stage](clarifications.md#stage), [trace-instrument](studies.md#trace-instrument), [where-entered](README.md#where-entered), [which-activity](studies.md#which-activity), [which-completion](README.md#which-completion). [which-activity](../reports/which-activity/README.md) · [what-survives-a-wrong-stop.md](../papers/what-survives-a-wrong-stop.md) · [stopping-without-the-setting.md](../papers/stopping-without-the-setting.md) · [what-the-gate-receives.md](../papers/what-the-gate-receives.md) · [how-much-of-the-route.md](../papers/how-much-of-the-route.md) · [which-activity.md](../agenda/which-activity.md)
+
+## order-and-access
+
+**Using the first can require the whole order to survive, even if a later observation cannot distinguish the rest** · qualified
+
+**Earlier** — Two completed comparisons with equal results at one site were to supply two continuing activities. Exchanging their destinations while acting on the first seemed sufficient to investigate a remnant of that transfer.
+
+**Current reading** — The last destination alone identifies the first of two. Three permit a fixed last and an exchanged first. Under identical reversible operations at every completion and all orders from every common start, exact first service from the final array forces it to preserve the entire order. What a later part can obtain depends on its contacts. With direct pulses instead, the timing at each receiver matters.
+
+**Why** — A coincidence of final states at two later turns would also occur at the first and another turn from a shifted start. Yet a single binary reading per site can leave every order of the other recipients open. Further ordinary changes can miss the last pair indefinitely across different starts. Controlled fresh deliveries and retained replies suffice to expose it. One late pulse in the separate three-site cycle can imitate exchanging the first two recipients.
+
+**Keep** — The previous results on settings, motion and the common supply stand. The proposals specify the operations and control of access. No new experiment, self-recognition or invented schedule follows. The local index contains 132 studies. The public GPT release remains at 125, with the earlier 15 examples and rules unchanged.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [comparison-citations](changes.md#comparison-citations), [conditional-combinations](changes.md#conditional-combinations), [contact-again](studies.md#contact-again), [direct-pulses](studies.md#direct-pulses), [duration-link](changes.md#duration-link), [first-and-order](studies.md#first-and-order), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reader-links](changes.md#reader-links), [repeat-use](studies.md#repeat-use), [shutter](README.md#shutter), [stage](clarifications.md#stage), [timely-uptake](README.md#timely-uptake), [trace-instrument](studies.md#trace-instrument), [where-entered](README.md#where-entered). [which-completion](../reports/which-completion/README.md) · [first-and-all-the-others.md](../papers/first-and-all-the-others.md) · [another-contact-with-the-same-place.md](../papers/another-contact-with-the-same-place.md) · [who-has-to-reach-whom.md](../papers/who-has-to-reach-whom.md) · [which-completion.md](../agenda/which-completion.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
