@@ -1,0 +1,14 @@
+{
+  "id": "comparison-shelf-reported",
+  "parents": [
+    "comparison-shelf-checked"
+  ],
+  "action": "tell",
+  "note": "Reported the corrected copy within the earlier account and verified the remainder is identical.",
+  "focus": "affected-activity",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "comparison-shelf"
+  ]
+}

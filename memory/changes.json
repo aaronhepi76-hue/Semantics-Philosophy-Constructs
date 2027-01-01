@@ -3133,5 +3133,21 @@
       "tools/trace_agent/kit/memory/SOURCES.md.in",
       "experiments/what-changed/evidence/listener.py"
     ]
+  },
+  "comparison-shelf": {
+    "title": "Which copy carries the checked source lines?",
+    "kind": "qualified",
+    "before": "The earlier illustrated account embeds a collection of source texts. Its internal copy of the recent click study still contained the earlier source line links.",
+    "now": "The embedded records match the corrected study, including printed line ranges. The click comparison occupies lines 92 to 119 of the listener.",
+    "why": "The independent build compares every embedded text. Replacing only the earlier copy of the records with the corrected text gives the exact new edition.",
+    "survives": "Every other part of the illustrated account is byte-for-byte unchanged. The reported cases, proofs, review definitions, access rules and next question are unaffected.",
+    "depends": [
+      "trace-instrument",
+      "comparison-citations"
+    ],
+    "refs": [
+      "tools/ada_trace/book.py",
+      "reports/using-a-repeat/records.md"
+    ]
   }
 }

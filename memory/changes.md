@@ -103,6 +103,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which comparisons can be opened directly?](#reader-links)
 - [The earlier setting, the fact of a mistake and the activity affected can separate](#setting-and-correctness)
 - [Where do the two click receivers diverge?](#comparison-citations)
+- [Which copy carries the checked source lines?](#comparison-shelf)
 
 ## level
 
@@ -1489,5 +1490,19 @@ Review if these change — [actual-comparison](studies.md#actual-comparison), [a
 **Keep** — Only references and line presentation changed. The two recorded comparisons, the model assumptions and the bounds on sequential inspection remain as stated.
 
 Review if these change — [affected-activity](README.md#affected-activity), [setting-and-correctness](changes.md#setting-and-correctness), [repeat-use](studies.md#repeat-use), [moving-memory](studies.md#moving-memory). [records.md](../reports/using-a-repeat/records.md) · [read_repeat.py](../tools/read_repeat.py) · [SOURCES.md.in](../tools/trace_agent/kit/memory/SOURCES.md.in) · [listener.py](../experiments/what-changed/evidence/listener.py)
+
+## comparison-shelf
+
+**Which copy carries the checked source lines?** · qualified
+
+**Earlier** — The earlier illustrated account embeds a collection of source texts. Its internal copy of the recent click study still contained the earlier source line links.
+
+**Current reading** — The embedded records match the corrected study, including printed line ranges. The click comparison occupies lines 92 to 119 of the listener.
+
+**Why** — The independent build compares every embedded text. Replacing only the earlier copy of the records with the corrected text gives the exact new edition.
+
+**Keep** — Every other part of the illustrated account is byte-for-byte unchanged. The reported cases, proofs, review definitions, access rules and next question are unaffected.
+
+Review if these change — [trace-instrument](studies.md#trace-instrument), [comparison-citations](changes.md#comparison-citations). [book.py](../tools/ada_trace/book.py) · [records.md](../reports/using-a-repeat/records.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

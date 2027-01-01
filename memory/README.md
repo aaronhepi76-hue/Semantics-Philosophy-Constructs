@@ -4,7 +4,7 @@
 
 **Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)
 
-Latest recorded in this copy · [comparison-and-sources-communicated](checkpoints/comparison-and-sources-communicated.json)
+Latest recorded in this copy · [comparison-shelf-reported](checkpoints/comparison-shelf-reported.json)
 
 ## affected-activity
 
@@ -371,6 +371,8 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [comparison-and-access-reviewed](checkpoints/comparison-and-access-reviewed.json) → [affected-activity](README.md#affected-activity). Compared the delivered, retained and consulted contents. The click and plate evidence supports separate claims. The three-site proof permits all positions and gaps, and the proposed two-activity comparison still has a direct rival. The public index gained five studies. Original cases, earlier index entries, matching rules, archive sources and review definitions are identical. The navigation edits change no earlier question. No new result on relative order, intervals, colour, explanation or the waiting survey.
 - [earlier-sources-checked](checkpoints/earlier-sources-checked.json) → [affected-activity](README.md#affected-activity). Inspected the previous-value read and the immediately following assignment. Checked the eleven printed ranges and their source files. All recorded results and the proposed two-activity distinction continue unchanged.
 - [comparison-and-sources-communicated](checkpoints/comparison-and-sources-communicated.json) → [affected-activity](README.md#affected-activity). Reported the older plate result, the separation of service from accuracy, the role of the permitted moves, the limits on the proposed next step and the citation repair.
+- [comparison-shelf-checked](checkpoints/comparison-shelf-checked.json) → [affected-activity](README.md#affected-activity). Verified the exact replacement of the corrected source text in the older illustrated edition. All remaining bytes agree. Keep the two-activity question unchanged.
+- [comparison-shelf-reported](checkpoints/comparison-shelf-reported.json) → [affected-activity](README.md#affected-activity). Reported the corrected copy within the earlier account and verified the remainder is identical.
 
 ## survey
 
