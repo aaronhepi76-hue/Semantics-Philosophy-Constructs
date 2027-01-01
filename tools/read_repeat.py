@@ -96,6 +96,12 @@ MOVES = """
 
 def archived(path):
     """Expose the primary examples used and name any extract explicitly."""
+    if (path.parent == ROOT/'experiments/late-reading/evidence/records'
+            and path.name in {'outside.csv','signals.csv','prepared.csv'}):
+        lines = path.read_text(encoding='utf-8').splitlines(keepends=True)
+        selected = [line for line in lines[1:] if line.startswith('0589,')]
+        assert len(selected) == (3 if path.name == 'prepared.csv' else 1)
+        return 'Extract · Header and all entries for 0589', lines[0] + ''.join(selected)
     if path.name == 'probes.jsonl.gz':
         with gzip.open(path, 'rt', encoding='utf-8') as f:
             return 'Extract · First two lines, decompressed', f.readline()+f.readline()
@@ -110,10 +116,11 @@ def archived(path):
     return 'Source file', path.read_text()
 
 
-def build():
+def build_edition(folder, chapters, heading, styles, figures):
+    """Compile a January 1 edition. All cross-references and figures stay offline."""
     plain, toc, bodies = [], [], []
     refs = {}
-    for n, (src, (key, label)) in enumerate(ITEMS.items(), 1):
+    for n, (src, (key, label)) in enumerate(chapters.items(), 1):
         md = re.sub(r'^(?:1 January 2027 · |\[Offline edition\]).*\n', '', src.read_text(), flags=re.M)
         title = md.splitlines()[0][2:]
         md = md.split('\n', 1)[1].strip()+'\n'
@@ -132,8 +139,11 @@ def build():
             path = (src.parent/unquote(target.path)).resolve() if target.path else src
             name = path.relative_to(ROOT).as_posix()
             assert path.is_file() and not path.is_symlink(), name
-            if path in ITEMS:
-                dest = ITEMS[path][0]+('-'+unquote(target.fragment) if target.fragment else '')
+            if not target.path and target.fragment:
+                # Pandoc has already prefixed a same-chapter fragment.
+                dest = unquote(target.fragment)
+            elif path in chapters:
+                dest = chapters[path][0]+('-'+unquote(target.fragment) if target.fragment else '')
             else:
                 assert name.startswith(('reports/', 'papers/', 'experiments/', 'agenda/'))
                 assert path.suffix in {'.md', '.py', '.txt', '.json', '.csv', '.gz'}
@@ -146,12 +156,11 @@ def build():
         frag = re.sub(r'<table[^>]*>', '<div class="table" tabindex="0" role="region" aria-label="Comparison"><table>',frag)
         frag = re.sub(r'<colgroup>.*?</colgroup>', '', frag, flags=re.S).replace('</table>', '</table></div>')
         toc.append(f'<li><a href="#{key}">{escape(label)}</a></li>')
-        head = f'<p class="series">Fable Inquiry <span> / </span> {n:02} of {len(ITEMS):02}</p><h1>{escape(title)}</h1>'
+        head = f'<p class="series">Fable Inquiry <span> / </span> {n:02} of {len(chapters):02}</p><h1>{escape(title)}</h1>'
         if key == 'account':
             head += '<p class="date">1 January 2027 · Memory and observation</p>'
             frag = frag.replace('<h2 ', '<nav id="contents"><details><summary>Contents and proofs</summary><ol>CHAPTERS</ol><a href="#sources">Project sources</a></details></nav><h2 ', 1)
-            for lead, figure in [('<p>The two histories can no longer',comparison()),
-                                 ('<p>Could any order have done this?',MOVES)]:
+            for lead, figure in figures:
                 assert frag.count(lead) == 1
                 frag = frag.replace(lead,figure+lead)
         bodies.append(f'<section id="{key}">{head}{frag}<a class="back" href="#contents">Contents ↑</a></section>')
@@ -167,8 +176,8 @@ def build():
                      '<pre tabindex="0">'+content+'</pre><a href="#sources">Source index ↑</a></article>')
     page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta http-equiv="Content-Security-Policy" content="'+CSP+'">'
-            '<title>What did Ada register the first time? · Fable</title><style>'
-            +STYLE+EXTRA+CSS+'</style></head><body><main>'
+            f'<title>{escape(heading)} · Fable</title><style>'
+            +STYLE+EXTRA+styles+'</style></head><body><main>'
             +''.join(bodies).replace('CHAPTERS',''.join(toc))
             +'<section id="sources"><h1>Project sources</h1><p>Open any source here. Extracts identify their selection. The reports and proofs above link directly to these local copies.</p><ol>'
             +''.join(catalog)+'</ol><a class="back" href="#contents">Contents ↑</a></section>'
@@ -180,9 +189,15 @@ def build():
     assert not re.search(r'<[^>]*\ssrc\s*=',page,re.I)
     assert '<script' not in page
     text = 'Computational Semantics and Fable Inquiry\n1 January 2027 · Memory and observation\n\n'
-    text += '\n'.join(f'{n:02}    {label}' for n,(_,label) in enumerate(ITEMS.values(),1))
+    text += '\n'.join(f'{n:02}    {label}' for n,(_,label) in enumerate(chapters.values(),1))
     text += '\n\n\n'+'\n\n'.join(plain)+'\n\nLocal project sources\n\n'+'\n'.join(sorted(refs))+'\n'
-    return {HOME/'Read.html': page, HOME/'Read.txt': text}
+    return {folder/'Read.html': page, folder/'Read.txt': text}
+
+
+def build():
+    figures = [('<p>The two histories can no longer', comparison()),
+               ('<p>Could any order have done this?', MOVES)]
+    return build_edition(HOME, ITEMS, 'What did Ada register the first time?', CSS, figures)
 
 
 if __name__ == '__main__':

@@ -1,5 +1,7 @@
 # Research reports
 
+[**Which activity should stop?**](which-activity/README.md) · 1 January 2027 · [Offline reader and sources](which-activity/Read.html) · [Plain text](which-activity/Read.txt) · [What survives a wrong stop?](../papers/what-survives-a-wrong-stop.md)
+
 [**What did Ada register the first time?**](using-a-repeat/README.md) · 1 January 2027 · [Offline report and sources](using-a-repeat/Read.html) · [Plain text](using-a-repeat/Read.txt) · [Earlier records](using-a-repeat/records.md) · [Observation while memory moves](../papers/observing-moving-memory.md)
 
 [**Did she register the change?**](trace-revised/README.md) · 1 January 2027 · [Illustrated report and reader](trace-revised/Read.html) · [Plain text](trace-revised/Read.txt) · [What changed in the instrument](trace-revised/replay.md)

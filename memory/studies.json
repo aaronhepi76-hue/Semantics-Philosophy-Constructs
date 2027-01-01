@@ -5156,5 +5156,110 @@
       "reports/using-a-repeat/Read.html",
       "reports/using-a-repeat/Read.txt"
     ]
+  },
+  "command-and-stop": {
+    "title": "What has to reach the gate?",
+    "aliases": [
+      "which earlier activity",
+      "the common switch",
+      "which brake",
+      "one command",
+      "two transit durations",
+      "the last chance to arrive",
+      "what the gate receives"
+    ],
+    "comparison": "Opposite returns and one wrong comparison forced the two actual settings to agree. Different effects can use a common command. Two exact permitted transit times and complete delivery can establish all connections while three can defeat the guarantee. A gate with one of two features can service four historical combinations using two instructions.",
+    "depends": [
+      "actual-comparison",
+      "late-reading",
+      "anonymous-reports",
+      "after-shared-use"
+    ],
+    "refs": [
+      "papers/what-the-gate-receives.md",
+      "agenda/which-activity.md",
+      "reports/which-activity/README.md",
+      "reports/using-a-repeat/README.md"
+    ]
+  },
+  "which-activity": {
+    "title": "Which activity should stop?",
+    "aliases": [
+      "stop the wrong activity",
+      "other comparisons",
+      "a memory at D",
+      "reversing all the settings",
+      "missing sites",
+      "earlier comparison at C",
+      "what the stop reveals",
+      "three divisions"
+    ],
+    "comparison": "With balanced readings on a binary grid, the specified exchanges and up to one discrepancy, half parities and movement contacts locate the stop while leaving each setting and individual origin unsettled. One setting can be recovered from half the number of sites minus one further contacts in the worst case. The stop and final contacts can replace the earlier parity record after stopping.",
+    "depends": [
+      "moving-memory",
+      "command-and-stop",
+      "agreement-without-values",
+      "surviving-effect"
+    ],
+    "refs": [
+      "reports/which-activity/README.md",
+      "papers/stopping-without-the-setting.md",
+      "agenda/which-activity.md",
+      "reports/which-activity/Read.html",
+      "reports/which-activity/Read.txt",
+      "tools/read_activity.py"
+    ]
+  },
+  "route-classes": {
+    "title": "How much of a route can disappear?",
+    "aliases": [
+      "six states for 24 routes",
+      "which connections can be forgotten",
+      "forming the state",
+      "updating an assignment",
+      "six places",
+      "144 or 240",
+      "two marked pieces",
+      "cycles of equal length"
+    ],
+    "comparison": "A preliminary description of delivery alone can merge two routes exactly when all relative cycles have the same length dividing each permitted nonconstant count, for unrestricted contents at those counts and one discrepancy. With six places and three marked, a finished route needs 144 states. Continuous updates with every exchange reported require 240. Two possible errors can force every route to remain distinct.",
+    "depends": [
+      "surviving-effect",
+      "command-and-stop"
+    ],
+    "refs": [
+      "papers/how-much-of-the-route.md",
+      "agenda/which-activity.md",
+      "reports/which-activity/README.md"
+    ]
+  },
+  "after-a-wrong-stop": {
+    "title": "What survives when every stop is wrong?",
+    "aliases": [
+      "all stops wrong",
+      "common supply",
+      "parity of expenditure",
+      "veto",
+      "response to change",
+      "third reading",
+      "route within a class",
+      "reaction classes",
+      "which gate received which piece",
+      "work as memory"
+    ],
+    "comparison": "When the two costs are one unit for a returned 1 and one for a veto, even arbitrary permutations of binary returns preserve enough for service of one missing comparison. With every content possible, the classes of gates that respond to exactly the same changes determine both single-gate requirements and how much delivery information must survive for later service. Restricting combinations of contents changes the guarantee.",
+    "depends": [
+      "actual-comparison",
+      "agreement-without-values",
+      "after-shared-use",
+      "which-activity",
+      "route-classes"
+    ],
+    "refs": [
+      "papers/what-survives-a-wrong-stop.md",
+      "papers/remembering-a-mistake.md",
+      "agenda/which-activity.md",
+      "reports/which-activity/README.md"
+    ]
   }
 }

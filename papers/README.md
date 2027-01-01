@@ -1,5 +1,9 @@
 # Papers
 
+## Which activity should stop?
+
+[Recovery through other contacts](stopping-without-the-setting.md) · [What survives when every stop is wrong?](what-survives-a-wrong-stop.md) · [How much of a route can disappear?](how-much-of-the-route.md) · [What has to reach the gate?](what-the-gate-receives.md) · [Report](../reports/which-activity/README.md)
+
 ## What did Ada register the first time?
 
 [Using a repeat](acting-on-a-repeat.md) · [Which contacts count?](which-repetitions-count.md) · [A copy or another reading?](a-copy-or-a-repeat.md) · [Remembering a mistaken comparison](remembering-a-mistake.md) · [Observing memory while it moves](observing-moving-memory.md) · [Report](../reports/using-a-repeat/README.md)

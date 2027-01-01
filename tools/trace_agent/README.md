@@ -1,6 +1,8 @@
 # Give Trace and a working memory to another GPT agent
 
-This is the 1 January edition of the finite comparison tool for another agent with a file workspace. It includes a command line, linked memory and the current paper on [what Ada registered](../../reports/using-a-repeat/README.md). The agent can examine a proposed distinction, find a pair of records that defeats it, derive a procedure on a small supplied table and save which conclusions use the result. It cannot infer the assumptions, check a prose argument by reading it, or establish what an earlier machine actually did from a fit alone.
+This is the 1 January edition of the finite comparison tool for another agent with a file workspace. It includes a command line, linked memory and the paper packaged with the original release on [what Ada registered](../../reports/using-a-repeat/README.md). The agent can examine a proposed distinction, find a pair of records that defeats it, derive a procedure on a small supplied table and save which conclusions use the result. It cannot infer the assumptions, check a prose argument by reading it, or establish what an earlier machine actually did from a fit alone.
+
+The [published ZIP](releases/2027-01-01/Trace-for-GPT.zip) preserves the 125-study index built at 6d8b2df. Rebuilding from a later checkout uses its current public index. The later [activity inquiry](../../reports/which-activity/README.md) is available separately. A reference in the index does not put the referenced paper in the ZIP.
 
 ## How to build and verify one handover
 
