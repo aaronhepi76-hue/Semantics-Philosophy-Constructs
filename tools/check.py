@@ -12,6 +12,10 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 EXPERIMENTS = ROOT / 'experiments'
 FIRST_SHA256 = '4d93a5ebadc38f517e0abc4f0d433e4b95e66eb88a0705460f131069289611d6'
+# Frozen public distribution assembled and checked at 6d8b2df. Any other
+# archive, or different bytes at the release path, remains forbidden.
+AGENT_HANDOVER = ROOT / 'tools/trace_agent/releases/2027-01-01/Trace-for-GPT.zip'
+AGENT_SHA256 = 'c11c98a3429fc6fa3e31f11eea8c5c9820cb153d8fe20d6094033499c63367ac'
 IGNORED = {'.git', '.venv', '.pytest_cache', '__pycache__', 'local', 'scratch'}
 
 
@@ -177,7 +181,10 @@ def main():
     forbidden = {'your-words.txt', 'my-interpretations.md', 'private-index.md',
                  'private-survey.json', 'ada-return.json', 'study-start.json',
                  'active-0.part.gz', 'active-1.part.gz'}
-    for p in files:
+    if (AGENT_HANDOVER not in files or AGENT_HANDOVER.is_symlink()
+            or digest(AGENT_HANDOVER) != AGENT_SHA256):
+        raise ValueError('Missing or changed public handover: ' + relative(AGENT_HANDOVER))
+    for p in files - {AGENT_HANDOVER}:
         if (p.name.lower() in forbidden or p.suffix.lower() in {'.zip', '.bundle'}
                 or 'fable-notebooks' in {part.lower() for part in p.relative_to(ROOT).parts}):
             raise ValueError('Local material in public tree: ' + relative(p))

@@ -1,5 +1,9 @@
 # Check the repository
 
+[**Download the 1 January GPT handover**](trace_agent/releases/2027-01-01/Trace-for-GPT.zip) · [Browser reader, saved examples and the two-list argument](reader_memory/README.md)
+
+This dated handover includes 125 study entries and the Ada project at revision 23. To verify the original snapshot after the index changes, use revision 6d8b2df and the archive check in the guide below.
+
 [**Prepare Trace with linked memory for another GPT agent**](trace_agent/README.md). The standalone ZIP includes both the Node engine and the Python implementation for custom tables.
 
 Use `python3 -ISB tools/read_repeat.py --check` to check the [offline report about repeated contacts and observing moving memory](../reports/using-a-repeat/Read.html). Omit `--check` to rebuild the reading copies from the papers and named sources.

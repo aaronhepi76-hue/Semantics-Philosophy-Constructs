@@ -17,3 +17,6 @@ __pycache__/
 **/active-[01].part.gz
 *.zip
 *.bundle
+
+# Public, reproducible handover only. Working archives remain excluded.
+!tools/trace_agent/releases/2027-01-01/Trace-for-GPT.zip

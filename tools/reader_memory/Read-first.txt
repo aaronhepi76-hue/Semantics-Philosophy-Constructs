@@ -1,0 +1,65 @@
+WHO OBJECTED?
+A worked example for the Fable reader
+
+Two people review one claim. Each either objects or clears it.
+You can see both replies now. Later someone will need to know exactly
+who objected. What must your handover preserve?
+
+All four combinations are allowed. The summary is written before you
+know which reply, if any, you will be able to look up. In the last
+two examples the lookup is guaranteed. It returns an original reply
+unchanged. The person making the summary has no control over which
+reply will be returned.
+
+OPEN THE EXAMPLES
+
+Extract the folder. Open Reader.html in a browser with JavaScript
+enabled. Choose Open and select one of the three JSON files. No
+account, installation or network connection is needed.
+
+Question checks a proposed summary that says only whether the two
+reviewers agreed. Keep asks a wider question. How many different
+messages would the best possible summary need to distinguish?
+Records shows what the example supplies. The case labels cannot be
+used to identify the reply. Open the other files to compare.
+
+1   Neither reply can be recovered
+
+Four different messages are required. Neither objected, A alone,
+B alone and both are four possible answers. Nothing learned later
+could separate two of them if they had the same message. In the
+table the possible later reply is unavailable in this comparison.
+
+2   One reply returns without a name
+
+Three messages suffice. Save “agree”, “A alone” or “B alone”.
+If they agreed, either reply tells you what both said.
+
+Why would two messages fail? Suppose the recovered reply says
+“clear”. This is possible if neither objected, A alone objected
+or B alone objected. The same reply can occur in three cases
+that need three different answers.
+
+3   One reply returns with a name
+
+Two messages suffice. Save “agree” or “differ”. If A objected,
+agreement means both objected and disagreement means A alone did.
+The same reasoning works whichever original reply returns. One
+message would fail because knowing A's reply leaves B's open.
+
+WHAT THE COMPARISON ESTABLISHES
+
+The counts describe the number of different messages a sender must
+be able to choose among. Only one message is sent. The number of
+words or characters needed to express it is a separate question.
+
+If the lookup can fail completely in any case, plan for the first
+condition. The conclusions depend on the specified possibilities.
+The labels do not tell us whether the reviewers were independent
+or whether their objections were sound.
+
+To try another subject, open Add your own table. A saved question
+includes the original table, even cells hidden from a comparison.
+Use fictional data or data you are authorised to share.
+
+Uses the unchanged reader from local edition 6db32fc.

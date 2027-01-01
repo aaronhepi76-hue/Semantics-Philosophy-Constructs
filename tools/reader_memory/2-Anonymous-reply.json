@@ -1,0 +1,36 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "Case\tReview A\tReview B\tOne recovered reply\tSaved relation\tWho objected\na1\tClear\tClear\tclear\tAgree\tNeither\na2\tClear\tClear\tclear\tAgree\tNeither\nb1\tObject\tClear\tobject\tDiffer\tA alone\nb2\tObject\tClear\tclear\tDiffer\tA alone\nc1\tClear\tObject\tclear\tDiffer\tB alone\nc2\tClear\tObject\tobject\tDiffer\tB alone\nd1\tObject\tObject\tobject\tAgree\tBoth\nd2\tObject\tObject\tobject\tAgree\tBoth",
+  "logic": "0a003cdbe862e027a7101d667f6a9ee8982b9dd6ac5448601de254c55bdde07b",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "before": [
+        "f1",
+        "f2"
+      ],
+      "after": [
+        "f3"
+      ],
+      "uses": [
+        "f5"
+      ],
+      "legacy": "f4",
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f4",
+      "f3"
+    ],
+    "target": "f5",
+    "hide": [],
+    "skip": [],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Question checks whether an agreement flag suffices. Choose Keep for the smallest number of possible summaries of the two reviews. One reply will be recovered later, without its author's name."
+}
