@@ -731,3 +731,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Both directions · 31ea6cf | Missed | Raising CX meetings from one to two changes the two C replies from pulse and silence to two pulses, masking the contrast. |
 | Inside one · 3758889 | Caught | Francioni reports asymmetric conditional associations of calcium events. Their origins in vivo remain open. |
 | Inside one · 3758889 | Missed | One quiet-C and one strong-C return before the comparison leave d at 2. C then sees (3,2)/k versus (2,3)/k at matching totals 4,7,5. |
+| Trace revision · 66d5a9e | Caught | Change the canonical supplied table’s last row from b 0 1 to b 0 0 beside a 0 0. Old rules and note still accepted. Conflict becomes constant. |
+| Trace revision · 66d5a9e | Missed | Select normal → edit. Withhold both effects. The comparison still clashes. Its scope says it uses the effects. |
+| Trace revision · 66d5a9e | Missed | Swap the interrupted record. Round five disagrees while the text export calls all three original checks fits. |

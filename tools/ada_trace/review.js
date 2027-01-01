@@ -79,6 +79,7 @@ const Review=(()=>{
       const v=x.v,field=key.split('.').at(-1);
       if(v===undefined||(typeof v==='string'&&!v.trim()))return false;
       if(v===null&&!(c.id==='rail'&&(['register','out','back'].includes(field)||/^@sent\d+$/.test(key))))return false;
+      if(!key.startsWith('@')&&T.issue(c,Number(key.split('.')[0]),field))return false;
       const allowed=pin.values?.[field]||c.domains?.[field];
       if(allowed)return allowed.some(a=>same(a,v));
       const type=Array.isArray(v)?'array':typeof v;
@@ -111,7 +112,7 @@ const Review=(()=>{
           .some(k=>!same(access?.[k],pin.access?.[k]));
         const absent=[];
         for(const [i,row] of c.rows.entries())if(!pin.skip.includes(i))
-          for(const key of [...pin.view,pin.target])if(!present(c,pin,key,row.cells?.[key]))absent.push(i+'.'+key);
+          for(const key of [...pin.view,pin.target])if(!present(c,pin,i+'.'+key,row.cells?.[key]))absent.push(i+'.'+key);
         if(reset)check(id,pin.expected,'The starting question changed',[],true);
         else if(changedAccess)check(id,pin.expected,'The recipient or its permitted inputs changed',[],true);
         else if(absent.length)check(id,pin.expected,'Missing or invalid recorded value',absent,true);
@@ -141,7 +142,9 @@ const Review=(()=>{
             check(code,'fits','Missing or invalid recorded value',absent.map(x=>x.key),true);return;
           }
           const details=a.tests.filter(t=>!t.value).map(t=>describe(t.left)+' '+t.op+' '+describe(t.right));
-          check(code,'fits',a.state,details,a.state==='open');
+          // The reported values and their source have separate named
+          // checks. The dependency carries the failure to both uses.
+          check(code,'fits',a.literalState,details,a.literalState==='open');
         }catch(e){if(seen.has(code))throw e;check(code,'fits','Recorded evidence unavailable',[],true)}
       });
     }

@@ -116,6 +116,17 @@ class TraceSources(unittest.TestCase):
                 self.assertEqual([(f['id'], f['kind']) for f in findings],
                                  [('switches', 'unavailable')])
 
+    def test_retained_values(self):
+        for retained in ([], [None]*4, None, ['1/5']*4):
+            with self.subTest(retained=retained):
+                evidence = json.loads(self.evidence)
+                evidence['comparisons'][0]['sides'][1]['retained'] = retained
+                self.archive.write_text(json.dumps(evidence), encoding='utf-8')
+                _, findings = self.inspect()
+                self.assertEqual([(f['id'], f['kind']) for f in findings],
+                                 [('waits-1', 'unavailable')])
+                self.assertEqual([a['id'] for a in findings[0]['affected']], ['waits'])
+
     def check_waits(self, rows, evidence, computed):
         sides = evidence['comparisons'][0]['sides']
         self.assertEqual(len(rows), len(sides))

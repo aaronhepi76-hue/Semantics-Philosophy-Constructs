@@ -264,3 +264,25 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .blankResult h3,.blankResult .cap{margin:.4em 0}
 .blankResult .warn{color:var(--orange);font-weight:650}
 .evidenceCheck{margin:0 0 1em}
+.pairChoices{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:18px 0 14px}
+.pairChoices button{font-size:.86rem;font-weight:600;padding:9px 7px}
+.pairChoices button[aria-pressed=true]{background:var(--teal);color:var(--page)}
+.pairAnswer table{table-layout:fixed;text-align:center;font-size:1rem}
+.pairAnswer :is(th,td){min-width:0;padding:10px 4px}
+.pairAnswer th{background:var(--dark);color:var(--page);font-size:.81rem}
+.pairAnswer th:first-child{border-radius:7px 0 0 0;background:#4d625b}
+.pairAnswer th:last-child{border-radius:0 7px 0 0}
+.pairAnswer .past{background:var(--paper);color:var(--muted)}
+.pairAnswer .fires{color:var(--orange);background:var(--sand);font-weight:650}
+.pairVerdict{background:var(--light);margin-top:16px;border-radius:9px;padding:16px}
+.pairVerdict :is(.cap,h3){margin:.25rem 0}
+.pairVerdict p{margin-bottom:.45rem}
+.blankSheet .chips{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.blankSheet .chips button{font-size:.84rem;justify-content:center;padding:8px 4px}
+.blankSheet select{max-width:7.5em}
+@media(max-width:410px){
+  dialog:has(.pairSheet),dialog:has(.blankSheet){padding:17px 14px}
+  .pairChoices button{font-size:.79rem;padding:8px 3px}
+  .pairAnswer th{font-size:.76rem;padding:8px 1px}
+  .pairAnswer td{font-size:.9rem}
+}

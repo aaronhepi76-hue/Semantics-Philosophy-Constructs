@@ -2,6 +2,8 @@
 'use strict';
 const Trace=(()=>{
   const keep=typeof module==='undefined'?Carry:require('./carry.js');
+  const source=typeof module==='undefined'?Readings:require('./readings.js');
+  const {issue,fifth:roundFive,labels,description}=source;
   const gapAnalysis=typeof module==='undefined'?Gaps:require('./gaps.js');
   const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
@@ -32,7 +34,7 @@ const Trace=(()=>{
     validate(c,q);
     const active=c.rows.map((r,i)=>i).filter(i=>!q.skip.includes(i));
     const unavailable=new Set(q.hide);
-    const hidden=(i,f)=>unavailable.has(i+'.'+f)||!!c.rows[i].cells[f].issue;
+    const hidden=(i,f)=>unavailable.has(i+'.'+f)||!!issue(c,i,f);
     const pairs=[],conflicts=[],gaps=[];
     let different=0;
     for(let u=0;u<active.length;u++)for(let w=u+1;w<active.length;w++){
@@ -100,7 +102,7 @@ const Trace=(()=>{
     const flip=(a,b)=>{for(const x of b)if(a.has(x))a.delete(x);else a.add(x)};
     for(const i of active){
       const r=c.rows[i].cells;
-      if([q.target,...groups.flat()].some(f=>q.hide.includes(i+'.'+f)||r[f].issue)){unknown.push(i);continue}
+      if([q.target,...groups.flat()].some(f=>q.hide.includes(i+'.'+f)||issue(c,i,f))){unknown.push(i);continue}
       const bits=groups.map((fields,part)=>{
         const values=fields.map(k=>r[k].v);
         const k=JSON.stringify([part,values]);
@@ -151,30 +153,8 @@ const Trace=(()=>{
     }
     const [row,name]=key.split('.'),r=c.rows[Number(row)];
     need(r&&own(r.cells,name),'Missing data cell');
-    return {key,label:r.name+' · '+c.columns[name],cell:r.cells[name],
-       hidden:q.hide.includes(key)||q.skip.includes(Number(row))||!!r.cells[name].issue,out:q.skip.includes(Number(row))};
-  }
-  // Check the report within each order. This neither changes the stored
-  // effect nor grants the recipient access to the other history.
-  function roundFive(c,q){
-    if(c.id!=='waits'||c.custom)return [];
-    const fields=['intact','blocked','effect'];
-    return c.rows.flatMap(({name,cells},i)=>{
-      if(q.skip.includes(i))return [];
-      if(fields.some(k=>q.hide.includes(i+'.'+k)))return [{i,name,state:'withheld'}];
-      const suffixes=['received/AB/b','received/A/b','b_effect'];
-      const invalid=fields.filter((k,j)=>{
-        const item=cells?.[k];
-        return !item||item.issue||item.src!=='experiments/wait-placement/evidence/placement.json'||
-          item.ptr!=='/comparisons/0/sides/'+i+'/'+suffixes[j]||item.op!==(j===2?'char 4':'value')||
-          typeof item.raw!=='string'||item.raw.length<5||/[^01]/.test(item.raw)||
-          item.v!==(j===2?item.raw[4]:item.raw);
-      });
-      if(invalid.length)return [{i,name,state:'unavailable',invalid}];
-      const intact=cells.intact.v[4],blocked=cells.blocked.v[4],reported=cells.effect.v;
-      const calculated=intact===blocked?'0':'1';
-      return [{i,name,state:calculated===reported?'agrees':'disagrees',intact,blocked,calculated,reported}];
-    });
+    return {key,label:r.name+' · '+c.columns[name],cell:r.cells[name],problem:issue(c,Number(row),name),
+       hidden:q.hide.includes(key)||q.skip.includes(Number(row))||!!issue(c,Number(row),name),out:q.skip.includes(Number(row))};
   }
   function audit(c,q){
     validate(c,q);
@@ -187,9 +167,11 @@ const Trace=(()=>{
         const value=!visible?null:same(left.cell.v,right.cell.v)!==(op==='≠');
         return {op,left,right,value};
       });
-      const state=tests.some(t=>t.value===false)?'conflict':
+      const literalState=tests.some(t=>t.value===false)?'conflict':
          tests.some(t=>t.value===null)?'open':'fits';
-      return {state,label:step.label,note:step.note,tests};
+      const depends=c.id==='waits'&&tests.some(t=>t.left.key.endsWith('.effect'));
+      const reported=depends&&literalState==='fits'&&roundFive(c,q).some(r=>r.state!=='agrees');
+      return {state:reported?'open':literalState,literalState,reported,label:step.label,note:step.note,tests};
     });
   }
   function save(c,q,logic,note=''){
@@ -209,22 +191,23 @@ const Trace=(()=>{
   function summary(c,q){
     const a=examine(c,q);
     const pair=!c.modes&&(a.conflicts[0]||a.gaps[0]||a.pairs.find(p=>p.req)||a.pairs[0]);
-    const proof=audit(c,q).map(s=>({status:s.state,claim:s.label,tests:s.tests.map(t=>{
+    const proof=audit(c,q).map(s=>({status:s.reported?'reported-only':s.state,claim:s.label,tests:s.tests.map(t=>{
       const val=e=>!e.key?{required:e.cell.v}:e.hidden?{key:e.key,missing:true}:
           {key:e.key,value:e.cell.v,source:e.cell.src,location:e.cell.ptr,reading:e.cell.op};
       return {op:t.op,left:val(t.left),right:val(t.right),holds:t.value};
     })}));
-    return {subject:c.title,grant:c.grant,fields:c.columns,question:q,
+    return {subject:c.title,grant:c.grant,fields:labels(c),question:q,
           verdict:a.state,included:a.active.length,outOf:c.rows.length,
-          ...(c.id==='waits'?{roundFive:roundFive(c,q),scope:'The table uses the reported effects. Check them against the two sequences separately.'}:{}),
+          ...(c.id==='waits'?{roundFive:roundFive(c,q)}:{}),
+          ...(description(c,q)?{scope:description(c,q)}:{}),
           ...(c.modes?{policy:a}:{collisions:a.conflicts.length,unresolved:a.gaps.length,
             first:pair?[pair.i,pair.j].map(i=>({row:c.rows[i].name,
               values:Object.fromEntries([...q.view,q.target].map(x=>[x,q.hide.includes(i+'.'+x)?
-              {withheld:true}:c.rows[i].cells[x].issue?{unavailable:true}:c.rows[i].cells[x].v]))})):undefined,
+              {withheld:true}:issue(c,i,x)?{unavailable:true}:c.rows[i].cells[x].v]))})):undefined,
             atPointOfUse:a.constraints,minimalOnTheseRows:a.minima}),
           missingEntries:gapAnalysis.options(c,q),originalChecks:proof,limit:c.limit};
   }
-  return {blank,validate,infer,minimal,access,policy,examine,locate,roundFive,audit,save,open,summary};
+  return {blank,validate,infer,minimal,access,policy,examine,locate,issue,labels,description,roundFive,audit,save,open,summary};
 })();
 if(typeof module!=='undefined')module.exports=Trace;
 

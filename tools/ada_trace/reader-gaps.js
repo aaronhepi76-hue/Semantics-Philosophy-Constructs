@@ -41,7 +41,7 @@ function conditional(a,box){
       const label=key=>Trace.locate(c,q,key).label;
       const labels=group.keys.map(label).join(' and ');
       const known=group.visible.length?'The visible copy fixes their value at '+raw(o.domains[group.id][0])+'.':
-        'The value can be unknown while the two inputs are known to agree.';
+        'The shared value can be unknown even though the copies must agree.';
       d.append(p(labels+' share one source under this assumption. '+known));
       const evidence=fold('Check the source of these copies',d);
       evidence.append(h('pre','',group.source.join('\n')));
@@ -49,6 +49,8 @@ function conditional(a,box){
     if(o.proof)showEqualities(o.proof,d,i=>c.rows[i].name,
       term=>Object.hasOwn(term,'gap')?'blank for '+Trace.locate(c,q,term.gap).label:
         term.value==='-'&&c.id==='arrival'?'silence (–)':raw(term.value));
+    if(o.branches)showBranches(o.branches,d,i=>c.rows[i].name,
+      term=>Object.hasOwn(term,'gap')?'blank for '+Trace.locate(c,q,term.gap).label:raw(term.value),fillText);
     if(o.why){d.append(p(o.why));box.append(d);continue}
     d.append(p(o.possible+' of '+o.count+' '+(o.count===1?'filling admits':'fillings admit')+' a table on these rows.','count'));
     if(o.state==='varies')d.append(p('Every completed record admits some table. The same input would have to give a different answer in two of the completions. One fixed table cannot cover them all.'));
@@ -142,14 +144,21 @@ function showEqualities(proof,d,name,term){
     const [a,b]=s.pair.map(name);
     const [left,right]=s.inputs.map(lineFor);
     const [u,v]=s.outputs.map(term);
-    const text=left===right?'Both have '+left+'.':left+' and '+right+' must agree under the stated conditions so far.';
+    const text=left===right?'The inputs agree ('+left+').':left+' and '+right+' must agree under the conditions so far.';
     const choices=x=>x.map(v=>term({value:v})).join(' or ');
     let outcome;
     if(s.common===null)outcome='The two blanks would have to take one value.';
-    else if(!s.common.length)outcome='That is impossible. One requires '+choices(s.before[0])+' and the other '+choices(s.before[1])+'.';
+    else if(!s.common.length)outcome='One row requires '+choices(s.before[0])+', the other '+choices(s.before[1])+'. No reply meets both requirements.';
     else outcome='They would have to take '+choices(s.common)+'.';
     box.append(h('h4','',String(j+1)+'  /  '+a+' and '+b),
-      p(text+' Equal inputs require equal replies, so '+u+' and '+v+' must agree. '+outcome,'tight'));
+      p(text+' A single rule must give the same reply. '+(s.common?.length===0?'':u+' and '+v+' must agree. ')+outcome,'tight'));
   }
   d.append(box);
+}
+function showBranches(branches,d,name,term,display){
+  d.append(p('All '+branches.length+' choices of listed values fail. Inspect the reasoning for each.','tight'));
+  for(const branch of branches){
+    const info=fold(display(branch.fill),d);
+    showEqualities(branch.proof,info,name,term);
+  }
 }

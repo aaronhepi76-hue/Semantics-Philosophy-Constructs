@@ -83,7 +83,7 @@ console.log('Archive masks, copy identity, known and unknown ranges, worksheet a
 // extra literal values suffice to realise all equality patterns on x,y.
 const symbols=[{value:0},{value:1},{gap:'x'},{gap:'y'}];
 const ranges=[null,[0],[1],[0,1],[1,2]],pool=[0,1,2,3,4];
-let readings=0,negative=0,chains=0,finite=0,missed=0,unrestricted=0,examples=0;
+let readings=0,negative=0,chains=0,finite=0,missed=0,splitCases=0,unrestricted=0,examples=0;
 function verify(rows,domains,fresh){
   const proof=E.force(rows,['a'],'b',domains,fresh);
   const val=(cell,f)=>Object.hasOwn(cell,'gap')?f[cell.gap]:cell.value;
@@ -109,7 +109,12 @@ function verify(rows,domains,fresh){
   if(proof.refuted){
     negative++;if(proof.steps.length>1)chains++;
     assert.equal(accepted.length,0);
-  }else if(!accepted.length)missed++;
+   }else if(!accepted.length){
+    missed++;
+    const closed=G.reason(rows,['a'],'b',domains);
+    assert.equal(closed.state,'none');
+    if(closed.method==='cases')splitCases++;
+  }
   if(fresh){
     unrestricted++;
     assert.equal(proof.refuted,accepted.length===0);
@@ -135,4 +140,54 @@ for(let pattern=0;pattern<4**6;pattern++){
   const rows=[0,1,2].map(i=>({i,cells:{a:at(2*i),b:at(2*i+1)}}));
   for(const x of ranges)for(const y of ranges)verify(rows,{...(x?{x}:{}),...(y?{y}:{})},!x&&!y);
 }
-console.log({readings,negative,chains,finite,missed,unrestricted,examples});
+console.log({readings,negative,chains,finite,missed,splitCases,unrestricted,examples});
+{
+  const ask=(s,fresh=false,pair=['?a','?b'])=>B.examine(s,fresh,pair).comparison.status;
+  assert.equal(ask(cases.earlier),'conditional');
+  assert.equal(ask(cases.earlier,true),'different');
+  assert.equal(ask(cases.earlier.slice(0,-1)+'0',true),'compatible');
+  assert.equal(ask(cases.earlier.slice(0,-1)+'0'),'open');
+  assert.equal(ask(cases.apart+'\n\n?a|0\n?b|0'),'impossible');
+  assert.equal(ask(cases.apart+'\n\n?a|0\n?b|1'),'different');
+  assert.equal(ask(cases.apart+'\n\n?a|0|1\n?b|0|1'),'different');
+  assert.equal(ask(cases.apart.replace('North','Silence')+'\n\n?a|1|2\n?b|0|1'),'compatible');
+  assert.throws(()=>ask(cases.apart,false,['?a','?a']));
+  assert.throws(()=>ask(cases.apart,true,['?a','?z']));
+  assert.equal(B.examine(cases.partial).result.method,'cases');
+  assert.deepEqual(B.examine(cases.partial).result.branches.map(x=>x.proof.steps.at(-1).pair),[[0,2],[1,2]]);
+  assert.equal(B.examine(cases.partial+'|2').result.state,'unknown');
+  assert.equal(B.examine(cases.partial+'|2\n?y|1').result.possible,1);
+  assert.equal(B.examine(cases.partial+'|2\n?y|2').result.possible,0);
+}
+let pairs=0;
+for(let mask=0;mask<4096;mask++){
+  const at=i=>['0','1','?x','?y'][(mask>>(2*i))&3];
+  const table=['Row|In|Out',...[0,1,2].map(i=>[i,at(2*i),at(2*i+1)].join('|'))].join('\n');
+  if(!table.includes('?x')||!table.includes('?y'))continue;
+  for(const fresh of [false,true]){
+    const values=fresh?['0','1','2','3']:['0','1'];
+    const example=fresh?table:table+'\n\n?x|0|1\n?y|0|1';
+    const expected=[];
+    for(const x of values)for(const y of values){
+      const label=i=>({'?x':x,'?y':y}[at(i)]??at(i));
+      const f=new Map([0,2,4].map(k=>[label(k),label(k+1)]));
+      if([0,2,4].every(k=>f.get(label(k))===label(k+1)))expected.push(x===y);
+    }
+    const answer=B.examine(example,fresh,['?x','?y']).comparison;
+    assert.equal(answer.status,!expected.length?'impossible':expected.includes(true)?'compatible':'different');
+    pairs++;
+  }
+}
+console.log('Checked',pairs,'necessary-difference questions and the limits of incomplete ranges.');
+for(const [mode,n,p] of [['same',2,0],['changed',4,2],['all',2,0]]){
+  const text=B.returning(mode);
+  const a=B.examine(text,false,['?a','?b']);
+  assert.deepEqual([a.result.possible,a.comparison.joined.possible],[n,p]);
+  const sets=text.trim().split('\n\n')[0];
+  assert.equal(B.examine(sets,true,['?a','?b']).comparison.status,p?'compatible':'different');
+  for(const line of sets.split('\n').slice(1)){
+    const [,mem,g,reply]=line.split('|'),h=mem==='?a'?'AB':'DE';
+    assert.equal(reply,[...g].every(m=>!h.includes(m))?'pulse':'quiet');
+  }
+}
+console.log('Checked all three applications of the four-member pair deduction.');

@@ -24,8 +24,10 @@ const find=id=>{
 function check(argv,env){
   const args=argv.slice();
   if(['--blanks','--unrestricted'].includes(args[0])){
-    if(args.length!==2||fs.statSync(args[1]).size>120000)throw Error('Supply one worksheet of up to 30,000 characters.');
-    return {logic:d.logic,...require('./blanks.js').examine(fs.readFileSync(args[1],'utf8'),args[0]==='--unrestricted')};
+    if(![2,4].includes(args.length)||fs.statSync(args[1]).size>120000)
+      throw Error('Supply one worksheet and optionally the names of two blanks to compare.');
+    return {logic:d.logic,...require('./blanks.js').examine(fs.readFileSync(args[1],'utf8'),
+      args[0]==='--unrestricted',args.length===4?args.slice(2):null)};
   }
   if(!args.length){
     for(const c of d.cases)console.log(c.id,c.title);

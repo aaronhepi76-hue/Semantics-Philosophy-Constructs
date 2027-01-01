@@ -66,8 +66,8 @@ function showRoundFive(){
         (r.state==='agrees'?' · Match':' · Disagreement');
     d.append(p(r.name+'   /   '+text,'mini tight'));
   }
-  const sentence=failed?'Keep the claim about round five open. The table still uses the reported change. The comparison on the other continuation is separate.':
-    'The examiner compares two sequences in each order. The table uses the reported change. The comparison itself is separate from the recipient’s activity.';
+  const sentence=(failed?'Keep the claim about round five open. ':'')+
+    (tab==='keep'?'Keep uses the fields assigned below. The fifth-bit check belongs to the examiner.':Trace.description(c,q));
   d.append(p(sentence,'mini'));
   if(failed)d.append(button('See conclusions to reconsider',reviewMemory,'link'));
   $('answer').prepend(d);

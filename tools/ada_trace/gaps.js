@@ -1,6 +1,7 @@
 /* Missing entries in an examiner's table. No transitions of Ada. */
 'use strict';
 const Gaps=(()=>{
+  const records=typeof module==='undefined'?Readings:require('./readings.js');
   const E=typeof module==='undefined'?Equality:require('./equality.js');
   const encode=JSON.stringify;
   const equal=(a,b)=>encode(a)===encode(b);
@@ -25,7 +26,7 @@ const Gaps=(()=>{
     // Only the same source entry under the very same projection is a copy.
     // Reused displays must not silently create two independent observations.
     const fields=[...q.view,q.target];
-    if(active.some(i=>fields.some(k=>!q.hide.includes(i+'.'+k)&&c.rows[i].cells[k].issue)))
+    if(active.some(i=>fields.some(k=>!q.hide.includes(i+'.'+k)&&records.issue(c,i,k))))
       return [{mode:'unavailable',label:'Check the source',premise:'A selected reading could not be extracted.',
         state:'unknown',why:'Withhold it explicitly to consider hypothetical replacements.'}];
     const address=(i,k)=>{
@@ -119,7 +120,33 @@ const Gaps=(()=>{
             'The comparison exceeds the search limit. Every filling fails.'};
       if(result.state!=='none')throw Error('Equality proof disagrees with enumeration');
     }
+    if(missing.length){
+      const cases=split(rows,view,target,domains);
+      if(cases)return {state:'none',possible:0,count:null,method:'cases',branches:cases,
+        why:'Every choice of the listed values leads to a contradiction. The remaining blanks have no specified range.'};
+    }
     return proof.steps.length?{...result,proof}:result;
+  }
+  // Grant every unspecified blank as many values as needed. If even this
+  // relaxation fails on every permitted finite assignment, no restriction
+  // of the missing ranges can rescue the rule. One surviving branch alone
+  // cannot tell us whether the original unspecified values would suffice.
+  function split(rows,view,target,domains){
+    const choices=Object.entries(domains).filter(([,d])=>d.length>1);
+    const count=choices.reduce((n,[,d])=>n*d.length,1);
+    if(count<=1||count>64||count*rows.length**2*(view.length+1)>1600000)return null;
+    const cases=[];
+    for(let i=0;i<count;i++){
+      let j=i;
+      const fill=Object.fromEntries(choices.map(([key,values])=>{
+        const v=values[j%values.length];j=Math.floor(j/values.length);return [key,v];
+      }));
+      const restricted=Object.fromEntries(Object.entries(fill).map(([k,v])=>[k,[v]]));
+      const proof=E.force(rows,view,target,{...domains,...restricted});
+      if(!proof.refuted)return null;
+      cases.push({fill,proof});
+    }
+    return cases;
   }
   // Closed list of admissible values for each gap. A gap may appear repeatedly
   // in the table. Equal IDs then require the same value across those cells.

@@ -11,9 +11,21 @@ const Blanks=(()=>{
     apart:'Row|Step|Reply\nA|?a|North\nB|?b|Silence',
     chain:'Row|Input|Reply\nA|0|?x\nB|0|0\nC|?x|1',
     range:'Row|Input|Reply\nA|0|0\nB|1|0\nC|?x|1',
+    earlier:'Row|Input|Reply\nA|?a|?x\nB|?b|?y\nC|?x|0\nD|?y|1',
   };
   examples.two=examples.range+'\n\n?x|0|1';
   examples.three=examples.range+'\n\n?x|0|1|2';
+  examples.partial=examples.range+'\nD|?y|0\n\n?x|0|1';
+
+  // Consequences of papers/which-members-returned.md for four members.
+  // Supply the rows of that proof, without simulating the field.
+  function returning(mode){
+    const a=['Earlier AB','?a','AB','quiet'],b=['Earlier DE','?b','AB','pulse'];
+    const extra=['Earlier AB again','?a','AD','quiet'];
+    const rows={same:[a,b],changed:[extra,b],all:[a,b,extra]}[mode];
+    if(!Array.isArray(rows))throw Error('Select same, changed or all.');
+    return ['Row|Memory|Later pair|Reply',...rows.map(row=>row.join('|')),'','?a|0|1','?b|0|1'].join('\n');
+  }
 
   function read(text){
     if(typeof text!=='string'||text.length>30000)throw Error('Use at most 30,000 characters.');
@@ -39,14 +51,35 @@ const Blanks=(()=>{
         throw Error('Give each range 1 to 24 different literal values of up to 120 characters.');
       domains[name]=values;
     }
-    return {rows,view:c.view,target:c.target,columns:c.columns,domains};
+    return {rows,view:c.view,target:c.target,columns:c.columns,domains,names:[...names]};
   }
-  function examine(text,allowFresh=false){
-    const data=read(text),{rows,view,target,domains}=data;
-    if(!allowFresh)return {data,allowFresh:false,result:gaps.reason(rows,view,target,domains)};
+  function evaluate({rows,view,target,domains},allowFresh){
+    if(!allowFresh)return gaps.reason(rows,view,target,domains);
     const proof=equality.force(rows,view,target,domains,true);
-    return {data,allowFresh:true,result:{state:proof.refuted?'none':'possible',proof}};
+    return {state:proof.refuted?'none':'possible',proof};
   }
-  return {examples,read,examine};
+  // A contradiction after identifying two names entails a necessary
+  // difference only in conjunction with a witness for the original job.
+  function examine(text,allowFresh=false,pair=null){
+    const data=read(text),result=evaluate(data,allowFresh);
+    const base={data,allowFresh,result};
+    if(pair===null)return base;
+    if(!Array.isArray(pair)||pair.length!==2||pair[0]===pair[1]||pair.some(x=>!data.names.includes(x)))
+      throw Error('Select two different blank names present in the table.');
+    const [left,right]=pair;
+    const domains={...data.domains};
+    const intersection=equality.meet(domains[left]??null,domains[right]??null);
+    if(intersection!==null)domains[left]=intersection;
+    delete domains[right];
+    const rows=data.rows.map(r=>({...r,cells:Object.fromEntries(Object.entries(r.cells)
+      .map(([key,x])=>[key,x.gap===right?{gap:left}:x]))}));
+    const joined=intersection?.length===0?{state:'none',why:'Their two ranges have no value in common.'}:
+      evaluate({...data,rows,domains},allowFresh);
+    const works=r=>!!(r.firstSuccess||r.proof?.witness);
+    const status=result.state==='none'?'impossible':works(joined)?'compatible':
+      joined.state!=='none'?'open':works(result)?'different':'conditional';
+    return {...base,comparison:{pair,status,joined}};
+  }
+  return {examples,read,examine,returning};
 })();
 if(typeof module!=='undefined')module.exports=Blanks;

@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
 const $=id=>document.getElementById(id);
-const ed=JSON.parse($('dataset').textContent),cases=ed.cases;
+const ed=JSON.parse($('dataset').textContent),cases=ed.cases.map(item=>({...item,columns:Trace.labels(item)}));
 const elem=tag=>document.createElement(tag);
 function h(tag,cl,txt){const e=elem(tag);if(cl)e.className=cl;if(txt!==undefined)e.textContent=txt;return e}
 const div=cl=>h('div',cl);
@@ -121,9 +121,11 @@ function study(id,trail=[]){
   modal(a.title,data);
 }
 function header(){
+  const intro=c.id==='switches'?'One switch sees a mark. Another hears a word. The detector points right when their settings differ. Can they meet all the selected directions?':
+    c.id==='waits'?'Compare what happened in each order with the reported effect of blocking a delivery. The last two columns belong to a separate continuation.':c.about;
   $('mast').replaceChildren(line(p('Fable Inquiry   /   '+(c.custom?'Supplied here':c.modes?'Deduction':'Archived evidence')+'   /   '+String(cases.indexOf(c)+1).padStart(2,'0'),'kicker'),
       button('Reset case',()=>{expanded=false;edit(Trace.blank(c),'compare',false);report('')},'link')),
-      h('h1','',c.title),p(c.about,'lead'));
+      h('h1','',c.title),p(intro,'lead'));
   if(tab!=='keep'&&(q.target!==c.target||raw(q.view)!==raw(c.view)||q.mode!==(c.modes?Object.keys(c.modes)[0]:'records')))
     $('mast').append(info('Current question',c.modes?c.modes[q.mode].label+' · '+c.columns[q.target]:
       'Could '+(q.view.length?list(q.view):'one constant answer')+' determine '+c.columns[q.target]+' for this selection?'));
@@ -277,8 +279,8 @@ function compare(a,box){
 function inspect(key){
   const s=Trace.locate(c,q,key),cell=s.cell,extra=key[0]==='@';
   const box=div();
-  if(cell.issue&&!s.out&&!q.hide.includes(key)){
-    box.append(p(cell.issue),p('This entry stays unavailable until the source has been reviewed.'),
+  if(s.problem&&!s.out&&!q.hide.includes(key)){
+    box.append(p(s.problem),p('This entry stays unavailable until the source has been reviewed.'),
       h('pre','',cell.src+' · '+cell.ptr),h('pre','',raw(cell.raw)));
     return modal(s.label,box);
   }
@@ -333,7 +335,7 @@ function grid(a,box){
     for(const k of [...keys,q.target]){
       const key=i+'.'+k,f=Trace.locate(c,q,key);
       const td=h('td',k===q.target?'target':'');
-      const b=press(button(f.out?'—':q.hide.includes(key)?'Withheld':f.cell.issue?'Unavailable':
+      const b=press(button(f.out?'—':q.hide.includes(key)?'Withheld':f.problem?'Unavailable':
         format(f.cell.v,k),()=>inspect(key)),f.hidden&&!f.out);
       b.setAttribute('aria-label',row.name+' · '+c.columns[k]+' · '+b.textContent);
       td.append(b);tr.append(td);
@@ -365,15 +367,14 @@ function trace(a,box){
   box.append(h('h3','','What the earlier calculation checked'));
   box.append(p('These checks follow the original claim. Changing the question above does not turn them into checks of the new claim. Excluded rows and withheld readings apply here too.','mini tight'));
   const audited=Trace.audit(c,q);
-  const unchecked=Trace.roundFive(c,q).some(r=>r.state!=='agrees');
   for(const [idx,step]of audited.entries()){
     const d=fold('',box,'check');
-    const literal=unchecked&&idx>0&&step.state==='fits';
-    d.firstChild.append(txt(step.state==='open'?'Open':step.state==='conflict'?'Disagrees':literal?'Reported values only':'Matches','badge '+(literal?'open':step.state)),txt(step.label));
+    const literal=step.reported;
+    d.firstChild.append(txt(literal?'Reported values only':step.state==='open'?'Open':step.state==='conflict'?'Disagrees':'Matches','badge '+step.state),txt(step.label));
     d.open=step.state!=='fits'||idx===0;
     if(literal)d.append(p('The stored statements match these tests. The effect reported at round five still needs checking.'));
     else if(step.state==='fits')d.append(p(step.note));
-    else d.append(p(step.state==='open'?'This comparison needs at least one excluded or withheld reading.':'The checked values disagree with the stated comparison.'));
+    else d.append(p(step.state==='open'?'A reading is unavailable, excluded or withheld.':'The checked values disagree with the stated comparison.'));
     for(const t of step.tests){
       const relation=div('rung');
       for(const [idx,s] of [t.left,t.right].entries()){
@@ -458,7 +459,8 @@ function write(){
     const res={...Trace.summary(c,q),consultation:Plan.solve(Trace,c,q),earlierMessage:Carry.solve(Trace,c,q),
       ...(q.skip.length?{extensions:{joint:Challenge.widen(Trace,c,q),plan:Plan.extend(Trace,c,q),keep:Carry.extend(Trace,c,q)}}:{}),
       ...(q.carry?.full?{grid:c.whole}:{})},text=[c.title,'',c.grant,'',
-        'Rule under consideration',c.modes?c.modes[q.mode].label:list(q.view),'Requested result · '+c.columns[q.target],
+        'Rule under consideration',c.modes?c.modes[q.mode].label:list(q.view),'Requested result · '+res.fields[q.target],
+        ...(res.scope?[res.scope]:[]),
         'Comparison · '+res.verdict+' on '+res.included+' of '+res.outOf+' rows',
         'A table that fits cannot establish how the recipient acted.',c.limit,'',
         'Keep compares the roles in earlierMessage separately from the simultaneous verdict. Rows in a full grid refer to the grid list, numbered from zero.',
@@ -507,7 +509,7 @@ async function read(file){
     const accepted=Recalculate.question(Trace,subject,packet,ed.logic);
     modal('Recalculate this question?',p(accepted.recalculation.change),
       p('This keeps your selections and note. Keep the original file and reader (75d2e59) for the earlier answer.'+
-        (subject.custom?' The rows are supplied assumptions and will replace your current table.':'')),
+        (subject.custom?' This file supplies the whole table. There is no independent copy to check against. These rows will replace your current table.':'')),
       h('pre','','Saved rules · '+packet.logic+'\nCurrent rules · '+ed.logic),
       button('Recalculate',()=>{close();restoreQuestion(subject,accepted)},'primary'));
   }catch(e){refused(e)}
@@ -550,6 +552,7 @@ $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. S
 function route(){
   const dest=location.hash.slice(1);
   if(dest==='memory'){if(!$('mast').firstChild)select(cases[0].id);reviewMemory();return}
+  if(dest==='pairs'){if(!$('mast').firstChild)select(cases[0].id);pairSheet();return}
   if(dest==='blanks'){if(!$('mast').firstChild)select(cases[0].id);blankSheet();return}
   if(dest==='copies'){select('arrival');arrivalTry(2);return}
   if(['twogroups','revision','seven','repeated','repair','words','changes','rectangle'].includes(dest)){

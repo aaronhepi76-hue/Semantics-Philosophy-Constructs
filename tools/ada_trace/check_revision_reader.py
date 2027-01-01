@@ -1,0 +1,149 @@
+"""Offline controls and exported claims. No trials or journal writes."""
+import argparse
+import json
+from pathlib import Path
+from shutil import which
+from playwright.sync_api import sync_playwright
+from build import HERE, ROOT, encode, html
+
+DB = json.loads((HERE/'edition.json').read_bytes())
+CURRENT = (ROOT/'reports/ada-as-a-whole/Trace.html').read_text()
+SAVED = ROOT/'reports/breaking-trace/questions/arrival-2.json'
+
+
+def altered():
+    # Deliberately inconsistent catalogue for a display test only.
+    data=json.loads((HERE/'edition.json').read_bytes())
+    cases={c['id']: c for c in data['cases']}
+    r=cases['waits']['rows'][1]['cells']
+    r['blocked']['v']=r['blocked']['raw']=r['intact']['v']
+    r['retained']['v']=r['retained']['raw']=[]
+    high=cases['switches']['rows'][3]['cells']['both']
+    high['v']=0
+    high['raw']='| High | High | The two high responses must agree |'
+    return html(encode(data))
+
+
+def exercise(br, width, dest, changed):
+    errors=[]
+    page=br.new_page(viewport={'width':width,'height':884},offline=True)
+    page.set_default_timeout(5000)
+    page.on('request',lambda r:errors.append(r.url))
+    page.on('pageerror',lambda e:errors.append(str(e)))
+    page.route('**/*',lambda r:r.abort())
+    page.set_content(altered() if changed else CURRENT)
+    get=page.locator
+    def pick(key):
+        if width<=800:page.click('#browse')
+        i=next(i for i,c in enumerate(DB['cases']) if c['id']==key)
+        get('#cases button').nth(i).click()
+    def press(text):
+        page.get_by_role('button',name=text,exact=True).click()
+    def shot(key):
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(key,width)
+        assert page.evaluate('!document.querySelector("dialog").open || document.querySelector("dialog").scrollWidth<=document.querySelector("dialog").clientWidth+1'),(key,width)
+        if dest:page.screenshot(path=dest/f'{key}-{width}.png')
+    def download(button):
+        with page.expect_download() as f:press(button)
+        return Path(f.value.path()).read_text()
+    if changed:
+        assert get('#reviewWarning').is_visible()
+        pick('switches')
+        assert 'Check the switch requirements' in get('#answer').inner_text()
+        shot('changed-switch')
+        press('Save')
+        report=download('Download trace')
+        assert 'Requested result · Required direction in the switch table' in report and 'differ from the original task' in report
+        assert 'Requested result · Right for two highs' not in report
+        pick('waits')
+        press('Trace')
+        assert get('.check .badge.open').count()==3
+        assert 'Disagreement' in get('.evidenceCheck').inner_text()
+        shot('changed-report')
+        press('Save')
+        report=download('Download trace')
+        assert report.count('"status": "reported-only"')==2
+        press('Records')
+        if not get('tbody button').filter(has_text='Unavailable').count():press('All fields')
+        get('tbody button').filter(has_text='Unavailable').first.click()
+        assert 'four stated retention values' in get('#modal').inner_text()
+    else:
+        assert not get('#reviewWarning').is_visible()
+        if width<=800:page.click('#browse')
+        page.click('#pairs')
+        verdict=get('.pairVerdict')
+        assert '0 of 2 work' in verdict.inner_text()
+        shot('pair-memory')
+        press('Change one input')
+        assert '2 of 2 work' in verdict.inner_text()
+        assert 'Earlier AB again|?a|AD|quiet' in download('Save these rows')
+        shot('pair-changed')
+        press('All three rows')
+        assert '0 of 2 work' in verdict.inner_text()
+        press('Inspect the calculation as rows')
+        assert 'have to differ' in get('.blankResult').inner_text()
+        page.keyboard.press('Escape')
+        if width<=800:page.click('#browse')
+        page.click('#blanks')
+        press('A chain of three')
+        result=get('.blankResult')
+        assert 'No filling works' in result.inner_text()
+        shot('blank-worksheet')
+        press('An earlier difference')
+        assert 'No shared value works' in result.inner_text()
+        press('What if any fresh label is allowed?')
+        assert 'have to differ' in result.inner_text()
+        result.scroll_into_view_if_needed()
+        shot('difference')
+        answer=json.loads(download('Download this derivation'))
+        assert answer['comparison']['status']=='different' and answer['rules']==DB['logic']
+        press('Remove the extra permission')
+        assert 'No shared value works' in result.inner_text()
+        for name,phrase in [('Shared value','No filling works'),('Independent values','unknown'),
+                            ('Two values','0 of 2'),('Three values','1 of 3'),
+                            ('One range missing','All 2 choices')]:
+            press(name)
+            assert phrase in result.inner_text(),result.inner_text()
+        get('#blankTable').fill('Row|in|out\nA|?x|?x\nB|?x|?x')
+        press('Check these rows')
+        assert 'unknown' in result.inner_text()
+        press('Open the archived arrival example')
+        hypotheses=get('.hypothesis')
+        assert hypotheses.count()==2
+        tied=hypotheses.first
+        assert 'Every filling fails' in tied.inner_text() and '24' not in tied.inner_text()
+        assert 'Range missing' in hypotheses.last.inner_text()
+        tied.scroll_into_view_if_needed()
+        shot('same-step')
+        press('Hide one time')
+        assert 'at 24' in tied.inner_text() and '0 of 1' in tied.inner_text()
+        pick('partners')
+        get('#file').set_input_files(SAVED)
+        get('#modal').get_by_text('Recalculate this question?').wait_for()
+        page.keyboard.press('Escape')
+        assert DB['cases'][0]['title']==get('h1').inner_text()
+        get('#file').set_input_files(SAVED)
+        press('Recalculate')
+        assert 'Recalculated from rules' in get('#alert').inner_text()
+        press('Gaps')
+        assert 'Every filling fails' in tied.inner_text()
+        press('Save')
+        text=download('Download trace')
+        assert DB['logic'] in text and json.loads(SAVED.read_bytes())['logic'] in text
+    assert not errors,errors
+    page.close()
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--screens',type=Path)
+    parser.add_argument('--widths',type=int,nargs='+',default=[1280,375,320,768,900])
+    args=parser.parse_args()
+    if args.screens:args.screens.mkdir(parents=True,exist_ok=True)
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(executable_path=which('chromium'),headless=True)
+        for w in args.widths:
+            for flag in (False,True):
+                exercise(browser,w,args.screens,flag)
+            print(w,'px original and changed evidence passed',flush=True)
+        browser.close()
