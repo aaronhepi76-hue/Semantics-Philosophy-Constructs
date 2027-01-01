@@ -70,6 +70,13 @@ def exercise(br, width, dest, changed):
     else:
         assert not get('#reviewWarning').is_visible()
         if width<=800:page.click('#browse')
+        page.click('#writes')
+        get('.oeOptional button').click()
+        assert 'Selected writes · 2, 4.' in get('.oeResult').inner_text()
+        get('.oeOptional button').click()
+        assert 'Selected writes · 2.' in get('.oeResult').inner_text()
+        page.keyboard.press('Escape')
+        if width<=800:page.click('#browse')
         page.click('#occasion')
         pair=get('.oeReplies strong')
         assert pair.all_inner_texts()==['0','1']
@@ -238,11 +245,26 @@ def illustrated(br, width, dest):
     shot('messages')
     get('.oeChoose button').last.click()
     assert get('.oeTable tr').count()==9
-    for route,selector in [('occasion','.oeReplies'),('messages','.oeChoose'),('starts','.orderGrid'),
+    written=get('#writeFigure')
+    written.evaluate("e=>e.scrollIntoView({block:'center'})")
+    shot('writes')
+    assert 'Selected writes · 2.' in written.inner_text()
+    written.locator('.oeOptional button').click()
+    assert 'Selected writes · 2, 4.' in written.inner_text()
+    written.get_by_text('Eight',exact=True).click()
+    assert '8 possible write histories' in written.inner_text()
+    written.get_by_text('Later 1',exact=True).click()
+    assert 'Last write could be at · 5' in written.inner_text()
+    get('#writeFigure input').last.fill('-1101')
+    assert 'No history fits' in written.inner_text()
+    for route,selector in [('occasion','.oeReplies'),('messages','.oeChoose'),('starts','.orderGrid'),('writes','.oeOptional'),
                            ('pairs','.pairChoices'),('blanks','.blankSheet'),('copies','.hypothesis')]:
         get('[data-example="'+route+'"]').first.click()
         frame=page.frame_locator('#interactive iframe')
         frame.locator(selector).first.wait_for(state='visible')
+        if route=='writes':
+            frame.locator('.oeOptional button').click()
+            assert 'Selected writes · 2, 4.' in frame.locator('.oeResult').inner_text()
         if route=='starts':
             shot('embedded')
             with page.expect_download() as doc:

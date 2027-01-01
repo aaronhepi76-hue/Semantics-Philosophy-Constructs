@@ -31,3 +31,8 @@
   .oeSwitches button{padding:10px 2px}
   dialog:has(.occasionFigure){padding:18px 14px}
 }
+.oeField{display:block;font-size:.9rem;font-weight:600}
+.oeField input{width:100%;max-width:100%;font:normal 1.05rem/1.5 monospace;letter-spacing:.1em;padding:7px 10px;background:#fff;border:1px solid #95aca2;color:#153c35;border-radius:7px;margin:.32rem 0 .74rem}
+.oeOptional{display:flex;flex-wrap:wrap;gap:6px}
+.oeOptional [aria-pressed=true]{background:var(--deep);color:#fff}
+.oeOptional button{flex:1 0 8em}

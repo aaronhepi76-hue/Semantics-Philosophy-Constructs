@@ -16,6 +16,7 @@ READER = ROOT / 'reports/ada-as-a-whole/Trace.html'
 ITEMS = {
     HOME/'README.md': ('account', 'What the two answers concern'),
     ROOT/'papers/which-change-was-entered.md': ('act', 'What has to survive an interruption?'),
+    ROOT/'papers/when-writing-changes-nothing.md': ('again', 'What if writing changes nothing?'),
     ROOT/'papers/when-the-next-reading-settles-it.md': ('later', 'Which delivery settles an earlier one?'),
     ROOT/'papers/can-two-blanks-be-equal.md': ('blanks', 'A correction about two unknowns'),
     ROOT/'papers/which-order-survives.md': ('orders', 'The argument for any number of steps'),
@@ -33,7 +34,7 @@ width:min(1200px,98vw);height:96dvh;max-width:100%;max-height:100dvh}
 #interactive button{margin:3px 10px 3px auto;cursor:pointer;color:#11483e;
 font:600 .92rem system-ui;border:0;background:#e6f2e9;border-radius:6px;padding:10px 15px}
 a[data-example]{font-family:system-ui;font-size:.94em;font-weight:600}
-a[data-example]::after{content:' ↗'}
+a[data-example]::after{content:' →'}
 #contents{padding:1em 1.2em}#contents summary{cursor:pointer;font-weight:650}
 @media(max-width:580px){#interactive{border-radius:0;height:100dvh;width:100vw}}
 """
@@ -41,6 +42,7 @@ SCRIPT = """
 'use strict';
 entryIllustration(document.getElementById('entryFigure'));
 messagesIllustration(document.getElementById('messageFigure'));
+writeIllustration(document.getElementById('writeFigure'));
 const pane=document.getElementById('interactive');
 document.getElementById('leave').onclick=()=>pane.close();
 let frame,active,ready=false;
@@ -86,7 +88,8 @@ def build():
         title = md.splitlines()[0][2:]
         md = md.split('\n', 1)[1].strip()+'\n'
         plain.append(f'{n:02}    {title.upper()}\n\n' +
-                     text_part(re.sub(r'\[([^\]\n]+)\]\(([^)]+)\)', r'\1', md), key))
+                     text_part(re.sub(r'\[([^\]\n]+)\]\(([^)]+)\)', r'\1', re.sub(
+                         r'^\[[^\]\n]+\]\([^\n]+?\)\s*$', '', md, flags=re.M)), key))
         frag = render(md, 'html5', key)
 
         def jump(m):
@@ -97,13 +100,13 @@ def build():
             assert path.is_file() and not path.is_symlink(), name
             if path == READER:
                 route = target.fragment
-                assert route in ('occasion', 'messages', 'starts', 'copies', 'pairs', 'blanks')
+                assert route in ('occasion', 'messages', 'starts', 'copies', 'pairs', 'blanks', 'writes')
                 return '<a href="#interactive-guide" data-example="'+route+'"'
             if path in ITEMS:
                 dest = ITEMS[path][0]+('-'+unquote(target.fragment) if target.fragment else '')
             else:
                 assert name.startswith(('reports/', 'papers/', 'experiments/', 'agenda/', 'tools/ada_trace/'))
-                assert path.suffix in {'.md', '.py', '.js'}
+                assert path.suffix in {'.md', '.py', '.js', '.json', '.csv'}
                 if name not in refs:
                     refs[name] = ('src-'+str(len(refs)+1), path.read_text())
                 dest = refs[name][0]
@@ -117,7 +120,7 @@ def build():
         if key == 'account':
             head += '<p class="date">1 January 2027 · Memory and observation</p>'
             frag = frag.replace('<h2 ', '<nav id="contents"><details><summary>Contents and proofs</summary><ol>CHAPTERS</ol><a href="#sources">Project sources</a></details></nav><h2 ', 1)
-            for mode, dest in [('occasion', 'entryFigure'), ('messages', 'messageFigure')]:
+            for mode, dest in [('occasion', 'entryFigure'), ('messages', 'messageFigure'), ('writes', 'writeFigure')]:
                 anchor = r'(<p><a href="#interactive-guide" data-example="'+mode+r'">[^<]+</a></p>)'
                 frag, hits = re.subn(anchor, '<div id="'+dest+'"></div>\n'+r'\1',frag)
                 assert hits == 1

@@ -30,6 +30,29 @@ const Occasions=(()=>{
     }
     return [...byReply.values()];
   }
-  return {entry,groups};
+  // Read a supplied log. A dash is the empty store, never a signal.
+  // Count completed transmissions, ignoring permissions on nonchanges.
+  function writes(deliveries,contents){
+    if(typeof deliveries!=='string'||typeof contents!=='string'||
+       deliveries.length!==contents.length||!(/^[0-9]{1,256}$/).test(deliveries)||
+       !(/^[0-9-]{1,256}$/).test(contents))
+      throw Error('Give one digit per reading and one digit or dash per stored value. Use the same length, from 1 to 256.');
+    const fail=(i,why)=>({deliveries,contents,possible:false,position:i+1,why});
+    if(contents[0]!=='-')return fail(0,'The first reading sets up the comparison. The store must be empty.');
+    const forced=[],free=[];
+    for(let i=1;i<deliveries.length;i++){
+      const prior=deliveries[i-1],old=contents[i-1],now=contents[i];
+      if(deliveries[i]===prior){
+        if(now!==old)return fail(i,'An unchanged reading cannot offer a write.');
+      }else if(now!==old){
+        if(now!==prior)return fail(i,'A change can enter only the value just left.');
+        forced.push(i+1);
+      }else if(prior===old)free.push(i+1);
+    }
+    const final=forced.at(-1);
+    const latest=final?[final,...free.filter(i=>i>final)]:[];
+    return {deliveries,contents,possible:true,forced,free,latest,histories:(1n<<BigInt(free.length)).toString()};
+  }
+  return {entry,groups,writes};
 })();
 if(typeof module!=='undefined')module.exports=Occasions;

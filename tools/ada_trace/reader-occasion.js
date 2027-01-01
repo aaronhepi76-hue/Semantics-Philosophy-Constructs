@@ -87,3 +87,58 @@ function messagesIllustration(root){
     make('p','oeHint','The same unknown operation on 0 and 1 is applied twice each time. If both values appear, each start equals its delivery. Otherwise the required response is open. Which start is wanted?'),controls,results);
   show(0);
 }
+function writeIllustration(root){
+  const node=(tag,cl,text)=>{const e=document.createElement(tag);e.className=cl;
+    if(text!==undefined)e.textContent=text;return e};
+  const btn=(name,fn)=>{const b=node('button','',name);b.type='button';b.onclick=fn;return b};
+  const results=node('div','oeResult'),examples=node('div','oeChoose');
+  root.classList.add('occasionFigure');
+  root.append(node('p','oeLabel','WHAT THE RECORD LEAVES OPEN'),
+    node('p','oeHint','Use one digit per delivery. A dash is the empty store. On each change the value just left can be written or blocked. Count a write even when the content stays the same.'));
+  function input(label,value){
+    const name=node('label','oeField',label),item=node('input','');
+    item.type='text';item.value=value;item.autocomplete='off';item.spellcheck=false;
+    item.oninput=show;name.append(item);root.append(name);return item;
+  }
+  const x=input('Deliveries','0101'),r=input('Contents after each delivery','-000');
+  function show(){
+    results.replaceChildren();
+    for(const b of examples.children)b.setAttribute('aria-pressed',String(b.dataset.record===x.value+'/'+r.value));
+    let facts;
+    try{facts=Occasions.writes(x.value,r.value)}
+    catch(e){results.append(node('p','oeWhy',e.message));return}
+    if(!facts.possible){
+      results.append(node('p','oeWhy','No history fits. At delivery '+facts.position+' · '+facts.why));return;
+    }
+    const {free,forced,latest,histories}=facts;
+    const positions=items=>items.length?items.join(', '):'none';
+    results.append(node('h3','oeHeadline',histories+(histories==='1'?' possible write history':' possible write histories')),
+      node('p','oeWhy','Certain writes at deliveries · '+positions(forced)),
+      node('p','oeWhy','Last write could be at · '+positions(latest)));
+    if(!free.length){
+      results.append(node('p','oeHint','The record settles every write under these rules.'));return;
+    }
+    const switches=node('div','oeOptional'),current=node('p','oeWhy');
+    function update(){
+      const chosen=free.filter((_,i)=>switches.children[i].getAttribute('aria-pressed')==='true');
+      const items=[...forced,...chosen].sort((a,b)=>a-b);
+      current.textContent='Selected writes · '+positions(items)+'. The same stored record results.';
+    }
+    for(const i of free){
+      const b=btn('',()=>{toggle();update()});
+      function toggle(){
+        const on=b.getAttribute('aria-pressed')!=='true';
+        b.setAttribute('aria-pressed',String(on));b.textContent=(on?'Write at ':'Block at ')+i;
+      }
+      b.setAttribute('aria-pressed','true');toggle();switches.append(b);
+    }
+    update();
+    results.append(node('p','oeHint','At each of these deliveries either action works. Tap to switch between them.'),switches,current);
+  }
+  for(const [title,d,c] of [['Four','0101','-000'],['Eight','01010101','-0000000'],['Later 1','01010','-0001']]){
+    const b=btn(title,()=>{x.value=d;r.value=c;show()});
+    b.dataset.record=d+'/'+c;examples.append(b);
+  }
+  results.setAttribute('aria-live','polite');
+  root.append(examples,results);show();
+}

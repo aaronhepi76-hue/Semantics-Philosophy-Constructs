@@ -120,3 +120,44 @@ for(let i=0;i<8;i++){
   }
 }
 console.log('32 registration patterns and all eight histories for each of the three uses passed.');
+// Exhaustive binary records, including infeasible reported register histories.
+// Produce the possible records from the permitted write sets, independently
+// of the worksheet's inference from a record to the acts it could conceal.
+let visible=0,admitted=0;
+for(let t=1;t<=6;t++){
+  for(const mask of list(2**t)){
+    const word=mask.toString(2).padStart(t,'0');
+    const possible=new Map();
+    const offers=list(t).filter(i=>i&&word[i]!==word[i-1]);
+    for(const selection of list(2**offers.length)){
+      const acts=offers.filter((_,i)=>selection>>i&1);
+      let old='-',record='';
+      for(const i of list(t)){
+        if(acts.includes(i))old=word[i-1];
+        record+=old;
+      }
+      if(!possible.has(record))possible.set(record,[]);
+      possible.get(record).push(acts.map(i=>i+1));
+    }
+    for(const code of list(3**t)){
+      const log=code.toString(3).padStart(t,'0').replaceAll('2','-');
+      const ans=A.writes(word,log),all=possible.get(log);
+      assert.equal(ans.possible,!!all);
+      visible++;
+      if(!all)continue;
+      admitted++;
+      assert.equal(ans.histories,String(all.length));
+      assert.deepEqual(ans.forced,all[0].filter(i=>all.every(seq=>seq.includes(i))));
+      const set=xs=>[...new Set(xs)].sort((a,b)=>a-b);
+      assert.deepEqual(ans.free,set(all.flat()).filter(i=>!ans.forced.includes(i)));
+      assert.deepEqual(ans.latest,set(all.filter(x=>x.length).map(x=>x.at(-1))));
+    }
+  }
+}
+const many=A.writes('01'.repeat(128),'-'+'0'.repeat(255));
+assert.equal(many.histories,String(1n<<127n));
+assert.deepEqual(A.writes('01201','-0000').latest,[2,5]);
+assert.deepEqual(A.writes('01010','-0001').latest,[5]);
+for(const pair of [['',''],['01','-'],['a','-'],['010','-0a'],['1'.repeat(257),'-'.repeat(257)]])
+  assert.throws(()=>A.writes(...pair));
+console.log({visible,admitted});

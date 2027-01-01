@@ -23,6 +23,10 @@ const find=id=>{
 };
 function check(argv,env){
   const args=argv.slice();
+  if(args[0]==='--writes'){
+    if(args.length!==3)throw Error('Use --writes followed by the deliveries and stored values.');
+    return {rules:d.logic,record:require('./occasion.js').writes(args[1],args[2])};
+  }
   if(args[0]==='--starts'){
     if(![5,6].includes(args.length)||(args.length===6&&args[5]!=='--stages'))
       throw Error('Use --starts n k a b and optionally --stages.');

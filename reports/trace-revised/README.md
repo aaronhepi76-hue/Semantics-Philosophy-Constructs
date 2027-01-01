@@ -20,7 +20,19 @@ The first result concerns an earlier act. The second concerns the changes in the
 
 There is a limit. Suppose a third device has a record of every interruption. It could recalculate the surviving value too. So we can rule out an explanation using only the readings. We still need to establish which information reached the later activity and how it used it. [The complete argument](../../papers/which-change-was-entered.md)
 
-## 2. A mistake about two unknown values
+## 2. What if the entry itself never changes?
+
+Add one more reading. We now have **0, 1, 0, 1**. Register the first change and miss the second. The entry says 0.
+
+When the last 1 arrives, the value just left is 0 again. The operation could write 0 over 0. It could also leave the entry alone. We could watch the value after every delivery and still fail to tell these histories apart.
+
+[Which writes can this record hide?](../ada-as-a-whole/Trace.html#writes)
+
+Here I have deliberately assumed there is a write whenever an offer is enabled. If we were trying to find out whether a machine actually does this, that assumption would settle our question for us. A rival could check the content first and skip every redundant write. Both devices would correct any mismatch we introduced **before** that check. A change **after** the decision but before its effect might distinguish them, if such an opportunity exists.
+
+[How much an entire record can conceal, and what is already in the archive](../../papers/when-writing-changes-nothing.md)
+
+## 3. A mistake about two unknown values
 
 I was trying to improve the reader's treatment of missing information. It had stopped when a number was missing even though the argument needed only that two copies of the number had to agree.
 
@@ -33,7 +45,7 @@ With three values, either starting position can have any of them. Yet only five 
 [See all the possible pairs](../ada-as-a-whole/Trace.html#starts) · [What was supplied in the four rows](../../papers/can-two-blanks-be-equal.md) · [The proof for any number of steps](../../papers/which-order-survives.md)
 
 The correction matters. Listing every value that each position could have taken, even with a note that they must differ, can discard a real restriction on how they could occur together. The reader can now show these combinations for any selected two blanks after a completed finite search. Two at a time need not capture an entire arrangement.
-## 3. Can another reading tell us what the first one was?
+## 4. Can another reading tell us what the first one was?
 
 Under those same binary conditions, a first delivery of 0 leaves the starting value uncertain. A later delivery of 1 rules out the constant rules. So we can now tell that the earlier delivery started at 0. We never went back to its source.
 
@@ -51,7 +63,7 @@ The operation in section 1 avoids supplying a position to the later process. The
 
 Move the comparison outside the part we are counting. Let that part receive the new value and a signal that says whether a write **actually occurred**. Three states now suffice throughout. When a write succeeds, save the opposite of the new value. Otherwise leave the entry alone. The incoming signal already carries the result of work done elsewhere.
 
-## 4. How this changes the account of Ada
+## 5. How this changes the account of Ada
 
 We should distinguish four statements.
 
@@ -69,7 +81,7 @@ For [memory to supply a fresh contact](../memory-as-environment/README.md), we h
 **What was constructed.** The investigator's reader derives exclusions, produces example assignments and groups early histories by what later replies require. The earlier Ada machines remain as they were. No new Ada experiment was conducted.
 
 **What I infer.** A complete account of memory for this layer needs to say which distinctions can be formed, which ones have to remain accessible while an activity is still changing, and which survive into a later use. Asking how much information remains at the end alone misses the middle question. None of this requires Ada to criticise an explanation or justify a belief.
-## 5. What the reader can now check
+## 6. What the reader can now check
 
 The [earlier challenges](../breaking-trace/README.md) remain reproducible. The three principal changes are these.
 

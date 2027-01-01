@@ -424,6 +424,14 @@ function occasionSheet(messages=false){
     p('The investigator supplied these requirements. This is a comparison of two explanations on paper. It does not establish which operation an Ada uses.','mini tight'));
 }
 $('occasion').onclick=()=>occasionSheet();
+function writeSheet(){
+  hideDrawer();
+  const view=div('');
+  writeIllustration(view);
+  modal('Was the same value written again?',view,p('These cases assume every enabled offer writes. They do not establish that a mechanism actually writes redundant values.','mini'),
+    button('Compare the interruption at three readings',()=>occasionSheet(),'link'));
+}
+$('writes').onclick=writeSheet;
 /*PLAN_VIEW*/
 /*BOUNDS_VIEW*/
 function render(){
@@ -567,6 +575,7 @@ function route(){
   if(dest==='memory'){if(!$('mast').firstChild)select(cases[0].id);reviewMemory();return}
   if(dest==='pairs'){if(!$('mast').firstChild)select(cases[0].id);pairSheet();return}
   if(dest==='occasion'||dest==='messages'){if(!$('mast').firstChild)select(cases[0].id);occasionSheet(dest==='messages');return}
+  if(dest==='writes'){if(!$('mast').firstChild)select(cases[0].id);writeSheet();return}
   if(dest==='starts'){if(!$('mast').firstChild)select(cases[0].id);startSheet();return}
   if(dest==='blanks'){if(!$('mast').firstChild)select(cases[0].id);blankSheet();return}
   if(dest==='copies'){select('arrival');arrivalTry(2);return}

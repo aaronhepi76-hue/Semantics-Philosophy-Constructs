@@ -26,6 +26,8 @@ node tools/ada_trace/check_orders.js
 node tools/ada_trace/cli.js --starts 3 2 1 0
 node tools/ada_trace/cli.js --starts 3 2 1 0 --stages
 python3 -ISB tools/ada_trace/check_coverage.py
+node tools/ada_trace/cli.js --writes 0101 -000
+python3 -ISB tools/ada_trace/check_writes.py
 ```
 
 For a table of your own, use a heading, rows and an optional set of finite ranges after an empty line. Save these lines in a plain text file.
@@ -48,6 +50,8 @@ Use `node tools/ada_trace/cli.js --blanks FILE '?a' '?b'` with the file's path i
 - The equality check tries 4,096 labelled three-row tables with a single input and 25 choices of restrictions per table, including choices on unused names. These 102,400 comparisons contain repeated effective problems. The equality argument rejects 29,220. Enumeration finds another 960 impossibilities. Of these, 900 have both ranges supplied, out of 65,536 such comparisons. The remaining 60 omit a range for a name absent from the rows. Every blank actually present in these 960 comparisons has a finite range. The two techniques serve different purposes. A separate mixed-range example exercises finite cases when other ranges are unknown. The same check covers 5,404 questions about whether two blanks can agree and a further 10,808 comparisons with only one range supplied. It tests both orders. In the display, repeated spaces within a value use the visible escape `\u0020` for each space. Downloads retain the actual strings.
 - The order check enumerates all functions on 2 to 7 symbols and compares the two-step counts and the possible pairs through 24 steps. It checks 36 settings of the ordinary worksheet and the 32 patterns of three binary deliveries with two registration permissions. [The proof](../../papers/which-order-survives.md) supplies the general conclusion.
 - The memory check groups early histories by their exact replies to common continuations. It also groups them by the proposed descriptions. It tests each direction of the claimed agreement. Its 579 partition comparisons include early cuts, different stopping conditions and suppressed registrations. Counts of comparisons include repetitions across lengths. The separate recorder supplied with the comparison result is checked against 10,922 delivery and permission sequences of lengths one to seven. [Precise cases and limits](../../tools/ada_trace/check_coverage.py)
+- For the repeated write, one digit gives each delivered symbol and one digit or a dash gives each resulting content. The dash is reserved for empty. The reader takes up to 256 positions, using digits 0 through 9. For deliveries 0101 and contents -000 it returns one certain write at position 2 and one optional write at position 4. Either can be the last. The independent check groups 196,073 combinations of delivery string and write positions into 150,755 distinct records. It uses every length through 10, 7 and 6 with two, three and four values respectively. It checks both ways of identifying the final write, the maximum for each length, the timing of a substitution and specific archived values. The general proof is in [When another write leaves the value unchanged](../../papers/when-writing-changes-nothing.md).
+
 ## Evidence, project memory and presentation
 
 ```sh
