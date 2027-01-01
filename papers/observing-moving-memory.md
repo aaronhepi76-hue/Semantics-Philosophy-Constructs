@@ -48,7 +48,11 @@ For m = 1, consider the following passage. A single opening moves from A to B st
 | 4 | C | Closed | B and C |
 | 5 | A | Closed | B and A |
 
-The first two sightings are of the same opening. The third closure settles Same. A rule that merely avoids the last site could keep visiting A, B, A on a steady arrangement with its opening at A. It would see two openings in three contacts. The distinction between the two kinds of inhibition matters to this construction. We have no proof that these particular inhibitions are necessary.
+The first two sightings are of the same opening. The third closure is when this counter gives Same. A more attentive use of the site order could already settle **this** example after contact four. A single closure would have had to move from A to C between contacts three and four. That leaves it at A from the outset, incompatible with the first opening.
+
+Here is a passage where all five are really needed with this choice of sites. The sites A B C A give open, closed, open, closed. The single opening could have occupied A A C C. Or the single closure could have occupied B B B A. Each has already moved once. The next site B gives closed in the first history and open in the second.
+
+A rule that merely avoids the last site could keep visiting A, B, A on a steady arrangement with its opening at A. It would see two openings in three contacts. The distinction between the two kinds of inhibition matters to this construction. We have no proof that these particular inhibitions are necessary.
 
 ## 3. No procedure with these senses can guarantee fewer contacts
 
@@ -77,13 +81,25 @@ In general, for **exactly three sites** a fixed order needs **4m + 3** contacts 
 | 2 | 7 | 11 |
 | m | 2m + 3 | 4m + 3 |
 
-The limitation to three sites in the last column is essential. If at least 2m + 3 sites are available, simply inspect that many distinct sites once each. Every further exceptional sighting costs a move. The same counting argument as in section 2 works without feedback. With three sites and m positive, feedback can replace **some of the distinct places** that would otherwise be useful. No improvement in what each individual contact senses was required.
+### How many sites remove the advantage of feedback?
+
+A fixed order can match **2m + 3** contacts exactly when there are at least **m + 3 sites**. For example, one allowed move and four sites suffice with A B C D A. This uses a repeated site.
+
+For sufficiency, cycle through m + 3 sites. If the two histories agree, every request must be covered by one of the markers of section 3. Each has at most m + 1 stretches on which it stays put. No such stretch can cover two requests. Between two visits to its site there are at least m + 2 distinct other sites to cover. The other marker can occupy at most m + 1 sites throughout the history. Hence the markers can cover at most 2m + 2 contacts. After the prescribed 2m + 3 contacts only one setting can fit. A deterministic recipient can map the finite reply lists to their unique settings. This is a sufficiency proof. It gives no small bound on the memory needed for that mapping.
+
+For necessity let q ≤ m + 2. Take any fixed list of 2m + 3 contacts. Among the first m + 3 requests there is a repeated site. Take a closest such pair, d steps apart. If adjacent, remove one and apply section 3, inserting the omitted contact with both markers still. Otherwise, hold one marker at that site across the interval. The d − 1 interior sites are distinct from it. The other marker can cover them using d − 2 moves, at most m. Hold this other marker still at the two ends of the interval relative to its nearest interior position.
+
+Extend that pair of histories outwards, to the left and to the right. Whenever a request is uncovered, move a marker with a spare move onto it. There are 2m + 2 − d requests left and exactly that many combined moves left. The construction can be read in ordinary time order after it is complete. Opposite settings can therefore still agree on the entire list.
+
+The advantage is relative to a fixed allowance of contacts. We have shown one way that a change in which sites can be contacted compensates for fewer sites. We have not counted the cost of implementing either controller.
 
 ## 5. What if Ada has no bound on the changes?
 
-If any finite number of moves is possible, no deterministic procedure can guarantee a final correct commitment in finite time. Take any finite sequence of replies on which it would commit. At every contact we can put the single opening under the chosen site when the reply is open and elsewhere when it is closed. Or put the single closure there when the reply is closed and elsewhere when it is open. In both histories stop all movement immediately afterwards. Even a promise that motion **eventually stops** leaves both histories possible at the moment of commitment.
+If **every finite sequence of exceptional positions can occur and then hold still**, no deterministic procedure can guarantee a final correct commitment in finite time. Take any finite sequence of replies on which it would commit. At every contact we can put the single opening under the chosen site when the reply is open and elsewhere when it is closed. Or put the single closure there when the reply is closed and elsewhere when it is open. In both histories stop all movement immediately afterwards. Even a promise that motion **eventually stops** leaves both histories possible at the moment of commitment.
 
 There is still a useful difference between making a final commitment and keeping a provisional route in use.
+
+For the next two claims contacts continue. A provisional route is required after every contact. The route produces no feedback about whether it was right and does not alter the allowable motion.
 
 **A revisable route.** Keep the two inhibitions. After each contact prepare Different on open and Same on closed. If there were m moves in the whole history, at most m + 1 contacts ever prepare the wrong route. This follows directly from counting exceptional sightings. The mechanism does not need the number m. For instance with one move allowed and priority A, B, C, leave the only opening at C while the contacts alternate A and B. Move it to the next requested site on the last contact of an arbitrarily long finite record. The provisional route will be wrong there.
 
@@ -97,18 +113,20 @@ An irrevocable act cannot rely on the promise that a provisional setting will ev
 
 If exactly the same unknown permutation is applied between **every** pair of contacts, its repeated application returns all paths to their original sites after q factorial steps. Each cycle length is at most q and divides that number. Inspect three different sites that far apart, ignoring intervening contacts. The three answers now refer to the same layout. At three sites, contacts 1, 7 and 13 suffice. This uses the supplied regularity and the ability to count intervening steps. Arbitrarily many moves need not defeat observation.
 
+Even with eventual rest, the *number* of possible moves alone is insufficient to tell the cases apart. Suppose a fixed unknown permutation repeats for any finite number of steps and then stops. At three sites use three disjoint blocks of thirteen contacts. In each block inspect A, B, C at positions 1, 7 and 13 within that block. At most one block mixes the two regimes. Take the majority of the three block majorities. The result is exact. A cycle through three sites before stopping allows every finite move count. It excludes many sequences of positions.
+
 ## 6. Which conclusion survives?
 
 A response to the total number of open paths at once would settle the setting immediately. The lower bounds concern a part with sequential access only. There is no contradiction between a memory containing the answer continuously and an inspector never being able to settle it.
 
 | What can happen with three paths? | Can this part always recover the earlier setting? |
 | --- | --- |
-| One unknown stable reversal of a path is allowed | No. Two opposite earlier settings can leave the very same present pattern. |
+| Zero or one unknown stable reversal of a path | No. Two opposite earlier settings can leave the very same present pattern. |
 | One unknown relocation of the exception is allowed | Yes. Five contacts with feedback suffice and are necessary. |
-| Any finite number of relocations, with no known limit | No guaranteed final decision. A revisable route can settle. |
+| Any finite sequence of positions, then rest | No guaranteed final decision. A revisable route can settle. |
 | One fixed permutation applied on every step | Yes, given the step count. |
 
-The [stable damage argument](remembering-a-mistake.md#stable-damage) makes the first case precise. A relocation preserves how many paths are open. A reversal can destroy that distinction. Treating them as the same amount of disturbance would obscure the difference.
+The [stable damage argument](remembering-a-mistake.md#stable-damage) makes the first case precise. If **exactly** one path is known to have reversed, there is a different result for three sites. Same leaves zero or two openings. Different leaves one or three. A relocation preserves how many paths are open. A reversal can destroy that distinction. Treating them as the same amount of disturbance would obscure the difference.
 
 The earlier setting, the rule for service, and the ability to address stable sites are supplied. In the proposed mechanism it is the **particular dispositions to omit sites** that are formed in response to contacts. They alter which contact can occur next. Only the later pattern of replies sets the final service route. The markers in the impossibility proof belong entirely to our argument.
 

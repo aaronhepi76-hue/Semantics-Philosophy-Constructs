@@ -744,3 +744,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Mistaken comparison · 04f2839 | Caught | Same at 0, 100 → 010. If 0 keeps returning to the first position it now fails. Swapping the incoming routes as well preserves the original use. |
 | Mistaken comparison · 04f2839 | Missed | Same at 0 and Same at 1 can both become all closed with one damaged path. A return of 0 requires different acts. |
 | Mistaken comparison · 04f2839 | Missed | Three positions, one unknown permutation repeated. Contacts 1, 7 and 13 see the same alignment. |
+| Moving memory · 992d991 | Caught | One move. A B A C giving open open closed closed forces Same by contact four. A B C A giving open closed open closed fits opening A A C C or closure B B B A. |
+| Moving memory · 992d991 | Missed | One inspection of two switches. Every opposite pair differs somewhere. Neither fixed inspection settles agreement. |
+| Moving memory · 992d991 | Missed | If changes are unrestricted by the demand, two states interrupt every contact after the first. If only conflict requires interruption, a constant interruption suffices. |

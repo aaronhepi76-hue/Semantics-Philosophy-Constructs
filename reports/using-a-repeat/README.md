@@ -14,7 +14,7 @@ I thought we might have to give her a separate record of her earlier answer. The
 
 ## 1. A result that can vanish as soon as it is used
 
-First consider a much simpler receiver. It allows a drive to pass on a first reading. On an immediate repeat it interrupts that drive.
+First consider a much simpler receiver. It interrupts a drive exactly on an immediate repeat. On a first or changed reading the drive passes. Every next value is possible. Its own state is its only access to the past.
 
 If the only values are 0 and 1, it needs three possible states between contacts. They are no previous reading, a previous 0 and a previous 1. To see why no two will do, try giving the same next reading to two of those states. There is always a reading that must interrupt the drive in one case and let it through in the other.
 
@@ -36,7 +36,7 @@ Those observations belong to separate machines. Neither shows Ada observing her 
 
 Return to the mistake. There are two readings and an actual earlier setting, Same or Different. It can be wrong either way. The setting directs one of two paths. The subsequent movement can fail independently. This lets us distinguish what was registered from whether it was right and whether anything moved.
 
-Think about a second part of Ada. It receives the first value and is affected by the actual comparison. Direct access to both then ends. Later it will encounter a faithful record of the second value. It must interrupt an activity if that value conflicts with the earlier comparison. We have given this part no earlier information about the second value except through the comparison itself.
+Think about a second part of Ada. It receives the first value and is affected by the actual comparison. Direct access to both then ends. Later it will encounter a faithful record of the second value. It must interrupt an activity exactly when that value conflicts with the earlier comparison. Every return is possible after every preparation. We have given this part no earlier information about the second value except through the comparison itself.
 
 Take two possible histories.
 
@@ -127,9 +127,9 @@ Now suppose a single opening is encountered a second time. It has to be somewher
 
 After five contacts one reply must have occurred at least three times. If it is open, the earlier setting was Different. If closed, it was Same.
 
-Could any order have done this? **No fixed order of five or even six contacts suffices on these three sites.** Seven suffice. The [proof](../../papers/observing-moving-memory.md) covers any known maximum number of moves. Feedback changes which distinctions can be reached with the same means of contact. If enough extra places are available to avoid returning to any place at all, this advantage disappears.
+Could any order have done this? **No fixed order of five or even six contacts suffices on these three sites.** Seven suffice. The [proof](../../papers/observing-moving-memory.md) covers any known maximum number of moves. Feedback changes which distinctions can be reached with the same means of contact. One more place already removes that advantage here. With a single move allowed, the fixed order A B C D A suffices. More generally, if at most m moves are possible, the least number of contacts with feedback is 2m + 3. A fixed order on three places needs 4m + 3. It can match the shorter count exactly when at least m + 3 places are available.
 
-If there is no known limit, even a promise that movement will eventually stop does not suffice for a guaranteed final decision. At any finite commitment, two opposite earlier settings could have given all the same replies and then held still. Yet a part that keeps revising its service route can eventually be right for good. It may never receive anything announcing that this has happened.
+Allow any finite succession of positions followed by rest. Now there is no procedure guaranteed to decide correctly and stop. At any finite commitment, two opposite earlier settings could have given all the same replies and then held still. Yet a part that keeps revising its service route can eventually be right for good. It may never receive anything announcing that this has happened. A regular pattern of movement can restore the possibility of a definite answer even if Ada has no idea how many moves there will be.
 
 ## 7. What we still supplied
 
@@ -139,6 +139,12 @@ A more exact question has taken its place. Suppose one part can recover that a c
 
 Consider two comparisons, one Same and one Different. Exactly one was wrong. A list of settings and a separate report that one was wrong leave it open which comparison was wrong. We could hand Ada matching positions on two lists. That would give her the connection we mean to investigate.
 
-This is where I would resume. Look first for some ongoing effect of the earlier operation that could constrain both later activities. Try to exchange which comparison produced the discrepancy while preserving everything the recipient can encounter. If that exchange is possible, the connection has not become available to that recipient. If it is impossible, we still need to locate what the recipient actually does with the difference.
+That example has a weakness. With exactly one error, the two correct answers must be alike. Finding that either pair of readings agreed would settle that Different was wrong, even if Ada could not say which pair she had encountered.
+
+Take **two separate acts of Same** instead. Both first readings are 0. In one history the second readings are 0 and 1. In the other, 1 and 0. Each history has the same list of actual settings, the same unpaired readings and exactly one mistake. The earlier acts prepared separate activities. Which activity should be interrupted changes.
+
+This is where I would resume. Look for some ongoing effect of the earlier operation that could constrain both later activities. Keep the investigator's labels and any report of success out of the recipient's reach. For **each** proposed way of inspecting the memory, try to exchange the affected activity while preserving all the replies obtainable that way. The defeating histories can be different for different procedures.
+
+Finding a separate useful inspection for each pair of histories would still leave a gap. Suppose Ada can inspect only one of two switches and must register whether they agree. Every pair requiring opposite answers differs at a switch. Whichever one she inspects, the other could be either way. We need a single procedure that works across the admitted histories. Then we need to find out what the recipient actually uses.
 
 This inquiry used existing records and deductions on paper. No new Ada experiment ran.
