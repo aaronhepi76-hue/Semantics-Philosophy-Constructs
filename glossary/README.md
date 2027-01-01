@@ -18,6 +18,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Write and change of content.** A write sets a store to a value. It may set it to the value it already held. A later display of the content alone can therefore leave the occasion of the last write unsettled. The existence of a separate write in this case must itself be established. [Repeated content](../papers/when-writing-changes-nothing.md)
+
+**Permission and success.** In a recorder, permission can mean “enter a value if it changed”. A report of success means a write actually took place. A recorder receiving success has been given a result that a mechanism receiving permission may have to compute. [Counting the right part](../papers/which-change-was-entered.md)
+
 **Fresh access to memory.** A current operation lets a surviving effect of a past contact supply a new difference to a specified recipient. A retained change can also alter how it responds without a separate inspection. [The cell read twice](../reports/memory-as-environment/records.md#2-a-surviving-internal-difference-can-supply-another-contact)
 
 **Earlier observation as subject.** Distinguish the earlier thing, what was registered about it, the occurrence of registering, and who made the registration. A later process can be right about one and wrong about another. Even a historical use can leave open which of these its present entry concerns. [The two interpretations](../reports/memory-as-environment/README.md#why-describe-this-as-being-about-the-earlier-registration)

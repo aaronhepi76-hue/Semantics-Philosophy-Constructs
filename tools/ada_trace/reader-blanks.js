@@ -134,7 +134,7 @@ function blankSheet(startPair=null){
   };
   d.append(p('Could a single rule give these replies? Equal inputs require equal replies. In this exercise alone, ?x is a blank with one value wherever it occurs.','tight'),
     examples,label,input,
-    p('Enter values as text. Separate columns with bars. To limit a blank, leave one empty line and add a row such as ?x|0|1. A missing range stays unknown.','mini tight'),
+    p('Use bars between columns, including in ranges. For example, leave an empty line and add ?x|0|1. Or use tabs throughout, in which case bars are literal. A missing range stays unknown.','mini tight'),
     line(button('Check these rows',()=>{check();out.scrollIntoView({block:'nearest'})},'primary'),button('Open the archived arrival example',()=>{close();select('arrival');arrivalTry(2)},'link')),
     out,p('This page is a separate exercise. Changing examples replaces these rows. The other questions, your notes and project memory stay as they were.','mini'));
   modal('What can we infer from a blank?',d);

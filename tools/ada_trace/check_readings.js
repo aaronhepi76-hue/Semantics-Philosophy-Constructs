@@ -12,12 +12,12 @@ for(const record of [[],[null,null,null,null],null,['1/5','1/5','3/10','1/2'],['
   q.carry.before=q.view;q.carry.after=[];q.carry.uses=[q.target];
   const s=T.summary(c,q);
   assert.equal(s.verdict,'open');
-  assert.deepEqual(s.originalChecks.map(x=>x.status),['open','fits','fits']);
+  assert.deepEqual(s.originalChecks.map(x=>x.status),['open','fits','open']);
   assert.deepEqual(s.roundFive.map(x=>x.state),['agrees','agrees']);
   assert.equal(P.solve(T,c,q).state,'open');
   assert.equal(C.solve(T,c,q).state,'open');
   const flags=inspect(c);
-  assert.deepEqual(flags.map(f=>f.id),['waits-1']);
+  assert.deepEqual(flags.map(f=>f.id),['waits-1','waits-3']);
   assert.deepEqual(flags[0].affected.map(x=>x.id),['waits']);
 }
 {
@@ -58,3 +58,13 @@ for(const record of [[],[null,null,null,null],null,['1/5','1/5','3/10','1/2'],['
   assert.equal(T.summary(c,{...T.blank(c),target:'differ'}).verdict,'fits');
 }
 console.log('Verified missing orders, two uses, named findings, qualified exports and changed requirements.');
+{
+  const c=find('waits'),[a,b]=c.rows.map(row=>row.cells.retained);
+  for(const key of ['raw','v'])[a[key],b[key]]=[b[key],a[key]];
+  const s=T.summary(c,T.blank(c));
+  assert.deepEqual(s.roundFive.map(x=>x.state),['agrees','agrees']);
+  assert.deepEqual(s.originalChecks.map(x=>x.status),['fits','fits','conflict']);
+  assert.deepEqual(inspect(c).map(x=>x.id),['waits-3']);
+  const q={...T.blank(c),hide:['0.retained','1.retained']};
+  assert.deepEqual(T.summary(c,q).originalChecks.map(x=>x.status),['open','fits','open']);
+}

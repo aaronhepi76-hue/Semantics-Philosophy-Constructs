@@ -734,3 +734,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Trace revision · 66d5a9e | Caught | Change the canonical supplied table’s last row from b 0 1 to b 0 0 beside a 0 0. Old rules and note still accepted. Conflict becomes constant. |
 | Trace revision · 66d5a9e | Missed | Select normal → edit. Withhold both effects. The comparison still clashes. Its scope says it uses the effects. |
 | Trace revision · 66d5a9e | Missed | Swap the interrupted record. Round five disagrees while the text export calls all three original checks fits. |
+| Registration · a37d27a | Caught | 01 and 10 followed by 0 give the same final departure. Only 01 requires another write. Three states for a scheduled final result, four to issue each write as well. |
+| Registration · a37d27a | Missed | Tab-separated range x followed by a literal bar and y became two options. Identical singletons with different replies were accepted. |
+| Registration · a37d27a | Missed | Swap the strict retained lists alone. Both fifth-bit checks still agree. The other continuation lost its correspondence. |

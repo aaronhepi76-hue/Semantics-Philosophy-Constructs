@@ -4650,7 +4650,7 @@
       "which conclusions depend on this reading",
       "project memory warning"
     ],
-    "comparison": "Trace rechecks 15 fixed questions, 49 record comparisons and three claims about its own source selection. It records discrepancies and the declared conclusions that use them. Restoring the former selection by step and slot exposed three wrong links. The separate table and reply counts still agreed. Only named comparisons have this automatic check. The investigator still has to judge what survives.",
+    "comparison": "The reader rechecks 15 fixed questions, 49 record comparisons, the reported effects of two interruptions at the fifth response and three claims about its own source selection. It records discrepancies and the declared conclusions that use them. Restoring the former selection by step and slot exposed three wrong links. The separate table and reply counts still agreed. Only named comparisons have this automatic check. The investigator still has to judge what survives.",
     "depends": [
       "trace-instrument",
       "finding-the-comparison",
@@ -4907,6 +4907,135 @@
       "papers/which-result-reached-the-site.md",
       "reports/breaking-trace/one-answer.md",
       "experiments/after-use/evidence/activity.py"
+    ]
+  },
+  "reader-domains": {
+    "title": "Which missing values can the reader rule out?",
+    "aliases": [
+      "the reader",
+      "shared source with no range",
+      "required unequal values",
+      "two blanks",
+      "fifth response",
+      "partial domains",
+      "recalculate a question"
+    ],
+    "comparison": "An equality can exclude a rule before any number is filled in. One known range can bound a common value but cannot grant a second blank permission to use it. The revision retains working pairs separately from the individual value lists. It checks changes in the two fifth replies within their own orders and refuses unfamiliar switch requirements.",
+    "depends": [
+      "testing-trace",
+      "trace-review",
+      "wait-placement",
+      "overlap"
+    ],
+    "refs": [
+      "reports/trace-revised/README.md",
+      "reports/trace-revised/replay.md",
+      "agenda/trace-revision.md",
+      "papers/can-two-blanks-be-equal.md",
+      "tools/ada_trace/equality.js",
+      "tools/ada_trace/blanks.js",
+      "tools/ada_trace/gaps.js",
+      "tools/ada_trace/readings.js",
+      "tools/ada_trace/check_recalculate.js",
+      "tools/ada_trace/recalculate.js",
+      "tools/ada_trace/check_equalities.js",
+      "tools/ada_trace/check_sources.py",
+      "tools/ada_trace/check_readings.js",
+      "tools/ada_trace/reader-blanks.js",
+      "tools/ada_trace/check_revision_reader.py",
+      "tools/read_registration.py"
+    ]
+  },
+  "surviving-order": {
+    "title": "Which order survives a repeated unknown operation?",
+    "aliases": [
+      "two binary swaps",
+      "which starting pairs",
+      "cycle length",
+      "four blanks",
+      "same function twice"
+    ],
+    "comparison": "Two binary applications force the starting order. On three symbols all single values work but only five ordered pairs do. A reversed pair requires at least twice the largest power of two dividing the number of steps. A separate cycle test decides passage through three distinct points. Sharing the rule at a step but giving it the stage removes every restriction on unequal pairs.",
+    "depends": [
+      "reader-domains"
+    ],
+    "refs": [
+      "agenda/what-the-missing-values-allow.md",
+      "papers/which-order-survives.md",
+      "tools/ada_trace/orders.js",
+      "tools/ada_trace/reader-orders.js",
+      "tools/ada_trace/check_orders.js"
+    ]
+  },
+  "complete-deliveries": {
+    "title": "When can a later delivery settle an earlier starting value?",
+    "aliases": [
+      "coverage of all values",
+      "three four eight",
+      "latest or first or any",
+      "all cycle lengths"
+    ],
+    "comparison": "Allow every sequence of starts. Use the same unknown total function k times on each occasion over n symbols. Each start is forced exactly when the complete record covers the alphabet and every cycle length through n divides k. The message counts for a current delivery, a fixed position and a later selection differ. They do not establish internal access to a prior act.",
+    "depends": [
+      "surviving-order",
+      "memory-as-environment"
+    ],
+    "refs": [
+      "papers/when-the-next-reading-settles-it.md",
+      "tools/ada_trace/check_coverage.py",
+      "tools/ada_trace/occasion.js"
+    ]
+  },
+  "registered-change": {
+    "title": "Which change was entered?",
+    "aliases": [
+      "automatic selection of an earlier occasion",
+      "permissions and successful writes",
+      "missed registration",
+      "six versus three states",
+      "known stopping point"
+    ],
+    "comparison": "In the binary preparation the latest departure can be reconstructed at the boundary without having made the entries along the way. Suppression defeats reconstruction from deliveries alone. While more readings are pending the whole comparator can require six states. A recorder receiving the actual outcome and new value needs only three. The later use selects no position by name.",
+    "depends": [
+      "complete-deliveries",
+      "sensing-as-memory",
+      "two-times"
+    ],
+    "refs": [
+      "papers/which-change-was-entered.md",
+      "tools/ada_trace/check_coverage.py",
+      "tools/ada_trace/occasion.js",
+      "tools/ada_trace/reader-occasion.js"
+    ]
+  },
+  "repeated-writing": {
+    "title": "Can another write leave the content unchanged?",
+    "aliases": [
+      "same value written again",
+      "0101",
+      "hidden occurrences",
+      "write over zero",
+      "redundant write",
+      "which occasion was last",
+      "after the decision"
+    ],
+    "comparison": "With the specified permitted offers, even the full content record can hide independently optional writes. Each hidden opportunity doubles the available histories. Identifying only the last act needs fewer messages in long records. Omitting all redundant writes gives the same contents even under substitutions before comparison. A later substitution needs access between decision and effect.",
+    "depends": [
+      "registered-change",
+      "occasions",
+      "one-machine",
+      "shared-registration"
+    ],
+    "refs": [
+      "agenda/can-a-write-leave-no-change.md",
+      "papers/when-writing-changes-nothing.md",
+      "tools/ada_trace/check_writes.py",
+      "tools/ada_trace/occasion.js",
+      "experiments/occasions/evidence/messages.csv",
+      "experiments/occasions/evidence/renewal.json",
+      "experiments/one-machine/evidence/host.py",
+      "experiments/private-inlets/evidence/wider.py",
+      "experiments/private-inlets/evidence/movement.json"
     ]
   }
 }

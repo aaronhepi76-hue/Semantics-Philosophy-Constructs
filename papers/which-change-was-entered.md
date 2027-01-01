@@ -44,6 +44,7 @@ For the **last successful entry**, return the original value underlying the deli
 With two symbols and k = 2, any change certifies that both deliveries occurred. Its original is then determined. So the tables in sections 1 and 2 also apply to this extended use. With more values, an entry can exist and the original still be unsettled. For example, on three values, k = 6, early 01 leaves an entry of 0. A later 1 leaves its origin open. A later 2 settles its origin as 0. The same entry can serve either continuation.
 
 A change of delivered values requires different originals under the shared function. Equal deliveries do not in general exclude a change of originals. This comparison handles a change in what arrived. It cannot establish that every change outside arrived.
+
 ## 4. The same amount of memory can preserve different distinctions
 
 Take two symbols, k = 2, t ≥ 2, h ≥ 1, and let every change make an entry. Consider the minimum message at the boundary.
@@ -67,6 +68,8 @@ If the next early delivery is guaranteed and every change makes an entry, the th
 
 Three possibilities are also necessary at any cut with at least two early deliveries already received and at least one still to come. Appending only 0 or only 1 distinguishes the constant histories from each other and from the mixed ones.
 
+**If the job includes issuing each write**, the three-state deduction for the final answer no longer suffices. Consider 01 and 10, with 0 still to arrive. At the end both have most recently left 1. On the way, only 01 requires a write on that new 0. The state must distinguish the last symbol since a common next delivery can require a write for one preparation and no write for the other. At the same last symbol, continuing with copies of it makes a previous change matter for the final answer. These two distinctions give four states after at least two deliveries while another is due. Keeping the last symbol and whether any change happened is sufficient even when we require both the writes and the final answer. This holds for uninterrupted entries, with a known boundary.
+
 If instead an unannounced stop may be declared immediately after any delivery, the machine must be ready to give the entry **now** and to keep updating. 01 and 10 differ if we stop now. 00 and 11 differ if we first append 0. Every constant history differs from every mixed history on stopping now. Four states are needed once two deliveries have been received. Keeping the last symbol and whether a change has occurred suffices. A signal available with the last delivery and a stop available only afterwards grant different access.
 
 ### If an entry can be missed
@@ -83,6 +86,7 @@ Keep the last delivered value (two alternatives) and the last actual entry (thre
 After just one delivery the two last values are possible with no entry. After two, four combinations occur since a successful entry must still be the opposite of the last delivery. The same argument separates the attainable combinations.
 
 The increase from three to six distinguishes two requirements on a mechanism still at work. It does not imply that the final message has become larger. If the early mechanism has access only to deliveries and no effect of the interruptions, no amount of storage for those deliveries suffices.
+
 ### If another part already did the comparison
 
 Count only a recorder that receives the new value and a signal of whether a write **actually succeeded**. Now three states suffice throughout. On a successful write save the opposite of the new value, otherwise keep the previous entry. Start with no entry. From two deliveries on, all three states are necessary. All three are attainable, and a continuation with no writes leaves all three different.

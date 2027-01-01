@@ -62,7 +62,8 @@ def exercise(br, width, dest, changed):
         shot('changed-report')
         press('Save')
         report=download('Download report')
-        assert report.count('"status": "reported-only"')==2
+        assert report.count('"status": "reported-only"')==1
+        assert report.count('"status": "open"')>=2
         press('Records')
         if not get('tbody button').filter(has_text='Unavailable').count():press('All fields')
         get('tbody button').filter(has_text='Unavailable').first.click()

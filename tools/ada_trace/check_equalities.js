@@ -241,3 +241,12 @@ for(const names of [['?a','?b'],['?b','?a']]){
   assert.equal(s.firstSuccess,undefined);
 }
 console.log('Checked',partial,'comparisons with only one supplied range.');
+{
+  const header='R\tI\tO\nA\t?a\t0\nB\t?b\t1',p=['?a','?b'];
+  const tab=header+'\n\n?a\tx|y\n?b\tx|y';
+  assert.deepEqual(B.read(tab).domains,{'?a':['x|y'],'?b':['x|y']});
+  assert.equal(B.examine(tab,false,p).comparison.status,'impossible');
+  const equal=header.slice(0,-1)+'0\n\n?a\tx|y\n?b\tx';
+  assert.equal(B.examine(equal,false,p).comparison.status,'different');
+  assert.throws(()=>B.read('R|I|O\nA|?a|0\nB|?b|1\n\n?a\tx|y'));
+}

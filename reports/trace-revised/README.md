@@ -10,6 +10,8 @@ There is a second way of arriving at 1. Keep track of whether both values have a
 
 These two operations give the same answer on **every** binary sequence when each change is entered. The second can give the answer without ever making the first entry.
 
+There is a measurable difference even before we interrupt anything. Consider 01 and 10. Append 0 to both. The last value left is 1 in both histories, but only 01 has to make a new entry on that final step. At a known stopping point, a device that only owes the final answer can get by with three states. A device that must also issue each write as it happens needs four while it is still receiving readings. [The assumptions and proof](../../papers/which-change-was-entered.md)
+
 ## 1. Where their answers separate
 
 Leave the readings alone. Let the second change reach the comparison but prevent it from replacing the first entry. Now the surviving entry says 0. Recalculating from the three readings still gives 1.
@@ -45,6 +47,7 @@ With three values, either starting position can have any of them. Yet only five 
 [See all the possible pairs](../ada-as-a-whole/Trace.html#starts) · [What was supplied in the four rows](../../papers/can-two-blanks-be-equal.md) · [The proof for any number of steps](../../papers/which-order-survives.md)
 
 The correction matters. Listing every value that each position could have taken, even with a note that they must differ, can discard a real restriction on how they could occur together. The reader can now show these combinations for any selected two blanks after a completed finite search. Two at a time need not capture an entire arrangement.
+
 ## 4. Can another reading tell us what the first one was?
 
 Under those same binary conditions, a first delivery of 0 leaves the starting value uncertain. A later delivery of 1 rules out the constant rules. So we can now tell that the earlier delivery started at 0. We never went back to its source.
@@ -81,12 +84,13 @@ For [memory to supply a fresh contact](../memory-as-environment/README.md), we h
 **What was constructed.** The investigator's reader derives exclusions, produces example assignments and groups early histories by what later replies require. The earlier Ada machines remain as they were. No new Ada experiment was conducted.
 
 **What I infer.** A complete account of memory for this layer needs to say which distinctions can be formed, which ones have to remain accessible while an activity is still changing, and which survive into a later use. Asking how much information remains at the end alone misses the middle question. None of this requires Ada to criticise an explanation or justify a belief.
+
 ## 6. What the reader can now check
 
 The [earlier challenges](../breaking-trace/README.md) remain reproducible. The three principal changes are these.
 
 - **A missing number.** In the archived arrival case, two records demand different replies from the same step. If both are copies of one value, hiding both numbers cannot rescue that instruction. If they are independent and their ranges are unknown, the conclusion stays open. With one visible copy the common source pins the other to 24. [Inspect the copies](../ada-as-a-whole/Trace.html#copies)
-- **An effect attributed to the wrong order.** The reader checks the fifth response before and after an interruption within each order. It retains the reported effect separately. A disagreement or an unavailable comparison flags the claims depending on it. A matching entry elsewhere cannot repair the missing comparison.
+- **An effect attributed to the wrong order.** The reader checks the fifth response before and after an interruption within each order. It retains the reported effect separately. A disagreement or an unavailable comparison flags the claims depending on it. A matching entry elsewhere cannot repair the missing comparison. A claim using a different continuation additionally requires the precise assignment of its two orders. Swapping those orders can leave both fifth-bit comparisons intact.
 - **An instruction whose meaning changed.** The reader recognises a short explicit list of complete instructions in the two-switch table. It can distinguish a requirement to agree from a requirement to differ. A new qualification it cannot interpret leaves the requirement unavailable.
 
 The [worksheet](../ada-as-a-whole/Trace.html#blanks) separates an impossible task from a real requirement that two values differ. [The returning pairs](../ada-as-a-whole/Trace.html#pairs) show how giving a later activity a different input can remove its need for a distinction. A task that permits a common message need never have been implemented that way.

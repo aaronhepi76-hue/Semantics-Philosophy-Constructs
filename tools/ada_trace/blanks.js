@@ -32,6 +32,7 @@ const Blanks=(()=>{
     const parts=text.replace(/\r\n?/g,'\n').trim().split(/\n[ \t]*\n/);
     if(parts.length>2)throw Error('Use just one blank line before the optional ranges.');
     const c=tables.parse(parts[0]),names=new Set(),domains={};
+    const separator=parts[0].split('\n',1)[0].includes('\t')?'\t':'|';
     const fields=[...c.view,c.target];
     const rows=c.rows.map(({name,cells},i)=>({i,name,cells:Object.fromEntries(fields.map(k=>{
       const value=cells[k].v;
@@ -43,7 +44,9 @@ const Blanks=(()=>{
     }))}));
     if(!names.size)throw Error('Give a blank a name such as ?x, or use the ordinary reader for a completed table.');
     if(parts.length>1)for(const line of parts[1].split('\n')){
-      const [name,...values]=line.split(/[|\t]/).map(x=>x.trim());
+      if(separator==='|'&&line.includes('\t'))
+        throw Error('Use the same separator in the rows and the ranges.');
+      const [name,...values]=line.split(separator).map(x=>x.trim());
       if(!names.has(name)||Object.hasOwn(domains,name))
         throw Error('Each range must name a different blank from this table.');
       if(!values.length||values.length>24||new Set(values).size!==values.length||

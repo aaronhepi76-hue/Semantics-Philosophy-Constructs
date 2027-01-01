@@ -124,8 +124,32 @@ class TraceSources(unittest.TestCase):
                 self.archive.write_text(json.dumps(evidence), encoding='utf-8')
                 _, findings = self.inspect()
                 self.assertEqual([(f['id'], f['kind']) for f in findings],
-                                 [('waits-1', 'unavailable')])
+                                 [('waits-1', 'unavailable'), ('waits-3', 'unavailable')])
                 self.assertEqual([a['id'] for a in findings[0]['affected']], ['waits'])
+
+    def test_other_order(self):
+        for variant in ('exchanged','different','columns','word','name'):
+            with self.subTest(variant=variant):
+                evidence=json.loads(self.evidence)
+                strict=evidence['comparisons'][0]
+                a,b=strict['sides']
+                other=evidence['other_use']
+                if variant=='exchanged':
+                    a['retained'],b['retained']=b['retained'],a['retained']
+                elif variant=='different':
+                    a['retained'].reverse()
+                elif variant=='columns':
+                    other['order'].reverse()
+                elif variant=='word':
+                    other['word'][0]='AB'
+                else:
+                    strict['name']='minimum'
+                self.archive.write_text(json.dumps(evidence), encoding='utf-8')
+                _, findings=self.inspect()
+                expected=(['waits-1','waits-3'] if variant=='name' else ['waits-3'])
+                self.assertEqual([f['id'] for f in findings],expected)
+                kind='disagrees' if variant in ('exchanged','different') else 'unavailable'
+                self.assertEqual(findings[-1]['kind'],kind)
 
     def check_waits(self, rows, evidence, computed):
         sides = evidence['comparisons'][0]['sides']

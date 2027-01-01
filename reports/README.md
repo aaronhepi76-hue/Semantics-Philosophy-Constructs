@@ -1,5 +1,7 @@
 # Research reports
 
+[**Did she register the change?**](trace-revised/README.md) · 1 January 2027 · [Illustrated report and reader](trace-revised/Read.html) · [Plain text](trace-revised/Read.txt) · [What changed in the instrument](trace-revised/replay.md)
+
 [**What can one part of Ada remember about another?**](inside-one/README.md) · [Illustrated report](inside-one/Read.html) · [Text](inside-one/Read.txt) · [The neuron research](inside-one/cells.md) · [Which members returned?](../papers/which-members-returned.md)
 
 [**What broke in Trace?**](breaking-trace/README.md) · 31 December · [Read offline](breaking-trace/Read.html) · [Text](breaking-trace/Read.txt) · [Reopen the questions](breaking-trace/replay.md) · [Aelyxune and the size of the search](breaking-trace/aelyxune.md) · [When a change in sensing leaves a record](breaking-trace/return.md)

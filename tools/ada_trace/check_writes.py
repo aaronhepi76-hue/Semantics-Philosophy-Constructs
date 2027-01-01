@@ -19,7 +19,6 @@ def records(x):
         r = tuple(offers.get(max((j for j in chosen if j <= i), default=0))
                   for i in range(1, len(x)+1))
         by_record[r].add(chosen)
-        TOTALS['write_sets_for_given_deliveries'] += 1
     return offers, by_record
 
 
@@ -30,6 +29,7 @@ def check(n, t):
         offers, groups = records(x)
         for r, alternatives in groups.items():
             TOTALS['records'] += 1
+            TOTALS['write_sets_for_given_deliveries'] += len(alternatives)
             forced = {i for i in range(2, t+1) if r[i-1] != r[i-2]}
             free = [i for i,y in offers.items() if y == r[i-2]]
             expected = {tuple(sorted(forced.union(j for j, b in zip(free, bits) if b)))
@@ -55,9 +55,25 @@ def check(n, t):
                 assert counter.setdefault(since, answer) == answer
                 assert options[-1-since] == answer
                 assert 0 <= since <= maximum and 1 <= label <= maximum+1
+                # Sender receives only numbered writes. Each pair can
+                # contain at most one free choice. Other writes are forced.
+                rebuilt = set(forced)
+                for start in range(4, t+1, 2):
+                    group = {start, start+1}
+                    parity = len(group.intersection(w)) % 2
+                    optional = group.intersection(free)
+                    assert len(optional) <= 1
+                    if parity != len(group.intersection(forced)) % 2:
+                        assert len(optional) == 1
+                        rebuilt.update(optional)
+                assert rebuilt == set(w)
     assert largest == [2**maximum, maximum+1], (n,t,largest)
     TOTALS['lengths_by_alphabet'] += 1
 def interventions():
+    offers, groups = records(tuple(map(int,'010101')))
+    r = (None,0,0,0,0,0)
+    assert {(2,4),(2,6)} <= groups[r]
+    assert all(tuple(offers[i] for i in w)==(0,0) for w in ((2,4),(2,6)))
     for old, offered, substitute in product([None, 0, 1, 2], range(3), [None, 0, 1, 2]):
         # Permission on. The rival commits only when a write changes content.
         for current in (old, substitute):

@@ -55,6 +55,7 @@ The last two histories agree on the very last early reading as well. Both have a
 | Any one of the early positions selected only at the end | 8 | Which ordered three deliveries occurred |
 
 The third use requires eight distinguishable messages even though only **one** value will be returned. It does not require eight storage locations. Three binary digits suffice.
+
 ## 4. Exact answer for any n, t and h
 
 If some cycle length fails to divide k, the only required response is open. One constant message suffices for all three uses. For the rest of this section assume every length divides k.

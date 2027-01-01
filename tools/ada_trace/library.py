@@ -309,6 +309,20 @@ def more():
         {'one':'First list','two':'Second list','extra':'Extra location','pairs':'Allowed pairs',
          'ww':'Both west possible'},rows,['one','two'],'ww',textref('reports/common-motion/README.md',48,52))
     trace_file='experiments/wait-placement/evidence/placement.json'
+    # See placed() and other_use() in the archived source. The two
+    # continuations share row positions only under these labels.
+    placement=doc(trace_file)
+    try:
+        strict=placement['comparisons'][0]['name']=='strict'
+    except (KeyError,IndexError,TypeError):
+        strict=False
+    try:
+        other=placement['other_use']
+        aligned=(strict and other['order']==['intact','blocked_at_B']
+                 and other['word']==['BC','AB','?B'] and len(other['inputs'])==2
+                 and all(type(row) is list and len(row)==2 for row in other['inputs']))
+    except (KeyError,IndexError,TypeError):
+        aligned=False
     def a(ptr,feature=None):
         # A missing projection is neither a zero nor an observed null. Keep
         # the row and its address available for the named project review.
@@ -330,9 +344,15 @@ def more():
     rows=[]
     for i in range(2):
         head='/comparisons/0/sides/'+str(i)+'/'
-        rows.append(('Order '+'AB'[i],[a(head+'retained'),a(head+'received/AB/b'),
-            a(head+'received/A/b'),a(head+'b_effect','char 4'),
-            a('/other_use/inputs/'+str(i)+'/0'),a('/other_use/inputs/'+str(i)+'/1')]))
+        retention=a(head+'retained')
+        controls=[a('/other_use/inputs/'+str(i)+'/'+str(j)) for j in range(2)]
+        if not strict:
+            retention['issue']='The named strict comparison is unavailable.'
+        if not aligned:
+            for control in controls:
+                control['issue']='The other continuation requires the strict orders, BC AB ?B and intact followed by blocked at B.'
+        rows.append(('Order '+'AB'[i],[retention,a(head+'received/AB/b'),
+            a(head+'received/A/b'),a(head+'b_effect','char 4'),*controls]))
     add('waits','wait-placement','Can identical responses hide different dependencies?',
         'Two orders give the same intact sequence at B. Blocking a particular earlier delivery changes which later responses depend on it.',
         'An examiner contrasts intact and blocked histories. The ordinary recipient cannot inspect the comparison.',

@@ -1,5 +1,9 @@
 # Papers
 
+## Can a later activity tell what was registered?
+
+[Two missing readings](can-two-blanks-be-equal.md) · [Which order survives?](which-order-survives.md) · [When another reading settles it](when-the-next-reading-settles-it.md) · [Which change was entered?](which-change-was-entered.md) · [When writing changes nothing](when-writing-changes-nothing.md) · [Illustrated report](../reports/trace-revised/Read.html)
+
 ## What one part supplies to another
 
 [When the return stops](when-the-return-stops.md) · [Did we fire together?](did-we-fire-together.md) · [Which members returned?](which-members-returned.md) · [Which result reached the site?](which-result-reached-the-site.md) · [Report and cell studies](../reports/inside-one/README.md)

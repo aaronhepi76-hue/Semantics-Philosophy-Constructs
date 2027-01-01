@@ -159,7 +159,13 @@ const Trace=(()=>{
   function audit(c,q){
     validate(c,q);
     return c.checks.map(step=>{
-      const tests=step.tests.map(([op,l,r])=>{
+      // The other continuation is indexed by the strict pair in placed().
+      // A within-row fifth-bit check cannot establish this correspondence.
+      const cross=c.id==='waits'&&step.tests.some(([,l])=>l.endsWith('.normal')||l.endsWith('.edit'));
+      const premises=cross?[...step.tests,
+        ['is','0.retained',['1/5','3/10','1/2','10/21']],
+        ['is','1.retained',['3/10','1/5','10/21','1/2']]]:step.tests;
+      const tests=premises.map(([op,l,r])=>{
         const left=locate(c,q,l);
         const right=op==='is'?{label:'Specified value',cell:{v:r}}:locate(c,q,r);
         const visible=!left.hidden&&!right.hidden;

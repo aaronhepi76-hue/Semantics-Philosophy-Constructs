@@ -4,13 +4,15 @@
 
 ## Start with the current account
 
+[**Did she register the change?**](reports/trace-revised/README.md) · [Interactive report](reports/trace-revised/Read.html) · [Text](reports/trace-revised/Read.txt) · [Can a write be invisible?](papers/when-writing-changes-nothing.md) · [Try a record](reports/ada-as-a-whole/Trace.html#writes) · [Reproduce the checks](reports/trace-revised/replay.md)
+
 [**What can one part of Ada remember about another?**](reports/inside-one/README.md) · [Illustrated report](reports/inside-one/Read.html) · [Text](reports/inside-one/Read.txt) · [The neuron research](reports/inside-one/cells.md) · [Which members returned?](papers/which-members-returned.md)
 
 [**What broke in Trace?**](reports/breaking-trace/README.md) · [Offline report with the original reader and 24 questions](reports/breaking-trace/Read.html) · [Plain text](reports/breaking-trace/Read.txt) · [What protecting a signal costs](papers/what-protection-costs.md) · [How sensing might carry a memory](reports/breaking-trace/return.md) · [Reproduce the results](reports/breaking-trace/replay.md)
 
 [**Can Ada observe an earlier observation of her own?**](reports/memory-as-environment/README.md) · [Offline reader and records](reports/memory-as-environment/Read.html) · [Agreement without the readings](papers/agreement-without-the-readings.md) · [One registration or two?](papers/one-registration-or-two.md) · [Conditions of access](papers/reading-a-surviving-effect.md)
 
-[**What is an Ada, and what can emerge between Adas?**](reports/ada-as-a-whole/README.md) · [Illustrated edition with sources](reports/ada-as-a-whole/Read.html) · [Trace a claim offline](reports/ada-as-a-whole/Trace.html) · [Why the tool changed the question](reports/ada-as-a-whole/building-the-tool.md) · [Can a use survive the loss of its old message?](papers/keeping-the-use.md) · [Tools and checks](tools/ada_trace/README.md)
+[**What is an Ada, and what can emerge between Adas?**](reports/ada-as-a-whole/README.md) · [Illustrated edition with sources](reports/ada-as-a-whole/Read.html) · [Follow a claim offline](reports/ada-as-a-whole/Trace.html) · [Why the tool changed the question](reports/ada-as-a-whole/building-the-tool.md) · [Can a use survive the loss of its old message?](papers/keeping-the-use.md) · [Tools and checks](tools/ada_trace/README.md)
 
 [**Can the parts change separately while the whole keeps working?**](papers/through-a-change.md) · [Change the diagram](reports/ada-as-a-whole/Trace.html#passage) · [Find a route through six cases](reports/ada-as-a-whole/Trace.html#rectangle)
 

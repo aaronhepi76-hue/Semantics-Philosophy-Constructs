@@ -149,6 +149,14 @@ def compare(n, k, t, h):
                 cut = lambda x: outcome(x, (0,), 'change')
                 joint = lambda x: (cut(x), changes(x)) if u else (cut(x), outcome(x, (0,), 'latest'), outcome(x, (1,), 'latest'))
                 assert len({joint(x) for x in words(n, r)}) == 4
+                if u:
+                    # Stronger task. Require each intervening write signal
+                    # and the final value, even with the last step known.
+                    def with_writes(x):
+                        for v in words(n, u):
+                            w=x+v
+                            yield tuple(w[i-1]!=w[i] for i in range(r,t)),cut(w)
+                    assert len({tuple(with_writes(x)) for x in words(n,r)})==4
 
 
 def gate_comparison(t):

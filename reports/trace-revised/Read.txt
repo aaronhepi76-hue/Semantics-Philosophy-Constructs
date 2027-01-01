@@ -24,6 +24,12 @@ they have, give the opposite of the last value received.
 These two operations give the same answer on every binary sequence when each change is
 entered. The second can give the answer without ever making the first entry.
 
+There is a measurable difference even before we interrupt anything. Consider 01 and 10.
+Append 0 to both. The last value left is 1 in both histories, but only 01 has to make a new
+entry on that final step. At a known stopping point, a device that only owes the final
+answer can get by with three states. A device that must also issue each write as it happens
+needs four while it is still receiving readings. The assumptions and proof
+
 1. Where their answers separate
 
 Leave the readings alone. Let the second change reach the comparison but prevent it from
@@ -76,8 +82,9 @@ exchange the starts in two steps.
 The correction matters. Listing every value that each position could have taken, even with a
 note that they must differ, can discard a real restriction on how they could occur together.
 The reader can now show these combinations for any selected two blanks after a completed
-finite search. Two at a time need not capture an entire arrangement. ## 4. Can another
-reading tell us what the first one was?
+finite search. Two at a time need not capture an entire arrangement.
+
+4. Can another reading tell us what the first one was?
 
 Under those same binary conditions, a first delivery of 0 leaves the starting value
 uncertain. A later delivery of 1 rules out the constant rules. So we can now tell that the
@@ -149,7 +156,9 @@ What I infer. A complete account of memory for this layer needs to say which dis
 can be formed, which ones have to remain accessible while an activity is still changing, and
 which survive into a later use. Asking how much information remains at the end alone misses
 the middle question. None of this requires Ada to criticise an explanation or justify a
-belief. ## 6. What the reader can now check
+belief.
+
+6. What the reader can now check
 
 The earlier challenges remain reproducible. The three principal changes are these.
 
@@ -161,7 +170,9 @@ The earlier challenges remain reproducible. The three principal changes are thes
 -   An effect attributed to the wrong order. The reader checks the fifth response before and
     after an interruption within each order. It retains the reported effect separately. A
     disagreement or an unavailable comparison flags the claims depending on it. A matching
-    entry elsewhere cannot repair the missing comparison.
+    entry elsewhere cannot repair the missing comparison. A claim using a different
+    continuation additionally requires the precise assignment of its two orders. Swapping
+    those orders can leave both fifth-bit comparisons intact.
 -   An instruction whose meaning changed. The reader recognises a short explicit list of
     complete instructions in the two-switch table. It can distinguish a requirement to agree
     from a requirement to differ. A new qualification it cannot interpret leaves the
@@ -268,8 +279,9 @@ settles its origin as 0. The same entry can serve either continuation.
 
 A change of delivered values requires different originals under the shared function. Equal
 deliveries do not in general exclude a change of originals. This comparison handles a change
-in what arrived. It cannot establish that every change outside arrived. ## 4. The same
-amount of memory can preserve different distinctions
+in what arrived. It cannot establish that every change outside arrived.
+
+4. The same amount of memory can preserve different distinctions
 
 Take two symbols, k = 2, t ≥ 2, h ≥ 1, and let every change make an entry. Consider the
 minimum message at the boundary.
@@ -310,6 +322,16 @@ Three possibilities are also necessary at any cut with at least two early delive
 received and at least one still to come. Appending only 0 or only 1 distinguishes the
 constant histories from each other and from the mixed ones.
 
+If the job includes issuing each write, the three-state deduction for the final answer no
+longer suffices. Consider 01 and 10, with 0 still to arrive. At the end both have most
+recently left 1. On the way, only 01 requires a write on that new 0. The state must
+distinguish the last symbol since a common next delivery can require a write for one
+preparation and no write for the other. At the same last symbol, continuing with copies of
+it makes a previous change matter for the final answer. These two distinctions give four
+states after at least two deliveries while another is due. Keeping the last symbol and
+whether any change happened is sufficient even when we require both the writes and the final
+answer. This holds for uninterrupted entries, with a known boundary.
+
 If instead an unannounced stop may be declared immediately after any delivery, the machine
 must be ready to give the entry now and to keep updating. 01 and 10 differ if we stop now.
 00 and 11 differ if we first append 0. Every constant history differs from every mixed
@@ -349,7 +371,9 @@ The same argument separates the attainable combinations.
 The increase from three to six distinguishes two requirements on a mechanism still at work.
 It does not imply that the final message has become larger. If the early mechanism has
 access only to deliveries and no effect of the interruptions, no amount of storage for those
-deliveries suffices. ### If another part already did the comparison
+deliveries suffices.
+
+If another part already did the comparison
 
 Count only a recorder that receives the new value and a signal of whether a write actually
 succeeded. Now three states suffice throughout. On a successful write save the opposite of
@@ -494,8 +518,9 @@ An immediate offer would have to be of that different symbol. Consequently
 m ≤ max(0, floor(t/2) − 1).
 
 This is exact for every alphabet size. Alternate 0 and 1 starting at 0, accept the first 0
-and block every offer of 1. All the later offers of 0 are free. ## 2. When was the last
-write?
+and block every offer of 1. All the later offers of 0 are free.
+
+2. When was the last write?
 
 If no content ever changed there was no write, since the store started empty. Otherwise let
 L be the last position where the content changed. That write is certain. The last actual
@@ -507,11 +532,12 @@ M+1, attained by the same alternating example. With eight deliveries, the record
 0, 0, 0, 0, 0, 0 under 01010101 permits eight write histories. The last write could be at
 delivery 2, 4, 6 or 8.
 
-How large an additional message would let the recipient settle this? Grant the sender access
-to the actual transmissions while they happen. Grant the recipient the ordered deliveries
-and successive contents. Count only possible final messages, for fixed t. A single record
-permitting M+1 answers requires at least M+1 different messages. For all writes, a single
-record permitting 2^M answers requires at least 2^M messages.
+How large an additional message would let the recipient settle this? Give the sender the
+deliveries in order, including unsuccessful opportunities, and access to whether each offer
+was actually transmitted. The sender can follow the store from empty. Grant the recipient
+the ordered deliveries and successive contents. Count only possible final messages, for
+fixed t. A single record permitting M+1 answers requires at least M+1 different messages.
+For all writes, a single record permitting 2^M answers requires at least 2^M messages.
 
 For the full history the sender can keep one bit at each free position and pad to M bits.
 For the last write alone there are two sufficient procedures.
@@ -529,15 +555,30 @@ For the last write alone there are two sufficient procedures.
     the pre-existing content and whether a write occurs. No automatic division of a
     continuous stream into occasions has been explained.
 
-Both procedures use at most M+1 message values, taking one when t = 1. Neither result counts
-the storage for the recipient’s record. If histories of arbitrary length are admitted, no
-fixed finite set of additional messages can always identify the last write. This does not
-prevent the three-message answer about the value in the previous binary problem.
+Both procedures for the last write use at most M+1 message values, taking one when t = 1.
+Neither result counts the storage for the recipient’s record. If histories of arbitrary
+length are admitted, no fixed finite set of additional messages can always identify the last
+write. This does not prevent the three-message answer about the value in the previous binary
+problem.
+
+If the sender sees less. Suppose it sees only successful writes supplied with their position
+numbers. The first procedure for the last occasion still works. For all writes keep one bit
+for each pair (4,5), (6,7) and so on, keeping any final even position on its own. Change
+that bit on each write in its pair. The recipient knows all forced positions and can remove
+their contributions. At most one free position remains per pair. Its bit now says whether
+the write occurred. This also takes M bits. No other write before position 4 needs a bit.
+
+Now remove those numbers and all timing and intervening signals. With deliveries 010101 and
+stored record empty, 0, 0, 0, 0, 0, writes at 2 and 4 or at 2 and 6 each supply precisely
+two zeros to that sender. No message computed from those two zeros alone can identify the
+last occasion. Repeating this input across independent histories would still leave both
+possible.
 
 Repeating a value has a precise consequence. Remembering what was written, remembering when
 it was last written and remembering every time it was written can be three different tasks
-even for someone already given every change in the displayed value. ## 3. Could changing the
-store settle the matter?
+even for someone already given every change in the displayed value.
+
+3. Could changing the store settle the matter?
 
 Suppose the store contains 0 and the offer is 0. Substitute 1 for the content. A fixed
 instruction to write 0 and a fixed instruction to leave the store alone now give different
@@ -563,7 +604,9 @@ value, no second check, and no other process restoring 0. To infer what would ha
 undisturbed we also need the earlier commitment and completion to be unaffected. An atomic
 operation need not grant this access. Substitution before the decision cannot do the same
 job. This is an application of the earlier selector argument to repeated content. The reader
-has no such access to an Ada by default. ## 4. We have been close to this before
+has no such access to an Ada by default.
+
+4. We have been close to this before
 
 The occasion records separate a fresh zero, a copy of a zero and no delivery. In the rows
 with F, A and B all zero, the mark stays 0 in all three. The counter immediately after the
@@ -583,9 +626,12 @@ y, 00
 
 The source gave two zeros. In the second case the first transfer was changed to 1.
 Delivering the second zero restored 0. Omitting it left 1. In ordinary_third_high the later
-high also exposes a difference in the record, two preceding lows against one. That
-comparison separated particular procedures. It cannot separate the stronger rival in section
-3, which consults the value actually stored before deciding whether to write.
+high also exposes a difference in the record, two preceding lows against one. The held value
+alone cannot separate the stronger rival in section 3. The counter can, if the rival omits
+the entire second transmission to this recorder. In the transfer procedure only a
+transmitted value calls the recorder. Each call advances the counter. A different rival can
+receive the delivery and advance the counter but omit the redundant assignment of the level
+inside the recorder. The records discussed here cannot rule out that narrower alternative.
 
 There is a related example where a fresh event leaves much less behind. The cell table
 accepts a store instruction containing 12 even when the slot already holds 12. It returns to
@@ -734,8 +780,9 @@ the end
 
 
 The third use requires eight distinguishable messages even though only one value will be
-returned. It does not require eight storage locations. Three binary digits suffice. ## 4.
-Exact answer for any n, t and h
+returned. It does not require eight storage locations. Three binary digits suffice.
+
+4. Exact answer for any n, t and h
 
 If some cycle length fails to divide k, the only required response is open. One constant
 message suffices for all three uses. For the rest of this section assume every length
@@ -1158,7 +1205,9 @@ examiner. Literal values are distinct. Two different names need not have differe
 Only logical tables, file checks and proofs are in scope. No run of Ada. A value recovered
 by an outside examiner need never be available to a later internal operation. The question
 for the project is which of these premises can actually reach that operation and what they
-let it do. ## What it would take to return to one earlier occasion
+let it do.
+
+What it would take to return to one earlier occasion
 
 An extension suggested by the binary case. Hold the rule fixed across occasions as well as
 within each. Each occasion starts with an arbitrary symbol independent of the others in the
@@ -1188,7 +1237,9 @@ an unrecognised rule with complete coverage that changes the original, a common 
 separating two proposed merged histories or an allegedly necessary difference that no
 allowed continuation could expose. Check the smallest cases independently from the table of
 permitted functions. This is a mathematical check on the examiner. No experimental change to
-Ada. ## Let an earlier operation determine where to return
+Ada.
+
+Let an earlier operation determine where to return
 
 Before checking further tables, try to separate four requirements that might be getting
 conflated. A particular early position can be specified in advance. A position can be
@@ -1229,7 +1280,9 @@ can still complete the set. Compare an uninterrupted device that makes the entri
 device that computes the same answer at the last step. A difference in their outputs without
 changing a premise would defeat the proposed equivalence. This is an additional mathematical
 question suggested by the proof, before any check of the new tables. No Ada experiment is
-proposed here. ## Clarification after the first review
+proposed here.
+
+Clarification after the first review
 
 There are two readings of “signals showing what happened at the registration”. The six-state
 calculation counts the comparison and the entry together. Only the new symbol and permission
@@ -1294,6 +1347,9 @@ empty line. Save these lines in a plain text file.
     ?x|0|1
     ?y|0|1
 
+Use one separator for both the table and ranges. With tabs, a bar inside a value is a
+literal. With bars as separators, tabs are refused.
+
 Use node tools/ada_trace/cli.js --blanks FILE '?a' '?b' with the file’s path in place of
 FILE. The expected numbers are 2 working assignments out of 16, with one ordered starting
 pair. Add 2 to each range to obtain 10 of 81 assignments with five ordered starting pairs.
@@ -1334,6 +1390,11 @@ hardware as providing such names.
     write, the maximum for each length, the timing of a substitution and specific archived
     values. The general proof is in When another write leaves the value unchanged.
 
+The separate reader test compares 55,986 proposed binary records, lengths one through six,
+against all permitted sets of writes. It accepts 626 and rejects the rest. The larger
+calculation above starts from actual permitted assignments. These counts have different
+denominators.
+
 Evidence, project memory and presentation
 
     node tools/ada_trace/checks.js
@@ -1354,7 +1415,11 @@ wrong order’s result. The report of the fifth reply should then disagree with 
 sequences. The check follows this through to the two dependent uses and the combined
 comparison. The earlier independent comparison must stay clear. Removing a record, leaving
 an empty order or supplying unrecognised instructions cannot be counted as agreement. A
-change only to the sixth reply leaves this specific fifth-reply comparison alone.
+change only to the sixth reply leaves this specific fifth-reply comparison alone. Swapping
+the two retained orders leaves both within-row checks intact but defeats their link to the
+other continuation. The reader checks the two expected lists, the named comparison, the
+later terms and the column order. This guards the displayed correspondence. It cannot
+independently certify how those records were produced.
 
 The switch reader recognises complete specified phrases, including two different phrasings
 of the same requirement. A familiar fragment followed by a qualification is refused. This is
@@ -1377,7 +1442,9 @@ Local project sources
 
 agenda/trace-revision.md
 experiments/occasions/evidence/messages.csv
+experiments/occasions/evidence/original/sense.py
 experiments/occasions/evidence/renewal.json
+experiments/occasions/evidence/renewal.py
 experiments/one-machine/evidence/host.py
 experiments/private-inlets/evidence/movement.json
 experiments/private-inlets/evidence/wider.py

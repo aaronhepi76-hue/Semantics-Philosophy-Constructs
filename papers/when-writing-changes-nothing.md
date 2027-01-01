@@ -34,22 +34,28 @@ The first offer starts from empty. The first free position needs a previous depa
 **m ≤ max(0, floor(t/2) − 1).**
 
 This is exact for every alphabet size. Alternate 0 and 1 starting at 0, accept the first 0 and block every offer of 1. All the later offers of 0 are free.
+
 ## 2. When was the last write?
 
 If no content ever changed there was no write, since the store started empty. Otherwise let L be the last position where the content changed. That write is certain. The last actual write could have been at L or at **any free position later than L**. Choose just that one later write, or none. No earlier ambiguity can affect which of these is last.
 
 Put M = max(0, floor(t/2) − 1). The largest possible number of answers for one record is M+1, attained by the same alternating example. With eight deliveries, the record empty, 0, 0, 0, 0, 0, 0, 0 under 01010101 permits eight write histories. The last write could be at delivery 2, 4, 6 or 8.
 
-How large an **additional** message would let the recipient settle this? Grant the sender access to the actual transmissions while they happen. Grant the recipient the ordered deliveries and successive contents. Count only possible final messages, for fixed t. A single record permitting M+1 answers requires at least M+1 different messages. For all writes, a single record permitting 2^M answers requires at least 2^M messages.
+How large an **additional** message would let the recipient settle this? Give the sender the deliveries in order, including unsuccessful opportunities, and access to whether each offer was actually transmitted. The sender can follow the store from empty. Grant the recipient the ordered deliveries and successive contents. Count only possible final messages, for fixed t. A single record permitting M+1 answers requires at least M+1 different messages. For all writes, a single record permitting 2^M answers requires at least 2^M messages.
 
 For the full history the sender can keep one bit at each free position and pad to M bits. For the last write alone there are two sufficient procedures.
 
 1. With numbered deliveries, remember which pair of positions contained the latest write. Pair positions 2 and 3, then 4 and 5, and so on. A final unpaired even position stands alone. Two possible last writes for one record must both offer the final stored symbol. They cannot be adjacent. The pair therefore identifies the position. The empty history can use any message because the recipient already sees whether there was a first write.
 2. **Without supplying the sender a position number**, start a count at zero, reset it on every write, and increase it on every free position where there is no write. Leave it alone otherwise. At the end this gives the number of free positions since the most recent write. The recipient can list L followed by the later free positions, and count back that many from the end. The count is at most M. The sender needs access to the offer, the pre-existing content and whether a write occurs. No automatic division of a continuous stream into occasions has been explained.
 
-Both procedures use at most M+1 message values, taking one when t = 1. Neither result counts the storage for the recipient's record. If histories of arbitrary length are admitted, no fixed finite set of additional messages can always identify the last write. This does not prevent the three-message answer **about the value** in the previous binary problem.
+Both procedures for the last write use at most M+1 message values, taking one when t = 1. Neither result counts the storage for the recipient's record. If histories of arbitrary length are admitted, no fixed finite set of additional messages can always identify the last write. This does not prevent the three-message answer **about the value** in the previous binary problem.
+
+**If the sender sees less.** Suppose it sees only successful writes supplied with their position numbers. The first procedure for the last occasion still works. For all writes keep one bit for each pair (4,5), (6,7) and so on, keeping any final even position on its own. Change that bit on each write in its pair. The recipient knows all forced positions and can remove their contributions. At most one free position remains per pair. Its bit now says whether the write occurred. This also takes M bits. No other write before position 4 needs a bit.
+
+Now remove those numbers and all timing and intervening signals. With deliveries 010101 and stored record empty, 0, 0, 0, 0, 0, writes at 2 and 4 or at 2 and 6 each supply precisely two zeros to that sender. No message computed from those two zeros alone can identify the last occasion. Repeating this input across independent histories would still leave both possible.
 
 Repeating a value has a precise consequence. Remembering what was written, remembering when it was last written and remembering every time it was written can be three different tasks even for someone already given every change in the displayed value.
+
 ## 3. Could changing the store settle the matter?
 
 Suppose the store contains 0 and the offer is 0. Substitute 1 for the content. A fixed instruction to write 0 and a fixed instruction to leave the store alone now give different results. Have we established which mechanism acts when the content is 0?
@@ -59,6 +65,7 @@ Consider a rival device which transmits on a permitted change **only if the old 
 There is a possible distinction of timing. Suppose a device decides whether to transmit and **thereafter** carries out that decision independently of the stored content. Offer 0 while the store holds 0, with permission on. After the decision, but before its effect, substitute 1. If a transmission was committed it will restore 0. If no transmission was committed the 1 will remain. The always-transmitting device and the rival now differ.
 
 This requires an interval in which such a substitution is possible, an unchanged offered value, no second check, and no other process restoring 0. To infer what would happen undisturbed we also need the earlier commitment and completion to be unaffected. An atomic operation need not grant this access. Substitution before the decision cannot do the same job. This is an application of [the earlier selector argument](which-result-reached-the-site.md) to repeated content. The reader has no such access to an Ada by default.
+
 ## 4. We have been close to this before
 
 The [occasion records](../experiments/occasions/evidence/messages.csv) separate a fresh zero, a copy of a zero and no delivery. In the rows with F, A and B all zero, the mark stays 0 in all three. The counter immediately after the eighth step is 2 for Fresh and Copy, 1 for Continue. The counter distinguishes a delivery from no delivery but leaves the source of the zero open.
@@ -70,7 +77,7 @@ The [renewal records](../experiments/occasions/evidence/renewal.json) contain a 
 | ordinary, 00 | 0 | Absent | 0 and 0 |
 | changed_first_delivery, 00 | 0 | Absent | 0 and 1 |
 
-The source gave two zeros. In the second case the first transfer was changed to 1. Delivering the second zero restored 0. Omitting it left 1. In ordinary_third_high the later high also exposes a difference in the record, two preceding lows against one. That comparison separated particular procedures. It cannot separate the stronger rival in section 3, which consults the value actually stored before deciding whether to write.
+The source gave two zeros. In the second case the first transfer was changed to 1. Delivering the second zero restored 0. Omitting it left 1. In ordinary_third_high the later high also exposes a difference in the record, two preceding lows against one. The held value alone cannot separate the stronger rival in section 3. **The counter can**, if the rival omits the entire second transmission to this recorder. In the [transfer procedure](../experiments/occasions/evidence/renewal.py) only a transmitted value calls the [recorder](../experiments/occasions/evidence/original/sense.py). Each call advances the counter. A different rival can receive the delivery and advance the counter but omit the redundant assignment of the level inside the recorder. The records discussed here cannot rule out that narrower alternative.
 
 There is a related example where a fresh event leaves much less behind. The [cell table](../experiments/private-inlets/evidence/wider.py) accepts a store instruction containing 12 even when the slot already holds 12. It returns to ready with 12 and sends no signal. The [common machine](../experiments/one-machine/evidence/host.py) consumes the message and lets the examiner see an event. Its inbox has changed. A subsequent read of that isolated slot would return 12 either way. This equal-value example is a deduction from the tables. In the [saved movement cases](../experiments/private-inlets/evidence/movement.json) the actual change between the two uses was from 12 to 11. The first destinations agree at 22 and the returns differ at 12 and 11.
 

@@ -1,5 +1,7 @@
 # What should we try next?
 
+[**Is another entry necessarily a change of value?**](can-a-write-leave-no-change.md) · [A correction and its consequences](what-the-missing-values-allow.md) · [Revising the reader](trace-revision.md) · [The results](../reports/trace-revised/README.md)
+
 [**Which part supplied what was remembered?**](which-part-supplied-it.md) · [Two directions of use](../reports/inside-one/README.md)
 
 [**What would count as breaking Trace?**](what-would-break-trace.md) · Frozen reader, comparisons and their scope
