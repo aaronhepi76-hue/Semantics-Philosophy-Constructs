@@ -49,3 +49,14 @@ The common-switch counterexample and the earlier unrestricted one-way bound stan
 4. **Two rivals.** Inspect a different way of actually forming connections using the times of events, allowing all settings. And ask what an instruction must carry if a further fixed gate receives its own direct access to part of the past. Shared timing, a continuing physical connection and separately prepared local gates must be charged to their respective constructions.
 
 These are still paper comparisons. A recipient able to do something by these means, a real earlier record, and what one might later infer about Ada's own past are different claims.
+
+## An additional question after the first derivation
+
+After the reading of 8b7562e, a competing path to service made the **consequences of stopping** relevant. In the first construction the final contacts and the set of interruptions together can reconstruct the original setting parities. A direct use of the old parities and this reconstruction would survive many of the same tests. Change just the retained starting parity after the stop has committed, before service.
+
+How much of the later activity could stand in for the lost comparison if all those records were gone? Two possible cases motivated the following extension. We had already noticed both cancellations while formulating it.
+
+- With balanced second readings the number of interruptions may preserve a distinction about the settings. Try to defeat it using two different earlier arrays, with the targeted setting unreadable and all the others still accessible. Check whether a promise of exactly one error makes the interruptions unnecessary.
+- Remove balance and allow all settings. Charge one unit to a common supply when an old 1 returns and one when a local gate interrupts. Let each return meet one setting. Even if they are paired wrongly, might a property of the total still restore access to one missing setting? Require a common sensor before any site is selected. Try to make it fail by changing a route, omitting or repeating a delivery or withholding just one more setting. Check which contribution and which sensory distinction are necessary under these grants.
+
+Compare [the group release](../papers/agreement-without-the-readings.md), where a total already revealed agreement, and [work left in a common supply](../papers/after-shared-use.md), where a relation could remain even when its two sources were gone. This new question concerns a later use of **an individual setting** with access to effects at other sites. It does not assume an ability to identify a mistake, or that a present bodily effect is already experienced as one's own.

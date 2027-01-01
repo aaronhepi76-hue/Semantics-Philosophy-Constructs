@@ -749,3 +749,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Moving memory · 992d991 | Missed | If changes are unrestricted by the demand, two states interrupt every contact after the first. If only conflict requires interruption, a constant interruption suffices. |
 | Moving memory · 4c5c452 | Missed | Three sites, one move confined to the first gap. Ignore contact one and visit all three sites. Four contacts suffice. |
 | Which activity · efcc2bc | Missed | First readings 0000, returns 0111. SSDD and SDSD need stops 2 and 3. Four acts are minimal with both settings repeated. With both return values repeated as well, five suffice using 00111 and SSSDD or SSDSD. |
+| Which activity · 8b7562e | Caught | AC with Different at A and AB with Different at ABC. Stop C in both. D gives Same in both. C reverses. |
+| Which activity · 8b7562e | Caught | Starts 0,1 and loads 5+ε,6+ε or 6−ε,7−ε for 0 < ε < 1/2. Same order around exact age pulses 5,6,7,8. Opposite matches. |
+| Which activity · 8b7562e | Caught | Two four-wheel histories. Release 0010. Correct third locks pick 3 and 4. Reusing the older wheel picks 1 and 2. |
+| Which activity · 8b7562e | Missed | Six places with three marked. A finished route needs 144 states. Updating at every fully reported exchange with arbitrary termination needs 240. |
+| Which activity · 8b7562e | Missed | Expose an incompatible feature whenever one exists. Both features and all candidates can occur separately. One fixed instruction suffices. |
