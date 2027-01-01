@@ -4,7 +4,7 @@ function lookupAge(proof,receipt,choose){
   const rows=AskReader.requests(proof.revised);
   const box=div('ages revision lookup'),fields=div('line chips'),answer=div();
   let task='lines',visible=[0,1,2],i=0;
-  box.append(p('I asked for the comparison at age 5. Trace gave me the one at age 4. The records were intact. What was missing when it tried to find them?'),
+  box.append(p('I asked for the comparison at age 5. The reader gave me the one at age 4. The records were intact. What was missing when it tried to find them?'),
     p('The four routes have 15 occasions on which a particular earlier reply is first needed differently. One move can give rise to two such demands. Here we use the tool on its own instructions.','mini'));
   choose(box,'What must be recovered?',Object.entries(AskReader.outputs),task,v=>{task=v;i=0;render()});
   box.append(p('Which information can the lookup use?','tight'),fields);
@@ -94,5 +94,5 @@ function lookupAge(proof,receipt,choose){
       button('Save this as a question',()=>download('lookup-'+task+'.json',raw(Trace.save(c,q,ed.logic,note))+'\n','application/json'),'link'),
       p('Use Open in this edition to inspect or change the generated table. Opening it replaces any pasted table in this tab.','mini tight'));
   }
-  render();modal('Can Trace find its own evidence?',box);
+  render();modal('Can the reader find its own evidence?',box);
 }

@@ -1,0 +1,89 @@
+function entryIllustration(root){
+  const make=(tag,cl,text)=>{
+    const el=document.createElement(tag);el.className=cl;
+    if(text!==undefined)el.textContent=text;
+    return el;
+  };
+  const button=(name,fn)=>{
+    const el=make('button','',name);el.type='button';el.onclick=fn;return el;
+  };
+  const bits=[0,1,0],allow=[true,false];
+  const bar=make('div','oeSignals'),switches=make('div','oeSwitches'),record=make('div','oeResult');
+  record.setAttribute('aria-live','polite');
+  const signals=bits.map((v,i)=>{
+    const btn=button(v,()=>{bits[i]=1-bits[i];show()});
+    bar.append(btn);return btn;
+  });
+  const gates=allow.map((on,i)=>{
+    const btn=button('',()=>{allow[i]=!allow[i];show()});
+    switches.append(btn);return btn;
+  });
+  function show(){
+    const e=Occasions.entry(bits.join(''),allow.map(Number).join(''));
+    signals.forEach((btn,i)=>{
+      btn.textContent=bits[i];
+      btn.setAttribute('aria-label','Reading '+(i+1)+' is '+bits[i]+'. Change it.');
+    });
+    gates.forEach((btn,i)=>{
+      btn.setAttribute('aria-pressed',String(allow[i]));
+      btn.replaceChildren(make('span','oeStep',(i?'Second':'First')+' pair · '+bits[i]+' → '+bits[i+1]),
+        make('b','',allow[i]?'Entry enabled':'Entry blocked'),
+        make('span','oeState',e.made[i]?'Entered '+bits[i]:e.changed[i]?'Missed '+bits[i]:'No change'));
+    });
+    const replies=make('div','oeReplies');
+    for(const [title,value] of [['Last actual entry',e.left],['From readings alone¹',e.inferred]]){
+      const col=make('div','');col.append(make('span','',title),make('strong','',value));replies.append(col);
+    }
+    const why=e.left!==e.inferred?
+      'The two answers differ. A calculation using only the readings cannot tell which entries were made.':
+      e.inferred==='None'?'No change occurred. Neither opportunity could produce an entry.':
+      'The answers agree here. Either operation could give this answer. Try blocking the last change.';
+    record.replaceChildren(replies,make('p','oeWhy',why));
+  }
+  const reset=button('Restore 010 with the last entry blocked',()=>{
+    bits.splice(0,3,0,1,0);allow.splice(0,2,true,false);show();
+  });
+  reset.className='oeReset';
+  root.classList.add('occasionFigure');
+  root.append(make('p','oeLabel','THREE READINGS IN ORDER'),bar,
+    make('p','oeHint','At each change, the first operation tries to enter the value just left. Tap a reading to change it. Tap either control below to allow or block an entry.'),switches,record,
+    make('p','oeHint','¹ The second operation gives the opposite of the last reading if both values occurred. Otherwise it gives no entry. It never learns which entries were blocked.'),reset);
+  show();
+}
+function messagesIllustration(root){
+  const make=(tag,cl,text)=>{
+    const e=document.createElement(tag);e.className=cl;
+    if(text!==undefined)e.textContent=text;
+    return e;
+  };
+  const controls=make('div','oeChoose'),results=make('div','oeResult');
+  results.setAttribute('aria-live','polite');
+  const chapters=[
+    ['latest','Latest','Give the start of the new delivery. Only which values appeared earlier can matter.'],
+    ['first','First','Give the start of the first delivery. Compare 010 and 100. The values that appeared were the same. The first one differed.'],
+    ['any','Any early','The early position is supplied only after the message is sent. Each group must work for all three selections. Read each answer in order for positions 1, 2 and 3.']
+  ];
+  const buttons=chapters.map(([use,label],i)=>{
+    const b=make('button','',label);b.type='button';b.onclick=()=>show(i);controls.append(b);return b;
+  });
+  function show(i){
+    const [use,label,explanation]=chapters[i];
+    buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+    const list=Occasions.groups(use);
+    const table=make('table','oeTable'),headers=make('tr','');
+    for(const c of ['Early readings','Later 0','Later 1'])headers.append(make('th','',c));
+    table.append(headers);
+    for(const {words,replies} of list){
+      const row=make('tr','');
+      row.append(make('td','',words.join('   ')));
+      for(const answer of replies)row.append(make('td',answer==='Open'?'oeOpen':'',answer));
+      table.append(row);
+    }
+    results.replaceChildren(make('h3','oeHeadline',list.length+' different messages needed'),make('p','oeWhy',explanation),table,
+      make('p','oeHint','Each row can share one message. Two different rows need different replies for at least one later input.'));
+  }
+  root.classList.add('occasionFigure');
+  root.append(make('p','oeLabel','THREE EARLY READINGS  /  ONE LATER'),
+    make('p','oeHint','The same unknown operation on 0 and 1 is applied twice each time. If both values appear, each start equals its delivery. Otherwise the required response is open. Which start is wanted?'),controls,results);
+  show(0);
+}

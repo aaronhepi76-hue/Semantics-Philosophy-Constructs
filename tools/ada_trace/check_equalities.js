@@ -83,6 +83,7 @@ console.log('Archive masks, copy identity, known and unknown ranges, worksheet a
 // extra literal values suffice to realise all equality patterns on x,y.
 const symbols=[{value:0},{value:1},{gap:'x'},{gap:'y'}];
 const ranges=[null,[0],[1],[0,1],[1,2]],pool=[0,1,2,3,4];
+let absentName=0;
 let readings=0,negative=0,chains=0,finite=0,missed=0,splitCases=0,unrestricted=0,examples=0;
 function verify(rows,domains,fresh){
   const proof=E.force(rows,['a'],'b',domains,fresh);
@@ -111,6 +112,9 @@ function verify(rows,domains,fresh){
     assert.equal(accepted.length,0);
    }else if(!accepted.length){
     missed++;
+    for(const r of rows)for(const c of Object.values(r.cells))
+      if(c.gap)assert.ok(domains[c.gap]);
+    if(!domains.x||!domains.y)absentName++;
     const closed=G.reason(rows,['a'],'b',domains);
     assert.equal(closed.state,'none');
     if(closed.method==='cases')splitCases++;
@@ -140,7 +144,8 @@ for(let pattern=0;pattern<4**6;pattern++){
   const rows=[0,1,2].map(i=>({i,cells:{a:at(2*i),b:at(2*i+1)}}));
   for(const x of ranges)for(const y of ranges)verify(rows,{...(x?{x}:{}),...(y?{y}:{})},!x&&!y);
 }
-console.log({readings,negative,chains,finite,missed,splitCases,unrestricted,examples});
+assert.deepEqual([missed-absentName,absentName],[900,60]);
+console.log({readings,negative,chains,finite,missed,absentName,splitCases,unrestricted,examples});
 {
   const ask=(s,fresh=false,pair=['?a','?b'])=>B.examine(s,fresh,pair).comparison.status;
   assert.equal(ask(cases.earlier),'conditional');

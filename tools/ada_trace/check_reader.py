@@ -84,15 +84,15 @@ def inspect(page,width,screens):
         for c in DB['cases']:
             pick(c['id'])
             fits()
-            for title in ['Trace','Sources','Records','Question']:
+            for title in ['Evidence','Sources','Records','Question']:
                 tab(title)
-                if title=='Trace' and not c.get('modes'):
+                if title=='Evidence' and not c.get('modes'):
                     assert loc('.check').count()==len(c['checks'])
                 if title=='Records':
                     assert loc('tbody tr').count()==len(c['rows'])
                 fits()
         pick('arrival')
-        tab('Trace')
+        tab('Evidence')
         loc('details.check').nth(3).locator('summary').click()
         page.get_by_text('shuffled · Restored histories',exact=False).first.click()
         loc('#modal .primary').click()
@@ -122,7 +122,7 @@ def inspect(page,width,screens):
     click('#save')
     assert loc('#comment').input_value()==remark
     with page.expect_download() as d:
-        page.get_by_text('Download trace',exact=True).click()
+        page.get_by_text('Download report',exact=True).click()
     assert b'"withheld": true' in d.value.path().read_bytes()
     bad=json.loads(data)
     bad['logic']='tampered'
@@ -169,7 +169,7 @@ def inspect(page,width,screens):
     tab('Question')
     assert loc('#outcome').input_value()=='out'
     pick('return')
-    tab('Trace')
+    tab('Evidence')
     assert loc('.check .badge.open').count()==0
     pick('access')
     tab('Plan')
@@ -315,7 +315,7 @@ def inspect(page,width,screens):
     page.get_by_text('Compare my rows',exact=True).click()
     shows('One table')
     assert not loc('#made').count()
-    tab('Trace')
+    tab('Evidence')
     assert '1 separated' in loc('.direct').inner_text()
     loc('.pairsteps summary').first.click()
     loc('.pairsteps button').first.click()
@@ -592,7 +592,7 @@ def inspect(page,width,screens):
     fits()
     if small:click('#browse')
     click('#repliesView')
-    page.get_by_role('button',name='Can Trace find its own evidence?',exact=True).click()
+    page.get_by_role('button',name='Can the reader find its own evidence?',exact=True).click()
     item=loc('.lookup')
     assert '3 pairs need different answers' in item.inner_text()
     assert item.locator('.lookupSet').count()==2

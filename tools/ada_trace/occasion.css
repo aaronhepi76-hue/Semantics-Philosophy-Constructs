@@ -1,0 +1,33 @@
+.occasionFigure{--deep:#113c37;--strong:#036557;--rust:#984329;--pale:#eaf2ec;background:#f4f5ee;border:1px solid #d5e1d9;border-radius:14px;padding:clamp(12px,3vw,24px);color:var(--deep);font:normal 1rem/1.5 system-ui,sans-serif;margin:1rem 0;text-align:left;letter-spacing:normal}
+.occasionFigure *{box-sizing:border-box}
+.occasionFigure :is(.oeHint,.oeLabel,.oeWhy){font:inherit;letter-spacing:inherit;color:var(--deep);margin:.6rem 0}
+.occasionFigure .oeHint{font-size:.88rem;color:#395a50}
+.occasionFigure .oeLabel{font-size:.73rem;font-weight:750;letter-spacing:.07em;margin:0 0 .5rem}
+.occasionFigure button{cursor:pointer;background:#fffefa;color:var(--deep);font:600 .92rem/1.3 system-ui,sans-serif;border:1px solid #b8ccc1;border-radius:9px;padding:.7rem .4rem;min-width:0;min-height:42px}
+.occasionFigure button:focus-visible{outline:3px solid #db712d;outline-offset:2px}
+.occasionFigure button:hover{border-color:var(--strong)}
+.oeSignals,.oeChoose,.oeSwitches,.oeReplies{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.oeSwitches,.oeReplies{grid-template-columns:repeat(2,1fr)}
+.oeSignals button{font:2rem Georgia,serif}
+.oeChoose button[aria-pressed=true],.oeSwitches button[aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}
+.oeSwitches button[aria-pressed=false]{color:#77351e;background:#ffebdb;border-color:#ddbcab}
+.oeSwitches button :is(span,b){display:block;color:inherit}
+.oeSwitches button b{margin:6px 0}
+.oeStep,.oeState{font-size:.8rem;font-weight:400}
+.oeReplies{margin-top:16px;text-align:center;border-top:1px solid #dae1d4;padding-top:14px}
+.oeReplies span{display:block;font-size:.86rem}
+.oeReplies strong{display:block;font:normal 2rem Georgia,serif;color:var(--deep)}
+.occasionFigure .oeReset{background:transparent;padding:.5rem 0;color:var(--strong);text-decoration:underline;text-underline-offset:3px;border:0;text-align:left;font-size:.87rem}
+.occasionFigure .oeHeadline{font:normal 1.5rem/1.18 Georgia,serif;margin:1em 0 .4em}
+.occasionFigure .oeTable{background:white;border-collapse:collapse;width:100%;table-layout:fixed;min-width:0;margin:1rem 0}
+.occasionFigure .oeTable :is(td,th){border:none;border-bottom:1px solid #d5e1d9;min-width:0;font:normal .95rem/1.6 system-ui;text-align:center;padding:.5rem .2rem}
+.occasionFigure .oeTable th{font-weight:600;background:var(--deep);color:white}
+.occasionFigure .oeTable :is(th,td):first-child{width:46%}
+.occasionFigure .oeTable td:first-child{word-spacing:.65em;background:var(--pale);font-variant-numeric:tabular-nums}
+.oeTable .oeOpen{color:var(--rust)}
+@media(max-width:410px){
+  .oeChoose,.oeSwitches,.oeReplies{gap:5px}
+  .occasionFigure .oeTable th,.occasionFigure .oeChoose button,.oeSwitches button{font-size:.81rem}
+  .oeSwitches button{padding:10px 2px}
+  dialog:has(.occasionFigure){padding:18px 14px}
+}

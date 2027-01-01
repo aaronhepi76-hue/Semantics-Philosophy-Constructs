@@ -30,6 +30,14 @@ for(const name of files){
   assert.deepEqual(result.recalculation,recalculation);
   assert.equal(result.version.logic,ed.logic);
   assert.deepEqual(result.missingEntries,T.summary(c,q).missingEntries);
+  const published={...p,logic:R.published};
+  assert.throws(()=>T.open(c,published,ed.logic));
+  const moved=R.question(T,c,published,ed.logic);
+  assert.equal(moved.recalculation.revision,'0bab416');
+  assert.equal(moved.recalculation.from,R.published);
+  assert.deepEqual(moved.q,p.question);
+  assert.equal(moved.note,p.note);
+  assert.throws(()=>R.question(T,c,{...published,source:'another source'},ed.logic));
 }
 const file=path.join(dir,'arrival-2.json'),p=load(file),c=ed.cases.find(x=>x.id===p.case);
 for(const flag of ['--keep','--plan','--trace']){
@@ -48,4 +56,4 @@ assert.throws(()=>R.question(T,c,p,R.previous));
 const custom=load(path.join(dir,'cut-2.json'));
 const padded={...custom,source:custom.source+'\n'};
 assert.throws(()=>R.question(T,Tables.parse(padded.source),padded,ed.logic));
-console.log('Recalculated all 24 archived questions. Strict opening, masks, notes, versions and refusals checked.');
+console.log('Recalculated all 24 archived questions. Checked their equivalent 0bab416 packets, masks, notes, versions and refusals.');

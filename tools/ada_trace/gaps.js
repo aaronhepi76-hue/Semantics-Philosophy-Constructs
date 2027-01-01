@@ -108,11 +108,11 @@ const Gaps=(()=>{
   }
   // Check forced equalities even when a range is missing or the search is
   // too large. Keep finite counts separate from conditional deductions.
-  function reason(rows,view,target,domains={}){
+  function reason(rows,view,target,domains={},visit=null){
     const proof=E.force(rows,view,target,domains);
     const missing=proof.unspecified;
     const result=missing.length?{state:'unknown',why:'No range was supplied for '+missing.join(', ')+'.'}:
-      solve(rows,view,target,domains);
+      solve(rows,view,target,domains,visit);
     if(proof.refuted){
       if(result.state==='unknown'||result.state==='limit')
         return {state:'none',possible:0,count:null,method:'equality',proof,
@@ -150,7 +150,7 @@ const Gaps=(()=>{
   }
   // Closed list of admissible values for each gap. A gap may appear repeatedly
   // in the table. Equal IDs then require the same value across those cells.
-  function solve(rows,view,target,domains){
+  function solve(rows,view,target,domains,visit=null){
     const names=Object.keys(domains),ranges=Object.values(domains);
     for(const d of ranges){
       if(!Array.isArray(d)||!d.length||d.length!==new Set(d.map(x=>encode(x))).size)
@@ -187,6 +187,9 @@ const Gaps=(()=>{
         if(a.key===b.key&&a.out!==b.out)bad.add(a.i+','+b.i);
       }
       commonPairs=commonPairs===null?bad:new Set([...commonPairs].filter(k=>bad.has(k)));
+      // Only a complete finite search reaches this hook. A worksheet can
+      // retain joint possibilities without keeping every completed table.
+      if(visit)visit(fill,bad.values().next().value);
       if(!bad.size){
         possible++;
         if(!pass)pass=fill;

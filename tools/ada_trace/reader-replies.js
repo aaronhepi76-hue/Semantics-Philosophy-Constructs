@@ -53,7 +53,7 @@ function replyAge(proof,subject,receipt,choose,outcome,set){
     info('3 · On the way','At least three must differ somewhere along the way.'),
     info('4 · Ends fixed','Insist on either assignment with just two differences at the end. Four are needed along the way.'));
   box.append(panels,p('If changes to old replies may affect only two slots, four are needed too. The different repair that splits only group 4 requires none.','mini'));
-  box.append(button('Can Trace find its own evidence?',()=>ages('lookup'),'link'));
+  box.append(button('Can the reader find its own evidence?',()=>ages('lookup'),'link'));
   const passage=fold('Follow any of the four routes',box,'replyRoutes');
   const routes=[route,u.first,...u.fixedRoutes];
   const menu=['Three replies · three slots','Four replies · two slots','Fixed end · at age 4','Fixed end · at age 5'];

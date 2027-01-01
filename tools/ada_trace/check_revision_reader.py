@@ -52,16 +52,16 @@ def exercise(br, width, dest, changed):
         assert 'Check the switch requirements' in get('#answer').inner_text()
         shot('changed-switch')
         press('Save')
-        report=download('Download trace')
+        report=download('Download report')
         assert 'Requested result · Required direction in the switch table' in report and 'differ from the original task' in report
         assert 'Requested result · Right for two highs' not in report
         pick('waits')
-        press('Trace')
+        press('Evidence')
         assert get('.check .badge.open').count()==3
         assert 'Disagreement' in get('.evidenceCheck').inner_text()
         shot('changed-report')
         press('Save')
-        report=download('Download trace')
+        report=download('Download report')
         assert report.count('"status": "reported-only"')==2
         press('Records')
         if not get('tbody button').filter(has_text='Unavailable').count():press('All fields')
@@ -69,6 +69,68 @@ def exercise(br, width, dest, changed):
         assert 'four stated retention values' in get('#modal').inner_text()
     else:
         assert not get('#reviewWarning').is_visible()
+        if width<=800:page.click('#browse')
+        page.click('#occasion')
+        pair=get('.oeReplies strong')
+        assert pair.all_inner_texts()==['0','1']
+        shot('occasion')
+        get('.oeSwitches button').first.click()
+        assert pair.all_inner_texts()==['None','1']
+        get('.oeSwitches button').last.click()
+        assert pair.all_inner_texts()==['1','1']
+        get('.oeSignals button').nth(1).click()
+        assert pair.all_inner_texts()==['None','None']
+        press('Restore 010 with the last entry blocked')
+        assert pair.all_inner_texts()==['0','1']
+        press('Compare three uses of memory')
+        for lab,num in [('Latest',3),('First',4),('Any early',8)]:
+            press(lab)
+            assert get('.oeTable tr').count()==num+1
+            assert get('.oeHeadline').inner_text().startswith(str(num))
+            shot('memory-'+str(num))
+        page.keyboard.press('Escape')
+        if width<=800:page.click('#browse')
+        page.click('#starts')
+        n,k=page.get_by_label('Values',exact=True),page.get_by_label('Steps',exact=True)
+        box,detail=get('.orderSummary'),get('.orderDetail')
+        assert '5 possible pairs' in box.inner_text() and 'only 3' in detail.inner_text()
+        shot('orders')
+        n.select_option('4')
+        assert '12 possible pairs' in box.inner_text()
+        w=json.loads(download('Save this comparison'))['comparison']
+        assert w['paths']==[[1,3,0],[0,2,1]]
+        k.select_option('6')
+        assert '8 possible pairs' in box.inner_text()
+        press('A 1, B 2, impossible')
+        assert 'three different' in detail.inner_text()
+        n.select_option('8')
+        k.select_option('24')
+        press('A 7, B 0, possible')
+        shot('orders-large')
+        n.select_option('2')
+        k.select_option('2')
+        assert '1 possible pair ' in box.inner_text()
+        get('.stagePermit input').check()
+        assert '2 possible pairs' in box.inner_text()
+        get('.stagePermit input').uncheck()
+        press('Open these rows in the worksheet')
+        assert '?a must be "0"' in get('.blankValues').inner_text()
+        j=get('.jointValues')
+        assert '1 of 4 ordered pairs' in j.inner_text()
+        get('.jointValues select').select_option('1')
+        assert '2 of 4' in j.inner_text()
+        j.scroll_into_view_if_needed()
+        shot('ordered-fills')
+        get('.jointValues select').select_option('2')
+        assert '0 of 4' in j.inner_text()
+        doc=json.loads(download('Download this derivation'))
+        assert doc['values']['?b']==['1'] and doc['joint']['entries'][1]['working']==2
+        page.get_by_label('Second blank').select_option('?a')
+        assert page.get_by_role('button',name='Compare',exact=True).is_disabled()
+        page.get_by_label('Second blank').select_option('?x')
+        press('Compare')
+        assert '2 of 4 ordered pairs' in j.inner_text()
+        page.keyboard.press('Escape')
         if width<=800:page.click('#browse')
         page.click('#pairs')
         verdict=get('.pairVerdict')
@@ -128,7 +190,7 @@ def exercise(br, width, dest, changed):
         press('Gaps')
         assert 'Every filling fails' in tied.inner_text()
         press('Save')
-        text=download('Download trace')
+        text=download('Download report')
         assert DB['logic'] in text and json.loads(SAVED.read_bytes())['logic'] in text
     assert not errors,errors
     page.close()

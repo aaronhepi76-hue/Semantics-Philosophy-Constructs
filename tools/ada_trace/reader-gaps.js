@@ -87,7 +87,7 @@ function conditional(a,box){
     const more=fold('Read the selector and slot rules',box);
     more.append(p('The display and selector both add one to an internal index. A displayed entry of 4 already includes that conversion.','mini'));
     for(const src of [c.numbering,c.gapsource,c.gaprange])more.append(p(src.src+' · '+src.ptr,'mini'),h('pre','',src.raw));
-    more.append(p('The seven positions are the first part of each stored packet. Use Records to trace the given lists and references. The position entries themselves are fixed in these six rows.','mini'));
+    more.append(p('The seven positions are the first part of each stored packet. Use Records to inspect the given lists and references. The position entries themselves are fixed in these six rows.','mini'));
   }
   box.append(button('Back to these rows',()=>tabGo('rows'),'link'));
 }

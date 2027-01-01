@@ -36,7 +36,7 @@ function reviewMemory(){
     };
   }
   box.append(h('h3','','What reaches project memory'),
-    p('In the project, running Trace or checking project status repeats the checks and saves new warnings in memory/trace. A browser copy runs offline. It cannot write to the project by itself.','mini'));
+    p('In the project, running the reader or checking project status repeats the checks and saves new warnings in memory/trace. A browser copy runs offline. It cannot write to the project by itself.','mini'));
   box.append(button('Download a review notice',()=>download('trace-notice.json',raw(Review.receipt(r))+'\n','application/json')),
     p('The notice contains the edition and the identifiers of failed checks only. In the project folder run the following command to verify it against the current sources.','mini'),
     h('code','','python3 -ISB tools/memory.py trace import trace-notice.json'));

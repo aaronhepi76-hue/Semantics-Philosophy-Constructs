@@ -23,6 +23,12 @@ const find=id=>{
 };
 function check(argv,env){
   const args=argv.slice();
+  if(args[0]==='--starts'){
+    if(![5,6].includes(args.length)||(args.length===6&&args[5]!=='--stages'))
+      throw Error('Use --starts n k a b and optionally --stages.');
+    const [n,k,a,b]=args.slice(1,5).map(x=>/^\d+$/.test(x)?Number(x):NaN);
+    return {rules:d.logic,comparison:require('./orders.js').test(n,k,a,b,args.length===6)};
+  }
   if(['--blanks','--unrestricted'].includes(args[0])){
     if(![2,4].includes(args.length)||fs.statSync(args[1]).size>120000)
       throw Error('Supply one worksheet and optionally the names of two blanks to compare.');

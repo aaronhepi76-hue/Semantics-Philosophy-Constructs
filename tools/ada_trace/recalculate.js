@@ -1,16 +1,21 @@
-/* Explicitly carry a question from the released reader at 75d2e59. */
+/* Bring a saved question into this edition with explicit permission. */
 'use strict';
 const Recalculate=(()=>{
   const previous='cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb';
+  const published='953997d00bfe6e456daf757184f300158c05138c1d07f8f04e8ff68737a5849e';
+  const supported=stamp=>stamp===previous||stamp===published;
   function question(T,c,packet,logic){
-    if(!logic||logic===previous||packet?.logic===logic)
-      throw Error('Recalculation requires a question from 75d2e59 and a newer reader. Use Open for current questions.');
+    if(!logic||supported(logic)||packet?.logic===logic||!supported(packet?.logic))
+      throw Error('Use an earlier question from 75d2e59 or 0bab416 with this reader. Use Open for current questions.');
     // Pin the supported rules here. Never take the expected version from
     // the file or change its stamp to make it pass the ordinary checks.
-    const {q,note}=T.open(c,packet,previous);
-    return {q,note,recalculation:{from:previous,to:logic,
-      change:'If you assume a common source, Gaps can now use equality where the earlier check stopped for lack of a range. Trace also checks the reported effect at round five against both sequences in each order and accepts only listed switch statements.'}};
+    const old=packet.logic===previous,from=old?previous:published;
+    const {q,note}=T.open(c,packet,from);
+    const intro=old?'The reader can now use a common source when a range is missing. It also checks reported changes at round five and the wording of switch requirements. ':'';
+    return {q,note,recalculation:{from,to:logic,revision:old?'75d2e59':'0bab416',
+      change:intro+'The worksheet can now retain pairs of possible values after a complete search.'+
+        (c.custom?' The supplied table has no independent source copy.':'')}};
   }
-  return {previous,question};
+  return {previous,published,supported,question};
 })();
 if(typeof module!=='undefined')module.exports=Recalculate;

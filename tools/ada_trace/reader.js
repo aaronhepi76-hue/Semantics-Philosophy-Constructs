@@ -14,7 +14,7 @@ const info=(label,body)=>{const s=div('permission');s.append(h('h3','',label),p(
 const cap=t=>p(t,'cap');
 function fold(t,parent,c=''){const e=h('details',c);e.append(h('summary','',t));parent.append(e);return e}
 function press(b,state){b.setAttribute('aria-pressed',String(state));return b}
-const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',gaps:'Gaps',plan:'Plan',keep:'Keep',proof:'Trace',origin:'Sources'};
+const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',gaps:'Gaps',plan:'Plan',keep:'Keep',proof:'Evidence',origin:'Sources'};
 let c=cases[0],q=Trace.blank(c),tab='compare',pairN=0,expanded=false,showIndex=false;
 const report=message=>{$('alert').textContent=message;$('alert').hidden=!message};
 const plus=(arr,k)=>arr.includes(k)?arr.filter(x=>x!==k):[...arr,k];
@@ -274,7 +274,7 @@ function compare(a,box){
   if(!a.minima.length)items.append(p(a.missing.length?'A result is missing.':a.active.length<2?'Too few records.':'No set of the listed fields separates all the different answers in the visible data.'));
   ways.append(items);
   const use=div('call');
-  use.append(button('Compare records',()=>tabGo('rows')),button(c.custom?'Trace this question →':'Trace the earlier work →',()=>tabGo('proof'),'primary'));box.append(use);
+  use.append(button('Compare records',()=>tabGo('rows')),button(c.custom?'Inspect this question →':'Inspect the earlier work →',()=>tabGo('proof'),'primary'));box.append(use);
 }
 function inspect(key){
   const s=Trace.locate(c,q,key),cell=s.cell,extra=key[0]==='@';
@@ -411,6 +411,19 @@ function origin(box){
 /*CARRY_VIEW*/
 /*GAP_VIEW*/
 /*BLANKS_VIEW*/
+/*ORDERS_VIEW*/
+/*OCCASION_VIEW*/
+function occasionSheet(messages=false){
+  hideDrawer();
+  const drawing=div(''),heading=messages?'What does the later use require?':'What was actually entered?';
+  const intro=messages?'There are eight possible early histories. Which of them can a later operation treat as the same?':
+    'Two operations agree whenever every change is entered. Keep the readings fixed and change which entries are made.';
+  if(messages)messagesIllustration(drawing);else entryIllustration(drawing);
+  modal(heading,p(intro,'tight'),drawing,
+    button(messages?'Return to the three readings':'Compare three uses of memory',()=>occasionSheet(!messages),'link'),
+    p('The investigator supplied these requirements. This is a comparison of two explanations on paper. It does not establish which operation an Ada uses.','mini tight'));
+}
+$('occasion').onclick=()=>occasionSheet();
 /*PLAN_VIEW*/
 /*BOUNDS_VIEW*/
 function render(){
@@ -455,7 +468,7 @@ function write(){
   buttons.append(button('Save question',()=>{
     const packet=Trace.save(c,q,ed.logic,note());
     download(c.id+(prior?'-recalculated':'')+'-question.json',raw(packet)+'\n','application/json');close();
-  },'primary'),button('Download trace',()=>{
+  },'primary'),button('Download report',()=>{
     const res={...Trace.summary(c,q),consultation:Plan.solve(Trace,c,q),earlierMessage:Carry.solve(Trace,c,q),
       ...(q.skip.length?{extensions:{joint:Challenge.widen(Trace,c,q),plan:Plan.extend(Trace,c,q),keep:Carry.extend(Trace,c,q)}}:{}),
       ...(q.carry?.full?{grid:c.whole}:{})},text=[c.title,'',c.grant,'',
@@ -468,7 +481,7 @@ function write(){
         ...(prior?['Recalculated from rules · '+prior.from,prior.change]:[]),
         'The original checks below concern the original claim. They do not change the question above.','',
         raw(res), '',...(c.custom?['Source · supplied table. See your saved question for its complete text.']:['Source files in this edition',raw(ed.sources)])].join('\n');
-    download(c.id+'-trace.txt',text,'text/plain;charset=utf-8');close();
+    download(c.id+'-report.txt',text,'text/plain;charset=utf-8');close();
   }));
   modal('Keep this question',p((prior?'Save a new copy under the current rules. Keep the original file to reproduce the earlier reading. ':'')+'The question file keeps your selections and note. Open it here to calculate the result again. The text file is a reading copy.','mini'),label,comment,buttons,
     p((c.custom?'Your saved question includes the entire supplied table. ':'')+'Your edits live in this tab. Save each case you want to keep. No file is sent anywhere.','mini tight'));
@@ -504,11 +517,11 @@ async function read(file){
   try{
     if(file.size>250000)throw Error('Select the small saved question file.');
     const packet=JSON.parse(await file.text()),subject=packet?.case==='custom'?Tables.parse(packet.source):cases.find(x=>x.id===packet?.case);
-    if(packet?.logic===ed.logic||packet?.logic!==Recalculate.previous)
+    if(packet?.logic===ed.logic||!Recalculate.supported(packet?.logic))
       return restoreQuestion(subject,Trace.open(subject,packet,ed.logic));
     const accepted=Recalculate.question(Trace,subject,packet,ed.logic);
     modal('Recalculate this question?',p(accepted.recalculation.change),
-      p('This keeps your selections and note. Keep the original file and reader (75d2e59) for the earlier answer.'+
+      p('This keeps your selections and note. Keep the original file and reader ('+accepted.recalculation.revision+') for the earlier answer.'+
         (subject.custom?' This file supplies the whole table. There is no independent copy to check against. These rows will replace your current table.':'')),
       h('pre','','Saved rules · '+packet.logic+'\nCurrent rules · '+ed.logic),
       button('Recalculate',()=>{close();restoreQuestion(subject,accepted)},'primary'));
@@ -520,15 +533,15 @@ function guide(){
       info('1. Try a different explanation','Change the fields a proposed rule can read. Look for two rows agreeing on those fields but requiring different answers. One such pair defeats that rule. A fitting rule establishes only a possibility on these rows.'),
       info('2. Check who could use it','A later consequence or a value held elsewhere can separate rows for you. The actual recipient may have no such access. Each case states the permission used.'),
       info('3. Follow a result','Select Records to see where a value came from. Exclude a whole row to change the cases under consideration. Withhold a cell to check what can still be inferred without relying on that entry. Other fields, even those derived from the same source, remain available.'),
-      info('4. Inspect the argument','Trace checks specific premises of the original explanation. Their interpretation is written by the investigator. Sources shows the relevant passage, who received what, assumptions and file references.'),
+      info('4. Inspect the argument','The reader checks specific premises of the original explanation. Their interpretation is written by the investigator. Sources shows the relevant passage, who received what, assumptions and file references.'),
       info('5. Try the Plan tab','One reader may inspect selected columns from a fixed table. Which can wait until the reader knows which one would help? Try Which reading can wait?'),
       info('6. Change the kind of rule','Try the two switches. The same four rows can admit a common table for one reader and make it impossible for two privately instructed switches to do the job.'),
       info('7. Keep the use open','In Keep assign columns to an earlier sender, a later inspection or a required use. Then see how many different earlier messages are necessary. Try What if we learn the use only later?'),
-      info('8. Bring your own table','Open Cases, then Add your own table. Paste a small set of requirements, or try one of the proofs. Trace now checks pairs for a new question too.'),
+      info('8. Bring your own table','Open Cases, then Add your own table. Paste a small set of requirements, or try one of the proofs. The reader now checks pairs for a new question too.'),
       info('9. Work with named blanks','Try What can a blank tell us? Change which cells share a missing value. Switch between two permitted values, three values and an unspecified range.'),
       p('No machine is being run. Numerical records are extracts from earlier work. The switches use requirements from a proof. The archive search covers case titles, row labels and the research index.','mini tight'),
       button('Start with the partners',()=>{close();select('partners')},'link'));
-  modal('How to trace a claim',steps);
+  modal('How to follow a claim',steps);
 }
 
 $('formula').onclick=bounds;
@@ -553,6 +566,8 @@ function route(){
   const dest=location.hash.slice(1);
   if(dest==='memory'){if(!$('mast').firstChild)select(cases[0].id);reviewMemory();return}
   if(dest==='pairs'){if(!$('mast').firstChild)select(cases[0].id);pairSheet();return}
+  if(dest==='occasion'||dest==='messages'){if(!$('mast').firstChild)select(cases[0].id);occasionSheet(dest==='messages');return}
+  if(dest==='starts'){if(!$('mast').firstChild)select(cases[0].id);startSheet();return}
   if(dest==='blanks'){if(!$('mast').firstChild)select(cases[0].id);blankSheet();return}
   if(dest==='copies'){select('arrival');arrivalTry(2);return}
   if(['twogroups','revision','seven','repeated','repair','words','changes','rectangle'].includes(dest)){

@@ -286,3 +286,38 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
   .pairAnswer th{font-size:.76rem;padding:8px 1px}
   .pairAnswer td{font-size:.9rem}
 }
+/* The range of one entry can conceal a restriction on two entries. */
+.blankValues,.jointValues,.orderDetail{padding:14px 16px;margin:14px 0;border-radius:9px;background:var(--light)}
+.blankValues h4,.jointValues h4{margin-top:0}
+.jointValues{background:var(--paper)}
+.jointValues select{min-width:0;max-width:100%;width:100%;margin:10px 0}
+.blankResult button:disabled{opacity:.52;cursor:default}
+.orderSettings{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0}
+.orderSettings label,.stagePermit{display:flex;gap:10px;align-items:center;font-size:.9rem;font-weight:600}
+.orderSettings select{font-size:1rem;padding:6px 11px}
+.stagePermit{align-items:flex-start;font-weight:400;cursor:pointer}
+.stagePermit input{flex:none;width:19px;height:19px;margin:2px 0;accent-color:var(--teal)}
+.orderSummary{margin:18px 0 12px;border-top:1px solid var(--line);padding-top:14px}
+.orderGrid{display:grid;gap:4px;grid-template-columns:repeat(calc(var(--count) + 1),minmax(0,1fr));width:min(100%,calc((var(--count) + 1)*48px));margin:8px auto 18px;align-items:center;justify-items:stretch}
+.orderGrid .axis{text-align:center;color:var(--muted);font-size:.85rem;font-weight:600}
+.orderGrid .axis:first-child{font-size:.7rem;white-space:nowrap}
+.orderGrid button{font-size:1.1rem;min-width:0;padding:0;min-height:34px;max-height:44px}
+.orderGrid .possible{background:var(--light);color:var(--teal);border-color:#cadcd4}
+.orderGrid .excluded{background:var(--paper);color:#815240;border-color:#e3dfd6}
+.orderGrid [aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white;box-shadow:0 0 0 1px var(--page),0 0 0 3px var(--teal)}
+.orderGrid .excluded[aria-pressed=true]{background:var(--orange);border-color:var(--orange);box-shadow:0 0 0 1px var(--page),0 0 0 3px var(--orange)}
+.orderGrid button:hover{border-color:var(--ink)}
+.orderDetail.fails{background:var(--sand)}
+.orderDetail.fails .cap{color:var(--orange)}
+.orderDetail .cap{margin:0 0 .35rem}
+.orderDetail .link{margin-top:.35em}
+.orderPath{display:grid;grid-template-columns:1.6em auto;line-height:1.75;font-variant-numeric:tabular-nums}
+.orderActions details{margin-top:12px}
+@media(max-width:410px){
+  dialog:has(.orderSheet){padding:17px 14px}
+  .orderGrid{gap:3px}
+  .orderGrid .axis:first-child{font-size:.63rem}
+  .orderSettings{gap:12px}
+  .orderSettings label{gap:5px}
+  .orderSettings select{padding:5px 7px}
+}

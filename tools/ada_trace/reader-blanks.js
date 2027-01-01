@@ -11,7 +11,7 @@ function blankSheet(startPair=null){
     out.replaceChildren();
     for(const b of examples.children)press(b,b.dataset.rows===input.value);
     try{
-      const {data,result:r,comparison}=Blanks.examine(input.value,fresh,pair);
+      const {data,result:r,comparison,values,joint}=Blanks.examine(input.value,fresh,pair);
       const name=i=>data.rows[i].name;
       const term=v=>Object.hasOwn(v,'gap')?v.gap:JSON.stringify(v.value);
       const assignment=x=>Object.entries(x).map(([k,v])=>k+' = '+JSON.stringify(v)).join('   ·   ');
@@ -39,6 +39,17 @@ function blankSheet(startPair=null){
             all.append(p(pair.split(',').map(name).join(' and ')+' · '+count,'tight'));
         }
       }
+      if(values){
+        const singles=div('blankValues');
+        singles.append(h('h4','','Which values remain possible?'));
+        for(const [key,items] of Object.entries(values)){
+          const row=p('','tight');
+          row.append(h('b','',key),txt((items.length===1?' must be ':' can be ')+items.map(x=>JSON.stringify(x)).join(', ')));
+          singles.append(row);
+        }
+        if(data.names.length>1)singles.append(p('These lists show what works separately. Some combinations can still fail.','mini tight'));
+        out.append(singles);
+      }
       if(data.names.length>=2){
         const selectBlank=(j,title)=>{
           const menu=elem('select');
@@ -48,8 +59,13 @@ function blankSheet(startPair=null){
           return menu;
         };
         const a=selectBlank(0,'First blank'),b=selectBlank(1,'Second blank');
-        out.append(h('h4','','Could two blanks have the same value?'),
-          line(a,b,button('Compare',()=>check(fresh,[a.value,b.value]))));
+        const compare=button('Compare',()=>check(fresh,[a.value,b.value]));
+        const guide=p('','mini tight');
+        a.onchange=b.onchange=()=>{
+          compare.disabled=a.value===b.value;
+          guide.textContent=compare.disabled?'Select two different names.':'Press Compare to update the result below.';
+        };
+        out.append(h('h4','','Could two blanks have the same value?'),line(a,b,compare),guide);
       }
       if(comparison){
         const {joined:j,status}=comparison;
@@ -70,10 +86,34 @@ function blankSheet(startPair=null){
           if(j.count!=null)out.append(p(j.possible+' of '+j.count+' fillings with a shared value work.','mini'));
         }
       }
+      if(joint){
+        const {entries,names}=joint, howMany=entries.filter(e=>e.working).length;
+        const block=div('jointValues'),list=elem('select'),answer=div('jointAnswer');
+        block.append(h('h4','','In the order '+names.join(', ')),
+          p(howMany+' of '+entries.length+' ordered pairs work. Choose one to see why.','tight'));
+        list.setAttribute('aria-label','Ordered pairs');
+        for(const [i,e] of entries.entries()){
+          const opt=h('option','',e.values.map(x=>JSON.stringify(x)).join(' · ')+'   '+(e.working?'✓':'×'));
+          opt.value=i;list.append(opt);
+        }
+        list.onchange=()=>{
+          const e=entries[Number(list.value)];
+          answer.replaceChildren(p(e.values.map((x,i)=>names[i]+' = '+JSON.stringify(x)).join('   ·   '),'tight'),
+            p(e.working+' of '+e.tried+' fillings work.','tight'));
+          if(e.example)answer.append(p('One example · '+assignment(e.example),'mini tight'));
+          if(e.working<e.tried){
+            answer.append(p('First conflict for each failed filling','mini tight'));
+            for(const [rows,total] of Object.entries(e.failures))answer.append(p(rows.split(',').map(name).join(' and ')+' · '+total,'mini tight'));
+          }
+        };
+        list.onchange();
+        block.append(list,answer);
+        out.append(block);
+      }
       if(!fresh&&r.state==='unknown'&&!Object.keys(data.domains).length)
         out.append(button('What if any fresh label is allowed?',()=>check(true,pair),'link'));
       if(fresh)out.append(button('Remove the extra permission',()=>check(false,pair),'link'));
-      const copy=JSON.stringify({rules:ed.logic,table:input.value,unrestricted:fresh,result:r,comparison},null,2);
+      const copy=JSON.stringify({rules:ed.logic,table:input.value,unrestricted:fresh,result:r,comparison,values,joint},null,2);
       out.append(button('Download this derivation',()=>download('blank-derivation.txt',copy+'\n','text/plain;charset=utf-8'),'link'));
     }catch(error){out.append(p(error.message,'warn'))}
   }

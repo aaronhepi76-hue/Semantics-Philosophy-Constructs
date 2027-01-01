@@ -53,19 +53,38 @@ const Blanks=(()=>{
     }
     return {rows,view:c.view,target:c.target,columns:c.columns,domains,names:[...names]};
   }
-  function evaluate({rows,view,target,domains},allowFresh){
-    if(!allowFresh)return gaps.reason(rows,view,target,domains);
+  function evaluate({rows,view,target,domains},allowFresh,visit=null){
+    if(!allowFresh)return gaps.reason(rows,view,target,domains,visit);
     const proof=equality.force(rows,view,target,domains,true);
     return {state:proof.refuted?'none':'possible',proof};
   }
   // A contradiction after identifying two names entails a necessary
   // difference only in conjunction with a witness for the original job.
   function examine(text,allowFresh=false,pair=null){
-    const data=read(text),result=evaluate(data,allowFresh);
-    const base={data,allowFresh,result};
-    if(pair===null)return base;
-    if(!Array.isArray(pair)||pair.length!==2||pair[0]===pair[1]||pair.some(x=>!data.names.includes(x)))
+    const data=read(text);
+    if(pair!==null&&(!Array.isArray(pair)||pair.length!==2||pair[0]===pair[1]||pair.some(x=>!data.names.includes(x))))
       throw Error('Select two different blank names present in the table.');
+    const singles=new Map(data.names.map(k=>[k,new Set()])),pairs=new Map();
+    function collect(fill,firstClash){
+      if(!firstClash)for(const [k,values] of singles)values.add(fill[k]);
+      if(!pair)return;
+      const values=pair.map(k=>fill[k]),id=JSON.stringify(values);
+      if(!pairs.has(id))pairs.set(id,{values,tried:0,working:0,failures:{},example:null});
+      const entry=pairs.get(id);
+      entry.tried++;
+      if(firstClash)entry.failures[firstClash]=(entry.failures[firstClash]||0)+1;
+      else{entry.working++;entry.example??=fill}
+    }
+    const result=evaluate(data,allowFresh,collect);
+    const base={data,allowFresh,result};
+    if(result.count!=null&&result.possible>0){
+      base.values=Object.fromEntries([...singles].map(([k,set])=>[k,data.domains[k].filter(x=>set.has(x))]));
+      if(pair){
+        const [a,b]=pair.map(k=>data.domains[k]);
+        base.joint={names:pair,entries:a.flatMap(x=>b.map(y=>pairs.get(JSON.stringify([x,y]))))};
+      }
+    }
+    if(pair===null)return base;
     const [left,right]=pair;
     const domains={...data.domains};
     const intersection=equality.meet(domains[left]??null,domains[right]??null);
