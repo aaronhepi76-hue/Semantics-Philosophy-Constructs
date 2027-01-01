@@ -98,6 +98,10 @@ The springs give an independent consequence by which an investigator can check t
 
 The probes also give a way of registering an earlier **mistake** accurately. Let x and y both be 0 but enter Different. For three paths ordered 0, 1, 2, the pattern is closed, open, open. The later registration selects Different, accurately. The earlier one was wrong. A separate test of y = 0 would interrupt the passage.
 
+**Recovering the setting and detecting a mistake can fail separately.** Keep x = 0 and the actual setting Different. Whether y was 0 or 1, the same three paths are closed, open, open and the same spring needs service. Only for y = 0 was the earlier registration wrong. No number of contacts with this arrangement alone can detect that difference. In section 2 the converse was possible. The part could detect every clash while the earlier setting was lost.
+
+If a further activity needs both distinctions, joining the two results for this same passage would give it the actual setting and whether that setting conflicted with the earlier readings. All four combinations occur. Neither answer alone can substitute for the other. If they concern different passages the inference fails.
+
 This would be a genuine advance over merely repeating the correct calculation. The distinction controlling service can survive when the first readings, the setting and the probes have ceased to be available to the service part. The comparison, paths, three-contact access and reason for service were supplied. No claim that this organisation has emerged follows.
 
 ## 6. Where could the account be wrong?
@@ -123,6 +127,8 @@ In that many distinct inspections, Same can give at most e + 1 open paths and Di
 For the limit on q, take Same at one position and Different at a second position. The ordinary patterns agree at those two positions and differ at all q − 2 others. If q − 2 ≤ 2e, divide the differing positions into two sets with at most e members each. Change the first set in one history and the second in the other. The resulting patterns are identical.
 
 For the limit on inspections with sufficiently many paths, answer the first 2e + 2 distinct probes alternately open and closed, consistently on revisits. Any resulting set of e + 1 open and e + 1 closed answers fits Same with its one open path at the first open position and at most e other openings caused by damage. It also fits Different with its one closed path at the first closed position and at most e other closures caused by damage. Any shorter prefix can be extended to such a list. Thus choosing a later probe according to earlier replies cannot guarantee fewer. The two completed patterns could have been fixed before inspection.
+
+Even one damaged path can defeat the **other** job however many values there are. Compare Same at 0 with Same at 1. Close the sole open path in each case. Both arrangements now have every path closed. The actual branch is still Same in both histories. A return of 0 should pass in the first and stop in the second. No inspection of the whole damaged arrangement and that return can settle which response is required.
 
 A single wrong drive of **all** the paths by the comparison can exceed this damage allowance. More contacts of the same damaged pattern need not help.
 

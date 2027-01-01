@@ -741,3 +741,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Using a repeat · d7e61eb | Missed | Level 0, age 0. The first delivered 0 agrees with the preset before any prior delivery. |
 | Repeat and expiry · 152cbec | Missed | Countably many one-value inlets, finite histories. Only finite subsets can be visited. The full product is uncountable. |
 | Repeat and expiry · 152cbec | Missed | An effective unrestricted detector for D would decide whether n belongs to D on x, n−1 copies of y, x. |
+| Mistaken comparison · 04f2839 | Caught | Same at 0, 100 → 010. If 0 keeps returning to the first position it now fails. Swapping the incoming routes as well preserves the original use. |
+| Mistaken comparison · 04f2839 | Missed | Same at 0 and Same at 1 can both become all closed with one damaged path. A return of 0 requires different acts. |
+| Mistaken comparison · 04f2839 | Missed | Three positions, one unknown permutation repeated. Contacts 1, 7 and 13 see the same alignment. |
