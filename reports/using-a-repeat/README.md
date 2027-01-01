@@ -119,7 +119,7 @@ Two other [deductions about time](../../papers/which-repetitions-count.md) and [
 
 A single opening is first at A and then at B. If a part inspects A and then B, it finds two openings in succession. It could take this to mean Different even though there was only ever one opening.
 
-Suppose the paths can trade places. The connection from a returning value travels with its path. The inspecting part can sense only whether a path at a fixed place is open or closed. There are three places. The lone opening or lone closure can change place once. The same earlier setting continues to govern the arrangement.
+Suppose the paths can trade places. The connection from a returning value travels with its path. The inspecting part can sense only whether a path at a fixed place is open or closed. There are three places. The lone opening or lone closure can change place at most once. Either setting permits any initial place and any such move in any gap. No movement is reported. The same earlier setting continues to govern the arrangement.
 
 **Temporarily suppress the last place where an opening was found. Do the same, separately, for a closure.** At least one of the three places is always available. Each new reply replaces the temporary suppression for its own kind. There is no need to detect a move.
 
@@ -127,9 +127,11 @@ Now suppose a single opening is encountered a second time. It has to be somewher
 
 After five contacts one reply must have occurred at least three times. If it is open, the earlier setting was Different. If closed, it was Same.
 
-Could any order have done this? **No fixed order of five or even six contacts suffices on these three sites.** Seven suffice. The [proof](../../papers/observing-moving-memory.md) covers any known maximum number of moves. Feedback changes which distinctions can be reached with the same means of contact. One more place already removes that advantage here. With a single move allowed, the fixed order A B C D A suffices. More generally, if at most m moves are possible, the least number of contacts with feedback is 2m + 3. A fixed order on three places needs 4m + 3. It can match the shorter count exactly when at least m + 3 places are available.
+Could any order have done this? **No fixed order of five or even six contacts suffices on these three sites.** Seven suffice. The [proof](../../papers/observing-moving-memory.md) covers any known maximum number of moves. Feedback changes which distinctions can be reached with the same means of contact. One more place already removes that advantage here. With a single move allowed, the fixed order A B C D A suffices. More generally, allow **every succession of positions with at most m moves after either setting**. The least number of contacts with feedback is then 2m + 3. A fixed order on three places needs 4m + 3. It can match the shorter count exactly when at least m + 3 places are available.
 
-Allow any finite succession of positions followed by rest. Now there is no procedure guaranteed to decide correctly and stop. At any finite commitment, two opposite earlier settings could have given all the same replies and then held still. Yet a part that keeps revising its service route can eventually be right for good. It may never receive anything announcing that this has happened. A regular pattern of movement can restore the possibility of a definite answer even if Ada has no idea how many moves there will be.
+The freedom to move matters. If a move could occur only between the first two contacts, we could ignore the first and inspect the three places once each afterwards. Four contacts would be enough.
+
+Now allow any finite succession of positions followed by rest. Now there is no procedure guaranteed to decide correctly and stop. At any finite commitment, two opposite earlier settings could have given all the same replies and then held still. Yet a part that keeps revising its service route can eventually be right for good. It may never receive anything announcing that this has happened. A regular pattern of movement can restore the possibility of a definite answer even if Ada has no idea how many moves there will be.
 
 ## 7. What we still supplied
 
@@ -142,6 +144,8 @@ Consider two comparisons, one Same and one Different. Exactly one was wrong. A l
 That example has a weakness. With exactly one error, the two correct answers must be alike. Finding that either pair of readings agreed would settle that Different was wrong, even if Ada could not say which pair she had encountered.
 
 Take **two separate acts of Same** instead. Both first readings are 0. In one history the second readings are 0 and 1. In the other, 1 and 0. Each history has the same list of actual settings, the same unpaired readings and exactly one mistake. The earlier acts prepared separate activities. Which activity should be interrupted changes.
+
+This pair tests what would let an interruption reach the right activity. Even success would leave a simpler possibility. If each activity still receives its own second reading, interrupting the one with 1 would work without consulting either setting. To investigate use of the earlier setting itself, hold those second readings fixed and change the settings. For example, changing **both** to Different reverses which activity should be interrupted.
 
 This is where I would resume. Look for some ongoing effect of the earlier operation that could constrain both later activities. Keep the investigator's labels and any report of success out of the recipient's reach. For **each** proposed way of inspecting the memory, try to exchange the affected activity while preserving all the replies obtainable that way. The defeating histories can be different for different procedures.
 
