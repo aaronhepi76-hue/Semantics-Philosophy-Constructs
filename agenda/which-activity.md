@@ -36,3 +36,16 @@ Take binary registered readings. With the first reading fixed at 0, an actual Sa
 4. **Test attribution.** Seek a recipient which uses the right route but forms no new registration of the earlier act. Separate the contribution of the route, the result of the comparison and a later registration with another use. If relaying, recomputing or local prevention can give the same results, preserve those rivals.
 
 These proposals are for deductions and inspection of earlier records. No new experiment, recording of subjects or outside intervention is involved.
+
+## The next claims to try to defeat
+
+1 January 2027 · Development following 7da44b2
+
+The common-switch counterexample and the earlier unrestricted one-way bound stand. In developing alternatives we have already found a four-position candidate. A motion may exchange two positions without changing the division of the four into two equal pairs, or change that division in a predictable way. These are proposals for proof and criticism, recorded after that example occurred to us. They are not predictions made before seeing it.
+
+1. **How far can the absolute connection disappear?** Suppose a preliminary state depends on the route alone. Permit any return pattern with two 1s and one discrepancy in the settings. Try to leave one return free to have come from every activity. Conjecture that this forces a very specific structure on the remaining routes, even if the machine designer specified no geometry. Try a number of positions other than a power of two. Try to preserve any ambiguity when two discrepancies are possible. A single pair of admissible routes giving the same available records but requiring different stops defeats a proposed merger.
+2. **How could the useful relation be formed?** Admit an unreported simultaneous exchange across each axis of a square. Register the direction of an exchange inside a row or a column. Try to use just the resulting arrangement of the three divisions, without access to individual histories or total counts. Seek two cases with identical records and a different required stop, including none. Extend to repeated values with no exceptional setting. Claim no origin of the initial association, axes or motion law.
+3. **What becomes possible after further contact with memory?** Seek a pair in which even the complete record available for stopping cannot tell which comparison was made at the affected activity. Allow further separate contacts only with effects of other comparisons. Derive a sufficient number and try to do better by using the answers to choose the next contact. Check whether access to a single extra total would undo the result.
+4. **Two rivals.** Inspect a different way of actually forming connections using the times of events, allowing all settings. And ask what an instruction must carry if a further fixed gate receives its own direct access to part of the past. Shared timing, a continuing physical connection and separately prepared local gates must be charged to their respective constructions.
+
+These are still paper comparisons. A recipient able to do something by these means, a real earlier record, and what one might later infer about Ada's own past are different claims.
